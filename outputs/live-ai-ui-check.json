@@ -1,0 +1,10 @@
+{
+  "executed_at_utc": "2026-12-10T18:45:46.805957+00:00",
+  "interface": "Actual Streamlit AppTest form/button path; live Purdue service, not mocked transport",
+  "model": "gpt-oss:120b",
+  "new_record_created": true,
+  "guard_accepted": true,
+  "ui_errors": [],
+  "case_hash": "371cce33eccb88426c80afc1cc211535f6e57e066030bb01d87bb7c7263adc6a",
+  "human_challenge_completed": false
+}

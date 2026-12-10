@@ -1,5 +1,5 @@
 {
-  "started_at_utc": "2026-12-10T18:34:10.155314+00:00",
+  "started_at_utc": "2026-12-10T18:45:38.824650+00:00",
   "host": "macOS-15.7.3-arm64-arm-64bit",
   "host_python": "3.11.7 (main, Dec 15 2023, 12:09:56) [Clang 14.0.6 ]",
   "isolation": "New ordinary anonymous remote clone and new venv; same macOS host, preinstalled Python, network and download caches reused. No fresh OS/container or Windows/Linux claim.",
@@ -12,7 +12,7 @@
         "credential.helper=",
         "clone",
         "https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab.git",
-        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/repository"
+        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/repository"
       ],
       "exit_code": 0
     },
@@ -29,13 +29,13 @@
         "/Users/nicocerioni/Documents/School/Business/AI Finance 2026/FIN439 Capstone Project/.venv/bin/python",
         "-m",
         "venv",
-        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/venv"
+        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/venv"
       ],
       "exit_code": 0
     },
     {
       "argv": [
-        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/venv/bin/python",
+        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/venv/bin/python",
         "-m",
         "pip",
         "install",
@@ -46,7 +46,7 @@
     },
     {
       "argv": [
-        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/venv/bin/python",
+        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/venv/bin/python",
         "-m",
         "pytest",
         "-q"
@@ -55,7 +55,7 @@
     },
     {
       "argv": [
-        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/venv/bin/python",
+        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/venv/bin/python",
         "scripts/reproduce.py",
         "--output",
         "cold-output"
@@ -63,12 +63,12 @@
       "exit_code": 0
     }
   ],
-  "clone_commit": "9c256a4f2f3fcc51fcdbb916acb233984cadf973",
-  "pytest_summary": "55 passed in 19.66s",
+  "clone_commit": "5713de73562b6658bd475670851548bfa7f430d3",
+  "pytest_summary": "59 passed in 17.37s",
   "exact_result_match": true,
   "required_files_present": true,
   "health_status": 200,
   "http_root_status": 200,
   "passed": true,
-  "completed_at_utc": "2026-12-10T18:34:49.946016+00:00"
+  "completed_at_utc": "2026-12-10T18:46:12.262711+00:00"
 }

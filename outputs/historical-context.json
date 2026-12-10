@@ -1,0 +1,27 @@
+{
+  "observed_at_utc": "2026-12-10T18:50:00.755052+00:00",
+  "source_url": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html",
+  "source_update_label": "January 5, 2026",
+  "benchmark": "S&P 500 including dividends, nominal; academic historical compilation",
+  "first_return_year": 1988,
+  "last_return_year": 2025,
+  "years": 38,
+  "derived_cagr": 0.11352001846626325,
+  "formula": "(cumulative total-return value at end 2025 / value at end 1987)^(1/38) - 1",
+  "overlapping_38_year_windows": {
+    "count": 61,
+    "minimum": {
+      "first_return_year": 1929,
+      "last_return_year": 1966,
+      "cagr": 0.08015069877705616
+    },
+    "maximum": {
+      "first_return_year": 1961,
+      "last_return_year": 1998,
+      "cagr": 0.12232960712334462
+    },
+    "interpretation": "Heavily overlapping US history; not independent samples or future probabilities."
+  },
+  "raw_series_redistributed": false,
+  "limitation": "One historical benchmark window, before individual taxes/ETF costs. Not the user portfolio, phased-deposit backtest, forecast or goal-success probability. Source heading ends 2024 while its rows include 2025; row years explicitly checked."
+}

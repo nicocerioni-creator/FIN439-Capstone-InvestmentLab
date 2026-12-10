@@ -108,3 +108,15 @@ Unknown positive-weight asset classifications now reject rather than silently di
 ## First genuine output: Codex's review, not my personal challenge
 
 The gpt-oss response copies the deterministic MSFT fair value and margin exactly and preserves the research-only signal/system deferral. It also describes all inputs as synthetic even though the packet identifies COHR as an inherited historical model, and uses COHR's margin reference in a bear case about the target MSFT. Its assumptions about synthetic inputs reflecting real fundamentals are not established by the packet. These are semantic limitations beyond an ID-existence guard. This paragraph records Codex's engineering/source review; it is not relabeled as Nicolas's own challenge or disposition. His genuine check must be preserved separately.
+
+
+## Live in-app API verification and final cold check
+
+At **18:45:46 UTC on Dec 10**, an actual Streamlit AppTest interaction selected `gpt-oss:120b` and clicked **Generate committee briefing** with the live Purdue service. It created a new genuine response, the guard accepted it, and no UI errors occurred. This was not a mocked API test. [UI check](../outputs/live-ai-ui-check.json) and [genuine UI-generated record](../evidence/ai/in-app-live-ui-record.json). Its human challenge remains uncompleted. Mixed-type fact values were subsequently rendered as JSON text in the table to avoid an Arrow display conversion warning; preserved raw values and validation are unchanged.
+
+A second anonymous cold clone at commit `5713de73562b6658bd475670851548bfa7f430d3` ran **18:45:38–18:46:12 UTC**, installed the lock in a new venv, passed **59 tests in 17.37s**, exactly reproduced the committed JSON and returned HTTP 200 at health/root. See the current [cold-start record](../outputs/cold-start.json); the first 55-test clone is preserved as [cold-start-initial.json](../outputs/cold-start-initial.json). Both used the same macOS host/prerequisites/download caches; no OS/container isolation or live key in the clone is claimed. Subsequent documentation and fact-table formatting updates are not misrepresented as the earlier clone's exact commit.
+
+
+## Optional historical context calculation
+
+`python scripts/historical_context.py` actually fetched the public NYU table on Dec 10 and calculated CAGR from cumulative total-return endpoints, retaining derived statistics rather than raw vendor history. [Executed output](../outputs/historical-context.json). The UI shows this as separate historical context; it does not feed an expected return into allocation/goal calculations or alter the frozen same-task AI packet. It is not a phased-deposit backtest.

@@ -1,15 +1,15 @@
-$ git -c credential.helper= clone https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab.git /var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/repository
-Cloning into '/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/repository'...
+$ git -c credential.helper= clone https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab.git /var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/repository
+Cloning into '/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/repository'...
 
 
 $ git rev-parse HEAD
-9c256a4f2f3fcc51fcdbb916acb233984cadf973
+5713de73562b6658bd475670851548bfa7f430d3
 
 
-$ /Users/nicocerioni/Documents/School/Business/AI Finance 2026/FIN439 Capstone Project/.venv/bin/python -m venv /var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/venv
+$ /Users/nicocerioni/Documents/School/Business/AI Finance 2026/FIN439 Capstone Project/.venv/bin/python -m venv /var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/venv
 
 
-$ /var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/venv/bin/python -m pip install -r requirements.lock.txt
+$ /var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/venv/bin/python -m pip install -r requirements.lock.txt
 Collecting altair==6.4.0 (from -r requirements.lock.txt (line 1))
   Obtaining dependency information for altair==6.4.0 from https://files.pythonhosted.org/packages/41/88/8c22b0b1cf6a7eb099a97745d0cc2f0b46f336b12bba277ef57a81db44f6/altair-6.4.0-py3-none-any.whl.metadata
   Using cached altair-6.4.0-py3-none-any.whl.metadata (9.7 kB)
@@ -169,10 +169,10 @@ Successfully installed Jinja2-3.1.6 MarkupSafe-3.0.4 Pygments-2.21.0 altair-6.4.
 [notice] To update, run: python -m pip install --upgrade pip
 
 
-$ /var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/venv/bin/python -m pytest -q
-.......................................................                  [100%]
-55 passed in 19.66s
+$ /var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/venv/bin/python -m pytest -q
+...........................................................              [100%]
+59 passed in 17.37s
 
 
-$ /var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-fi_vkw22/venv/bin/python scripts/reproduce.py --output cold-output
+$ /var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-x8q1l6tb/venv/bin/python scripts/reproduce.py --output cold-output
 371cce33eccb88426c80afc1cc211535f6e57e066030bb01d87bb7c7263adc6a | ELIGIBLE FOR HYPOTHETICAL RESEARCH | cold-output

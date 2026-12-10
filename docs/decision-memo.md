@@ -1,4 +1,4 @@
-I used OpenAI Codex, a GPT-6-based coding agent, for reuse analysis, coding, tests, numerical reproduction and this draft. Genuine in-app AI interactions and their checks are disclosed separately in the validation record.
+I used OpenAI Codex, a GPT-6-based coding agent, for reuse analysis, coding, tests, numerical reproduction and this draft. Purdue-hosted OpenAI gpt-oss-120B and Alibaba Qwen3-8B supplied genuine research briefings for a same-task comparison; their outputs and checks are recorded separately.
 
 The analysis and decisions are mine. This is education, not investment advice. **This memo is provisional; my final investment and system-use judgments await my review and adoption.**
 
@@ -18,7 +18,7 @@ The synthetic MSFT grid spans $173.63–$268.73 as WACC moves ±1 point and term
 
 ## Funding judgment
 
-My estimated deposit schedule is $500/month for five years after graduation, $1,000 for ten years, then $2,000 until the goal. The explicit June 2027 start yields 446 month-end deposits totaling $682,000. Including initial capital, the deterministic no-growth total is $687,000. Reaching $5 million requires approximately **10.47% annual net nominal growth**. Constant 7%, 10% and 12% paths produce approximately $2.39m, $4.51m and $7.07m. This is an ambitious target, not an established expected outcome. Raises, uninterrupted contributions and returns are uncertain; historical broad-stock context does not validate the future ETF mix. No retirement withdrawals or sustainability claim is modeled.
+My estimated deposit schedule is $500/month for five years after graduation, $1,000 for ten years, then $2,000 until the goal. The explicit June 2027 start yields 446 month-end deposits totaling $682,000. Including initial capital, the deterministic no-growth total is $687,000. Reaching $5 million requires approximately **10.47% annual net nominal growth**. Constant 7%, 10% and 12% paths produce approximately $2.39m, $4.51m and $7.07m. This is an ambitious target, not an established expected outcome. Raises, uninterrupted contributions and returns are uncertain; historical broad-stock context does not validate the future ETF mix. For context, an actual calculation from the [NYU historical table](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html) gives 11.35% nominal S&P total-return CAGR for 1988–2025 and 8.02%–12.23% across 61 overlapping 38-year windows, before personal taxes/ETF costs. These are not probability bounds or my portfolio backtest. No retirement withdrawals or sustainability claim is modeled.
 
 ## Separate system-use recommendation
 

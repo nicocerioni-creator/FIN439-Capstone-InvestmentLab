@@ -1,4 +1,4 @@
-I used OpenAI Codex, a GPT-6-based coding agent, to adapt my earlier finance projects, implement the application, test its calculations and help draft this post. The built-in Purdue assistant has a separate record of genuine interactions; writing an API client does not mean a live call succeeded.
+I used OpenAI Codex, a GPT-6-based coding agent, to adapt my earlier projects, implement the application, test calculations and draft this post. I used Purdue-hosted OpenAI gpt-oss-120B and Alibaba Qwen3-8B for genuine evidence-bounded research briefings and a same-task comparison.
 
 The analysis and decisions are mine. This is education, not investment advice. This is a draft for my review, and the investment memo remains provisional until I adopt it.
 

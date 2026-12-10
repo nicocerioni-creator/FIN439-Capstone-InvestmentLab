@@ -320,6 +320,14 @@ elif view == 'Personal goal':
         st.warning(g['limitations'])
         st.markdown('Historical context: the [SEC](https://www.sec.gov/investor/pubs/roadmap/risk.htm) describes long-run stock returns around ten percent. That is not a forecast or a matching-horizon backtest of these ETFs. The required hurdle is net of any return drag; taxes and costs are not separately calculated.')
         st.caption('Scenario rates are arbitrary tests, not expected returns, portfolio recommendations or confidence bounds. A real-dollar target must first be inflated into a nominal target consistently.')
+    history_path = ROOT/'outputs/historical-context.json'
+    if history_path.exists():
+        h = json.loads(history_path.read_text())
+        st.subheader('Historical benchmark context')
+        st.metric('S&P total-return CAGR, 1988–2025', f"{h['derived_cagr']:.2%}")
+        windows = h['overlapping_38_year_windows']
+        st.caption(f"{windows['count']} overlapping 38-year windows: {windows['minimum']['cagr']:.2%}–{windows['maximum']['cagr']:.2%}. Before personal taxes/ETF costs; not future bounds or this account’s backtest.")
+        st.markdown('[Source and derivation](https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html) · saved derived statistics: outputs/historical-context.json. Raw history is not bundled.')
     st.subheader('Contribute without adding to overweight positions')
     st.write('Your adopted target: no new money into a stock or ETF at or above 30%. Existing overweight positions may remain. New additions below 30% must remain within the cap after the deposit.')
     with st.form('contributions'+rev):
@@ -424,7 +432,8 @@ elif view == 'AI committee assistant':
             elif latest['validation']['accepted']:
                 st.success('Guard accepted · human semantic check still required')
                 data = latest['validation']['output']
-                st.dataframe(data['facts'], hide_index=True, alt='Guarded AI claims and evidence references')
+                display_facts = [{**fact, 'value': json.dumps(fact['value'], ensure_ascii=False)} for fact in data['facts']]
+                st.dataframe(display_facts, hide_index=True, alt='Guarded AI claims and evidence references; values shown as JSON text')
                 for field in ('bull_case', 'bear_case', 'assumptions', 'open_questions'):
                     st.markdown('**'+field.replace('_', ' ').capitalize()+'**')
                     for item in data[field]:
