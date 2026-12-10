@@ -1,0 +1,45 @@
+{
+  "inspected_at_utc": "2026-12-10T18:22:37.147087+00:00",
+  "files": [
+    {
+      "project": "project1",
+      "original_file": "project1/engine.py",
+      "upstream_commit": "f20c5203c50f1eddbd91a9711cc3cf9abb15eebf",
+      "original_sha256": "ee0a99385fb5df267585574780727cef99f1270848e59a549ab4b5c3040461f6",
+      "retained_file": "legacy/project1/engine.py",
+      "retained_sha256": "878ad439615c6e16f4348bbe2c1db85e6ee4dd22f688af9971fe1a8a194ede15"
+    },
+    {
+      "project": "project1",
+      "original_file": "project1/research.py",
+      "upstream_commit": "f20c5203c50f1eddbd91a9711cc3cf9abb15eebf",
+      "original_sha256": "9f2df230031ac000cf817e14c72803f9c0a88385caa0cf20abc0898556cae630",
+      "retained_file": "legacy/project1/research.py",
+      "retained_sha256": "9f2df230031ac000cf817e14c72803f9c0a88385caa0cf20abc0898556cae630"
+    },
+    {
+      "project": "project1",
+      "original_file": "project1/test_engine.py",
+      "upstream_commit": "f20c5203c50f1eddbd91a9711cc3cf9abb15eebf",
+      "original_sha256": "d041d7cbdba2d3533e77eecb0629046ff6043935b419eeddeb7d016a9a234160",
+      "retained_file": "legacy/project1/test_engine.py",
+      "retained_sha256": "5eeedfb937e5b79ffdfc78af629765cf8ff19e2a338d1e9f101842a8bb5cf712"
+    },
+    {
+      "project": "project1",
+      "original_file": "Pro-Forma Financial Statements/proforma.COHR.py",
+      "upstream_commit": "f20c5203c50f1eddbd91a9711cc3cf9abb15eebf",
+      "original_sha256": "e5c4345d841a1138350dec0b7fe3d02815313f93833cc6cac1d94db1eb0832ec",
+      "retained_file": "legacy/project1/proforma.py",
+      "retained_sha256": "e5c4345d841a1138350dec0b7fe3d02815313f93833cc6cac1d94db1eb0832ec"
+    },
+    {
+      "project": "project2",
+      "original_file": "backend/portfolio_engine.py",
+      "upstream_commit": "e1be46152175856bca97b66913c17980a30c1fe9",
+      "original_sha256": "0a9980fa3dda71a9f0c284a2a929522aef0fd98593e63aee4e48aa70efcacedc",
+      "retained_file": "legacy/project2/portfolio_engine_original.py",
+      "retained_sha256": "0a9980fa3dda71a9f0c284a2a929522aef0fd98593e63aee4e48aa70efcacedc"
+    }
+  ]
+}

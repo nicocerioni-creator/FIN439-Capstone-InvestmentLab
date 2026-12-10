@@ -1,0 +1,35 @@
+{
+  "ticker": "MSFT",
+  "name": "Microsoft \u2014 synthetic example",
+  "currency": "USD",
+  "units": "millions",
+  "engine": "signed_fcff",
+  "reference_price": 160,
+  "inputs": {
+    "fcff_million": [
+      80000,
+      88000,
+      96000,
+      104000,
+      112000
+    ],
+    "wacc": 0.09,
+    "terminal_growth": 0.025,
+    "shares_million": 7400,
+    "net_claims_million": -40000,
+    "terminal_policy": "last_fcff_grows"
+  },
+  "provenance": {
+    "source": "Original synthetic software fixture authored with Codex; no company estimates or market quotes",
+    "source_url": "cases/reference.json",
+    "observed_on": "2026-12-10",
+    "available_on": "2026-12-10",
+    "price_as_of": "2026-12-10",
+    "financial_as_of": "2026-12-10",
+    "assumptions_as_of": "2026-12-10",
+    "data_type": "synthetic",
+    "verified": true,
+    "terms": "Original demo data; redistribution permitted by project author.",
+    "limitations": "Every price, FCFF, discount rate, share count and net-claims input is synthetic. Not actual company financials or investment evidence."
+  }
+}

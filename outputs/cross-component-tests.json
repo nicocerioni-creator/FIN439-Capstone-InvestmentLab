@@ -1,0 +1,46 @@
+{
+  "executed_at_utc": "2026-12-10T18:23:13.640448+00:00",
+  "checks": [
+    {
+      "test": "stale reference price",
+      "fixture_type": "AI-authored synthetic failure fixture; not a human locked experiment",
+      "expected": "Investment decision BLOCKED; no admitted shared valuation. Portfolio diagnostics may remain visible but are not executable.",
+      "actual_signal": "BLOCKED",
+      "shared_input_admissible": false,
+      "errors": [
+        "price_as_of is future-dated or stale (2535 days; limit 30).",
+        "Shared valuation input unavailable, invalid, stale, unverified or failed; candidate blocked."
+      ],
+      "baseline_signal": "ELIGIBLE FOR HYPOTHETICAL RESEARCH",
+      "passed": true
+    },
+    {
+      "test": "invalid WACC-growth pairing",
+      "fixture_type": "AI-authored synthetic failure fixture; not a human locked experiment",
+      "expected": "Investment decision BLOCKED; no admitted shared valuation. Portfolio diagnostics may remain visible but are not executable.",
+      "actual_signal": "BLOCKED",
+      "shared_input_admissible": false,
+      "errors": [
+        "Require 0 <= terminal growth < positive WACC and valid stub",
+        "Shared valuation input unavailable, invalid, stale, unverified or failed; candidate blocked.",
+        "No usable positive equity valuation for margin-of-safety screening."
+      ],
+      "baseline_signal": "ELIGIBLE FOR HYPOTHETICAL RESEARCH",
+      "passed": true
+    },
+    {
+      "test": "ticker contradiction",
+      "fixture_type": "AI-authored synthetic failure fixture; not a human locked experiment",
+      "expected": "Investment decision BLOCKED; no admitted shared valuation. Portfolio diagnostics may remain visible but are not executable.",
+      "actual_signal": "BLOCKED",
+      "shared_input_admissible": false,
+      "errors": [
+        "Ticker and shared company record disagree.",
+        "Shared valuation input unavailable, invalid, stale, unverified or failed; candidate blocked.",
+        "No usable positive equity valuation for margin-of-safety screening."
+      ],
+      "baseline_signal": "ELIGIBLE FOR HYPOTHETICAL RESEARCH",
+      "passed": true
+    }
+  ]
+}

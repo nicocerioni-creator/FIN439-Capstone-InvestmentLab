@@ -1,0 +1,1821 @@
+{
+  "case_name": "Personal investor research lab \u2014 reproducible demonstration",
+  "case_hash": "371cce33eccb88426c80afc1cc211535f6e57e066030bb01d87bb7c7263adc6a",
+  "decision_date": "2026-12-10",
+  "companies": {
+    "COHR": {
+      "ticker": "COHR",
+      "name": "Coherent \u2014 inherited dated model",
+      "available": true,
+      "admissible": false,
+      "errors": [
+        "price_as_of is future-dated or stale (86 days; limit 30).",
+        "assumptions_as_of is future-dated or stale (86 days; limit 30).",
+        "Source verification not confirmed; diagnostic only."
+      ],
+      "provenance": {
+        "source": "Project 1 frozen research/model; FY2026 SEC 10-K; inherited market reference",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm",
+        "observed_on": "2026-12-10",
+        "available_on": "2026-09-15",
+        "price_as_of": "2026-09-15",
+        "financial_as_of": "2026-06-30",
+        "assumptions_as_of": "2026-09-15",
+        "data_type": "historical",
+        "verified": false,
+        "terms": "Selected factual filing inputs retained; no raw vendor price series redistributed. Inherited single price has not been reverified for this capstone.",
+        "limitations": "Historical facts plus judgment forecasts, not current data. Revenue, cash capex and shares rechecked against filing on Dec 10; remaining inputs and market price inherited, not fully independently audited."
+      },
+      "price": 271.17,
+      "fair_value": 75.60225831132372,
+      "valuation_gap": -0.721199770213063,
+      "margin_of_safety": -2.5867976176497907,
+      "wacc": 0.11800000000000001,
+      "terminal_growth": 0.03,
+      "shares_million": 195.832246,
+      "net_claims_million": 1968.402,
+      "fcff_million": [
+        -435.46718839999835,
+        0.9347304862771812,
+        647.9119732003742,
+        1313.5851875467113,
+        1863.1866596278403
+      ],
+      "valuation": {
+        "dcf_cash_flows": [
+          -343.60150755945074,
+          0.9347304862771812,
+          647.9119732003742,
+          1313.5851875467113,
+          1863.1866596278403
+        ],
+        "discount_times": [
+          0.7890410958904109,
+          1.7890410958904108,
+          2.789041095890411,
+          3.789041095890411,
+          4.789041095890411
+        ],
+        "explicit_pv": 2113.728256200659,
+        "terminal_value": 25010.637364794347,
+        "terminal_pv": 14660.033791578031,
+        "enterprise_value": 16773.76204777869,
+        "terminal_share": 0.8739860354415498,
+        "equity_value": 14805.360047778691,
+        "terminal_nopat": 2622.0548813860128,
+        "terminal_reinvestment": 421.11879328410987,
+        "terminal_fcff": 2200.936088101903,
+        "terminal_operating_capital": 14037.293109470329,
+        "per_share": 75.60225831132372,
+        "reverse_dcf": {
+          "target_price": 271.17,
+          "held_fixed": "explicit FCFF, WACC, g and equity bridge",
+          "required_terminal_fcff": 7950.751276842967,
+          "multiple_of_base_terminal_fcff": 3.6124407790958304,
+          "interpretation": "Market-implied terminal cash flow, not a forecast or proof of mispricing."
+        }
+      },
+      "statements": [
+        {
+          "revenue": 9609.54435,
+          "cash": 575.3227396779904,
+          "short_term_investments": 825.0,
+          "restricted_cash": 606.3779999999999,
+          "inventory": 3400.569857963999,
+          "ppe": 4103.118209,
+          "intangibles": 2611.3140000000003,
+          "other_operating_assets": 2243.39,
+          "other_assets": 4998.206,
+          "gross_debt": 3249.566,
+          "debt_costs": 35.17231961005464,
+          "revolver": 0.0,
+          "floor_plan": 0.0,
+          "operating_liabilities": 2735.9621675000003,
+          "other_liabilities": 1228.034,
+          "equity": 11850.203958752045,
+          "nci": 334.705,
+          "assets": 19363.29880664199,
+          "debt": 3214.393680389945,
+          "liabilities": 7178.389847889945,
+          "total_equity": 12184.908958752045,
+          "liabilities_equity": 19363.29880664199,
+          "balance_gap": 0.0,
+          "year": 2027,
+          "gross_profit": 3747.7222965,
+          "cost_of_sales": 5861.8220535,
+          "sga": 1424.1344726700002,
+          "rd": 960.9544350000001,
+          "depreciation": 241.56100000000004,
+          "amortization": 280.334,
+          "impairment": 0.0,
+          "operating_income": 1362.63338883,
+          "repayment": 7.916,
+          "debt_cost_amortization": 0.08568038994536273,
+          "cash_interest": 179.16151,
+          "interest": 179.24719038994536,
+          "pretax": 1183.3861984400546,
+          "tax": 236.67723968801093,
+          "net_income": 946.7089587520437,
+          "change_inventory": 819.5268579639987,
+          "change_other_wc": -124.56816750000003,
+          "capex": 1345.336209,
+          "intangible_purchases": 7.174,
+          "buyback": 0.0,
+          "operating_cash_flow": 773.7309486779905,
+          "investing_cash_flow": -1352.510209,
+          "fcfe_before_revolver": -586.6952603220096,
+          "opening_cash": 1162.018,
+          "revolver_draw": 0.0,
+          "revolver_repayment": 0.0,
+          "net_revolver": 0.0,
+          "fcfe": -586.6952603220096,
+          "financing_cash_flow": -7.916,
+          "change_cash": -586.6952603220096,
+          "positive_fcfe": 0.0,
+          "fcfe_pv": 0.0,
+          "cash_gap": 0.0,
+          "equity_gap": 3.410605131648481e-13,
+          "ppe_gap": 3.410605131648481e-13,
+          "intangibles_gap": 1.7053025658242404e-13,
+          "debt_gap": -1.6697754290362354e-13,
+          "fcfe_gap": 0.0,
+          "wc_gap": -4.263256414560601e-14,
+          "cash_headroom": 275.3227396779904,
+          "revolver_headroom": 664.0,
+          "cash_floor_shortfall": 0.0,
+          "revolver_limit_excess": 0.0,
+          "negative_balance_check": 0.0,
+          "fcff": -435.46718839999835,
+          "fcff_identity_gap": 3.410605131648481e-13
+        },
+        {
+          "revenue": 12011.9304375,
+          "cash": 398.9759790850452,
+          "short_term_investments": 825.0,
+          "restricted_cash": 606.3779999999999,
+          "inventory": 4181.028513890162,
+          "ppe": 5214.093045562559,
+          "intangibles": 2338.1540000000005,
+          "other_operating_assets": 2243.39,
+          "other_assets": 4998.206,
+          "gross_debt": 3215.191,
+          "debt_costs": 34.80025500616735,
+          "revolver": 0.0,
+          "floor_plan": 0.0,
+          "operating_liabilities": 2856.0814718750003,
+          "other_liabilities": 1228.034,
+          "equity": 13206.014321668936,
+          "nci": 334.705,
+          "assets": 20805.225538537765,
+          "debt": 3180.3907449938324,
+          "liabilities": 7264.506216868833,
+          "total_equity": 13540.719321668936,
+          "liabilities_equity": 20805.22553853777,
+          "balance_gap": -3.637978807091713e-12,
+          "year": 2028,
+          "gross_profit": 4804.772175,
+          "cost_of_sales": 7207.158262499999,
+          "sga": 1729.717983,
+          "rd": 1201.19304375,
+          "depreciation": 330.45681593744,
+          "amortization": 280.334,
+          "impairment": 0.0,
+          "operating_income": 1873.86114825,
+          "repayment": 34.375,
+          "debt_cost_amortization": 0.3720646038872971,
+          "cash_interest": 178.72612999999998,
+          "interest": 179.0981946038873,
+          "pretax": 1694.7629536461127,
+          "tax": 338.95259072922255,
+          "net_income": 1355.8103629168902,
+          "change_inventory": 780.4586559261629,
+          "change_other_wc": -120.11930437499996,
+          "capex": 1441.4316525,
+          "intangible_purchases": 7.174,
+          "buyback": 0.0,
+          "operating_cash_flow": 1306.6338919070547,
+          "investing_cash_flow": -1448.6056525,
+          "fcfe_before_revolver": -176.3467605929452,
+          "opening_cash": 575.3227396779904,
+          "revolver_draw": 0.0,
+          "revolver_repayment": 0.0,
+          "net_revolver": 0.0,
+          "fcfe": -176.3467605929452,
+          "financing_cash_flow": -34.375,
+          "change_cash": -176.3467605929452,
+          "positive_fcfe": 0.0,
+          "fcfe_pv": 0.0,
+          "cash_gap": 0.0,
+          "equity_gap": 6.821210263296962e-13,
+          "ppe_gap": -7.389644451905042e-13,
+          "intangibles_gap": 1.7053025658242404e-13,
+          "debt_gap": 0.0,
+          "fcfe_gap": 0.0,
+          "wc_gap": 0.0,
+          "cash_headroom": 98.9759790850452,
+          "revolver_headroom": 664.0,
+          "cash_floor_shortfall": 0.0,
+          "revolver_limit_excess": 0.0,
+          "negative_balance_check": 0.0,
+          "fcff": 0.9347304862771812,
+          "fcff_identity_gap": -2.2737367544323206e-13
+        },
+        {
+          "revenue": 14174.077916249998,
+          "cash": 811.9932306813307,
+          "short_term_investments": 825.0,
+          "restricted_cash": 606.3779999999999,
+          "inventory": 4851.386752283885,
+          "ppe": 6211.568361915763,
+          "intangibles": 2064.9940000000006,
+          "other_operating_assets": 2243.39,
+          "other_assets": 4998.206,
+          "gross_debt": 3121.562,
+          "debt_costs": 33.78684302660768,
+          "revolver": 0.0,
+          "floor_plan": 0.0,
+          "operating_liabilities": 2964.1888458125004,
+          "other_liabilities": 1228.034,
+          "equity": 14998.213342095087,
+          "nci": 334.705,
+          "assets": 22612.916344880978,
+          "debt": 3087.7751569733923,
+          "liabilities": 7279.998002785893,
+          "total_equity": 15332.918342095087,
+          "liabilities_equity": 22612.916344880978,
+          "balance_gap": 0.0,
+          "year": 2029,
+          "gross_profit": 5811.3719456624995,
+          "cost_of_sales": 8362.7059705875,
+          "sga": 1975.8664615252499,
+          "rd": 1417.4077916249998,
+          "depreciation": 419.93247527179705,
+          "amortization": 280.334,
+          "impairment": 0.0,
+          "operating_income": 2418.0976925122495,
+          "repayment": 93.629,
+          "debt_cost_amortization": 1.0134119795596725,
+          "cash_interest": 176.83550499999998,
+          "interest": 177.84891697955965,
+          "pretax": 2240.2487755326897,
+          "tax": 448.049755106538,
+          "net_income": 1792.1990204261517,
+          "change_inventory": 670.3582383937228,
+          "change_other_wc": -108.10737393749997,
+          "capex": 1417.4077916249998,
+          "intangible_purchases": 7.174,
+          "buyback": 0.0,
+          "operating_cash_flow": 1931.2280432212854,
+          "investing_cash_flow": -1424.5817916249998,
+          "fcfe_before_revolver": 413.0172515962855,
+          "opening_cash": 398.9759790850452,
+          "revolver_draw": 0.0,
+          "revolver_repayment": 0.0,
+          "net_revolver": 0.0,
+          "fcfe": 413.0172515962855,
+          "financing_cash_flow": -93.629,
+          "change_cash": 413.0172515962855,
+          "positive_fcfe": 413.0172515962855,
+          "fcfe_pv": 293.97752169241795,
+          "cash_gap": 0.0,
+          "equity_gap": -6.821210263296962e-13,
+          "ppe_gap": 3.979039320256561e-13,
+          "intangibles_gap": 1.7053025658242404e-13,
+          "debt_gap": 9.947598300641403e-14,
+          "fcfe_gap": 0.0,
+          "wc_gap": -1.7053025658242404e-13,
+          "cash_headroom": 511.9932306813307,
+          "revolver_headroom": 664.0,
+          "cash_floor_shortfall": 0.0,
+          "revolver_limit_excess": 0.0,
+          "negative_balance_check": 0.0,
+          "fcff": 647.9119732003742,
+          "fcff_identity_gap": 4.547473508864641e-13
+        },
+        {
+          "revenue": 15874.9672662,
+          "cash": 300.0,
+          "short_term_investments": 825.0,
+          "restricted_cash": 606.3779999999999,
+          "inventory": 5387.5061018583065,
+          "ppe": 6981.298629689656,
+          "intangibles": 1791.8340000000005,
+          "other_operating_assets": 2243.39,
+          "other_assets": 4998.206,
+          "gross_debt": 985.9369999999999,
+          "debt_costs": 10.671483908736871,
+          "revolver": 442.77223794838415,
+          "floor_plan": 0.0,
+          "operating_liabilities": 3049.2333133100005,
+          "other_liabilities": 1228.034,
+          "equity": 17103.60266419832,
+          "nci": 334.705,
+          "assets": 23133.61273154796,
+          "debt": 975.2655160912631,
+          "liabilities": 5695.305067349647,
+          "total_equity": 17438.30766419832,
+          "liabilities_equity": 23133.612731547968,
+          "balance_gap": -7.275957614183426e-12,
+          "year": 2030,
+          "gross_profit": 6588.111415472999,
+          "cost_of_sales": 9286.855850726999,
+          "sga": 2174.07676710609,
+          "rd": 1587.4967266200001,
+          "depreciation": 500.26711352210594,
+          "amortization": 280.334,
+          "impairment": 0.0,
+          "operating_income": 2826.537921746909,
+          "repayment": 2135.625,
+          "debt_cost_amortization": 23.115359117870806,
+          "cash_interest": 171.68591,
+          "interest": 194.80126911787082,
+          "pretax": 2631.736652629038,
+          "tax": 526.3473305258076,
+          "net_income": 2105.3893221032304,
+          "change_inventory": 536.1193495744219,
+          "change_other_wc": -85.04446749750005,
+          "capex": 1269.997381296,
+          "intangible_purchases": 7.174,
+          "buyback": 0.0,
+          "operating_cash_flow": 2458.030912666285,
+          "investing_cash_flow": -1277.171381296,
+          "fcfe_before_revolver": -954.7654686297149,
+          "opening_cash": 811.9932306813307,
+          "revolver_draw": 442.77223794838415,
+          "revolver_repayment": 0.0,
+          "net_revolver": 442.77223794838415,
+          "fcfe": -511.9932306813307,
+          "financing_cash_flow": -1692.8527620516159,
+          "change_cash": -511.9932306813307,
+          "positive_fcfe": 0.0,
+          "fcfe_pv": 0.0,
+          "cash_gap": 0.0,
+          "equity_gap": 1.8189894035458565e-12,
+          "ppe_gap": -5.115907697472721e-13,
+          "intangibles_gap": -5.684341886080802e-14,
+          "debt_gap": 0.0,
+          "fcfe_gap": 0.0,
+          "wc_gap": -8.526512829121202e-14,
+          "cash_headroom": 0.0,
+          "revolver_headroom": 221.22776205161585,
+          "cash_floor_shortfall": 0.0,
+          "revolver_limit_excess": 0.0,
+          "negative_balance_check": 0.0,
+          "fcff": 1313.5851875467113,
+          "fcff_identity_gap": 4.547473508864641e-13
+        },
+        {
+          "revenue": 17144.964647496,
+          "cash": 671.9774230396804,
+          "short_term_investments": 825.0,
+          "restricted_cash": 606.3779999999999,
+          "inventory": 5768.775764451356,
+          "ppe": 7619.186527393773,
+          "intangibles": 1518.6740000000004,
+          "other_operating_assets": 2243.39,
+          "other_assets": 4998.206,
+          "gross_debt": 0.0,
+          "debt_costs": -1.7763568394002505e-15,
+          "revolver": 0.0,
+          "floor_plan": 0.0,
+          "operating_liabilities": 3112.7331823748004,
+          "other_liabilities": 1228.034,
+          "equity": 19576.11553251001,
+          "nci": 334.705,
+          "assets": 24251.58771488481,
+          "debt": 1.7763568394002505e-15,
+          "liabilities": 4340.7671823748005,
+          "total_equity": 19910.820532510013,
+          "liabilities_equity": 24251.587714884816,
+          "balance_gap": -7.275957614183426e-12,
+          "year": 2031,
+          "gross_profit": 7200.88515194832,
+          "cost_of_sales": 9944.07949554768,
+          "sga": 2304.2832486234624,
+          "rd": 1714.4964647496,
+          "depreciation": 562.2596276206034,
+          "amortization": 280.334,
+          "impairment": 0.0,
+          "operating_income": 3182.1054385752577,
+          "repayment": 985.937,
+          "debt_cost_amortization": 10.671483908736873,
+          "cash_interest": 80.79286927690305,
+          "interest": 91.46435318563992,
+          "pretax": 3090.6410853896177,
+          "tax": 618.1282170779236,
+          "net_income": 2472.512868311694,
+          "change_inventory": 381.26966259304936,
+          "change_other_wc": -63.49986906479999,
+          "capex": 1200.1475253247202,
+          "intangible_purchases": 7.174,
+          "buyback": 0.0,
+          "operating_cash_flow": 3008.008186312785,
+          "investing_cash_flow": -1207.3215253247201,
+          "fcfe_before_revolver": 814.7496609880646,
+          "opening_cash": 300.0,
+          "revolver_draw": 0.0,
+          "revolver_repayment": 442.77223794838415,
+          "net_revolver": -442.77223794838415,
+          "fcfe": 371.9774230396805,
+          "financing_cash_flow": -1428.7092379483843,
+          "change_cash": 371.9774230396804,
+          "positive_fcfe": 371.9774230396805,
+          "fcfe_pv": 211.0699795537131,
+          "cash_gap": 0.0,
+          "equity_gap": -1.3642420526593924e-12,
+          "ppe_gap": 0.0,
+          "intangibles_gap": -5.684341886080802e-14,
+          "debt_gap": 1.1368683772161603e-13,
+          "fcfe_gap": 1.1368683772161603e-13,
+          "wc_gap": 9.237055564881302e-14,
+          "cash_headroom": 371.9774230396804,
+          "revolver_headroom": 0.0,
+          "cash_floor_shortfall": 0.0,
+          "revolver_limit_excess": 0.0,
+          "negative_balance_check": 1.7763568394002505e-15,
+          "fcff": 1863.1866596278403,
+          "fcff_identity_gap": 4.547473508864641e-13
+        }
+      ],
+      "checks": [
+        {
+          "check": "Opening assets reconcile to filing",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "Opening liabilities reconcile to filing",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "Historical cash-flow ties including restricted cash",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "Opening revenue ties to filing",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "Normalized core EBIT bridge",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 balance_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 cash_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 equity_gap",
+          "pass": true,
+          "gap": 3.410605131648481e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 ppe_gap",
+          "pass": true,
+          "gap": 3.410605131648481e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 intangibles_gap",
+          "pass": true,
+          "gap": 1.7053025658242404e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 debt_gap",
+          "pass": true,
+          "gap": -1.6697754290362354e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 fcfe_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 wc_gap",
+          "pass": true,
+          "gap": -4.263256414560601e-14,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 fcff_identity_gap",
+          "pass": true,
+          "gap": 3.410605131648481e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 cash_floor_shortfall",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 revolver_limit_excess",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2027 negative_balance_check",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 balance_gap",
+          "pass": true,
+          "gap": -3.637978807091713e-12,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 cash_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 equity_gap",
+          "pass": true,
+          "gap": 6.821210263296962e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 ppe_gap",
+          "pass": true,
+          "gap": -7.389644451905042e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 intangibles_gap",
+          "pass": true,
+          "gap": 1.7053025658242404e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 debt_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 fcfe_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 wc_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 fcff_identity_gap",
+          "pass": true,
+          "gap": -2.2737367544323206e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 cash_floor_shortfall",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 revolver_limit_excess",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2028 negative_balance_check",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 balance_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 cash_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 equity_gap",
+          "pass": true,
+          "gap": -6.821210263296962e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 ppe_gap",
+          "pass": true,
+          "gap": 3.979039320256561e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 intangibles_gap",
+          "pass": true,
+          "gap": 1.7053025658242404e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 debt_gap",
+          "pass": true,
+          "gap": 9.947598300641403e-14,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 fcfe_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 wc_gap",
+          "pass": true,
+          "gap": -1.7053025658242404e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 fcff_identity_gap",
+          "pass": true,
+          "gap": 4.547473508864641e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 cash_floor_shortfall",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 revolver_limit_excess",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2029 negative_balance_check",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 balance_gap",
+          "pass": true,
+          "gap": -7.275957614183426e-12,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 cash_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 equity_gap",
+          "pass": true,
+          "gap": 1.8189894035458565e-12,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 ppe_gap",
+          "pass": true,
+          "gap": -5.115907697472721e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 intangibles_gap",
+          "pass": true,
+          "gap": -5.684341886080802e-14,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 debt_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 fcfe_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 wc_gap",
+          "pass": true,
+          "gap": -8.526512829121202e-14,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 fcff_identity_gap",
+          "pass": true,
+          "gap": 4.547473508864641e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 cash_floor_shortfall",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 revolver_limit_excess",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2030 negative_balance_check",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 balance_gap",
+          "pass": true,
+          "gap": -7.275957614183426e-12,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 cash_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 equity_gap",
+          "pass": true,
+          "gap": -1.3642420526593924e-12,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 ppe_gap",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 intangibles_gap",
+          "pass": true,
+          "gap": -5.684341886080802e-14,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 debt_gap",
+          "pass": true,
+          "gap": 1.1368683772161603e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 fcfe_gap",
+          "pass": true,
+          "gap": 1.1368683772161603e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 wc_gap",
+          "pass": true,
+          "gap": 9.237055564881302e-14,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 fcff_identity_gap",
+          "pass": true,
+          "gap": 4.547473508864641e-13,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 cash_floor_shortfall",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 revolver_limit_excess",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        },
+        {
+          "check": "FY2031 negative_balance_check",
+          "pass": true,
+          "gap": 1.7763568394002505e-15,
+          "unit": "USD million"
+        },
+        {
+          "check": "Enterprise-equity bridge",
+          "pass": true,
+          "gap": 0.0,
+          "unit": "USD million"
+        }
+      ],
+      "bridge": {
+        "cash": 1162.018,
+        "operating_cash_retained": 300.0,
+        "short_term_investments": 825.0,
+        "gross_debt": 3257.482,
+        "nci": 334.705,
+        "preferred": 0.0,
+        "finance_leases": 14.233,
+        "pension_deficit": 49.0,
+        "excess_cash_and_investments": 1687.018,
+        "net_claims": 1968.402
+      },
+      "wacc_build": {
+        "risk_free": 0.05,
+        "risk_free_date": "2026-09-15",
+        "risk_free_source": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?field_tdr_date_value=202609&type=daily_treasury_yield_curve",
+        "equity_risk_premium": 0.0414,
+        "erp_date": "2026-09-01",
+        "erp_source": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/home.htm",
+        "beta": 1.75,
+        "beta_basis": "Analyst judgment; not a measured historical regression. Cyclical optical demand and concentrated AI customers justify above-market risk; 1.25\u20132.00 is a challenge band, not a statistical interval.",
+        "pretax_debt_cost": 0.055,
+        "debt_cost_basis": "5.5% judgment near filing interest/average debt proxy; current marginal credit yield is not observed.",
+        "tax_rate": 0.2,
+        "tax_basis": "20% normalized judgment retained from pro-forma; not FY2026 effective rate.",
+        "cost_of_equity": 0.12245,
+        "common_market_equity": 53103.83014782,
+        "nci_equity_proxy": 334.705,
+        "debt_including_finance_leases": 3271.715,
+        "equity_weight": 0.9423082248540255,
+        "debt_weight": 0.057691775145974455,
+        "calculated_wacc": 0.1179240802397983,
+        "rounded_panel_wacc_pct": 11.8,
+        "classification": "Calculated from sourced rate/ERP and explicit beta/debt-cost/tax judgments; not a fully observed WACC."
+      },
+      "limitations": [
+        "WACC build uses September 15 Treasury 5.00%, September 1 ERP 4.14%, and judgment beta 1.75 / debt cost 5.5% / tax 20%; beta is not a regression estimate. Rounded base WACC is 11.8%.",
+        "June 30 cash, debt and NCI and August 10 common shares are proxies at September 15; no actual interim balance sheet is asserted.",
+        "Actual common shares are used, not historical diluted EPS weighted-average shares. SBC is retained as an economic expense without a cash add-back or forecast share issuance.",
+        "FY2027 DCF uses a 288/365 remaining-year fraction under uniform cash generation; annual statements still show the full fiscal year. Seasonality and interim actual cash flows are not modeled.",
+        "Terminal reinvestment changes to g times closing modeled operating capital; this transition is an assumption, not company guidance.",
+        "Financing failures are shown separately from operating value: conditional DCF diagnostics do not make an unfunded scenario executable.",
+        "No new acquisitions, divestitures, refinancing, NCI earnings/distributions or incremental capacity constraints beyond the inherited lab conventions.",
+        "Debt maturity table conflicts with some narrative maturity dates; annual funding results follow the table and are conditional. Springing maturities, intrayear timing and covenants are not modeled.",
+        "The August 2026 ~$945m subsidiary facility was known before the cutoff but is excluded from parent funding capacity because its uses/guarantees are restricted. Funding failures are not company insolvency forecasts.",
+        "Gross debt and NCI book value proxy market claims; finance leases and $49m pension deficits are deducted separately. Operating lease costs remain expenses; strategic equity assets receive no separate value without a verified realizable amount."
+      ]
+    },
+    "MSFT": {
+      "ticker": "MSFT",
+      "name": "Microsoft \u2014 synthetic example",
+      "available": true,
+      "admissible": true,
+      "errors": [],
+      "provenance": {
+        "source": "Original synthetic software fixture authored with Codex; no company estimates or market quotes",
+        "source_url": "cases/reference.json",
+        "observed_on": "2026-12-10",
+        "available_on": "2026-12-10",
+        "price_as_of": "2026-12-10",
+        "financial_as_of": "2026-12-10",
+        "assumptions_as_of": "2026-12-10",
+        "data_type": "synthetic",
+        "verified": true,
+        "terms": "Original demo data; redistribution permitted by project author.",
+        "limitations": "Every price, FCFF, discount rate, share count and net-claims input is synthetic. Not actual company financials or investment evidence."
+      },
+      "price": 160.0,
+      "fair_value": 210.26206807693,
+      "valuation_gap": 0.31413792548081254,
+      "margin_of_safety": 0.23904486689696347,
+      "wacc": 0.09,
+      "terminal_growth": 0.025,
+      "shares_million": 7400.0,
+      "net_claims_million": -40000.0,
+      "fcff_million": [
+        80000,
+        88000,
+        96000,
+        104000,
+        112000
+      ],
+      "valuation": {
+        "dcf_cash_flows": [
+          80000.0,
+          88000.0,
+          96000.0,
+          104000.0,
+          112000.0
+        ],
+        "discount_times": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0
+        ],
+        "explicit_pv": 368060.48612235853,
+        "terminal_value": 1766153.8461538458,
+        "terminal_pv": 1147878.8176469235,
+        "enterprise_value": 1515939.303769282,
+        "terminal_share": 0.7572063174249782,
+        "equity_value": 1555939.303769282,
+        "per_share": 210.26206807693
+      },
+      "checks": [],
+      "limitations": [
+        "Uploaded/synthetic forecast is not a reconciled three-statement model. Sustainable final FCFF is an explicit assumption."
+      ],
+      "bridge": {
+        "net_claims": -40000.0
+      }
+    },
+    "AAPL": {
+      "ticker": "AAPL",
+      "name": "Apple \u2014 synthetic example",
+      "available": true,
+      "admissible": true,
+      "errors": [],
+      "provenance": {
+        "source": "Original synthetic software fixture authored with Codex; no company estimates or market quotes",
+        "source_url": "cases/reference.json",
+        "observed_on": "2026-12-10",
+        "available_on": "2026-12-10",
+        "price_as_of": "2026-12-10",
+        "financial_as_of": "2026-12-10",
+        "assumptions_as_of": "2026-12-10",
+        "data_type": "synthetic",
+        "verified": true,
+        "terms": "Original demo data; redistribution permitted by project author.",
+        "limitations": "Every price, FCFF, discount rate, share count and net-claims input is synthetic. Not actual company financials or investment evidence."
+      },
+      "price": 220.0,
+      "fair_value": 79.07834183309157,
+      "valuation_gap": -0.6405529916677656,
+      "margin_of_safety": -1.7820512532287007,
+      "wacc": 0.095,
+      "terminal_growth": 0.02,
+      "shares_million": 15000.0,
+      "net_claims_million": 20000.0,
+      "fcff_million": [
+        90000,
+        92000,
+        94000,
+        96000,
+        98000
+      ],
+      "valuation": {
+        "dcf_cash_flows": [
+          90000.0,
+          92000.0,
+          94000.0,
+          96000.0,
+          98000.0
+        ],
+        "discount_times": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0
+        ],
+        "explicit_pv": 359543.6952087086,
+        "terminal_value": 1332800.0,
+        "terminal_pv": 846631.432287665,
+        "enterprise_value": 1206175.1274963736,
+        "terminal_share": 0.7019141855834781,
+        "equity_value": 1186175.1274963736,
+        "per_share": 79.07834183309157
+      },
+      "checks": [],
+      "limitations": [
+        "Uploaded/synthetic forecast is not a reconciled three-statement model. Sustainable final FCFF is an explicit assumption."
+      ],
+      "bridge": {
+        "net_claims": 20000.0
+      }
+    },
+    "NVDA": {
+      "ticker": "NVDA",
+      "name": "NVIDIA \u2014 synthetic example",
+      "available": true,
+      "admissible": true,
+      "errors": [],
+      "provenance": {
+        "source": "Original synthetic software fixture authored with Codex; no company estimates or market quotes",
+        "source_url": "cases/reference.json",
+        "observed_on": "2026-12-10",
+        "available_on": "2026-12-10",
+        "price_as_of": "2026-12-10",
+        "financial_as_of": "2026-12-10",
+        "assumptions_as_of": "2026-12-10",
+        "data_type": "synthetic",
+        "verified": true,
+        "terms": "Original demo data; redistribution permitted by project author.",
+        "limitations": "Every price, FCFF, discount rate, share count and net-claims input is synthetic. Not actual company financials or investment evidence."
+      },
+      "price": 100.0,
+      "fair_value": 30.417181935309543,
+      "valuation_gap": -0.6958281806469045,
+      "margin_of_safety": -2.287615539555155,
+      "wacc": 0.12,
+      "terminal_growth": 0.03,
+      "shares_million": 24000.0,
+      "net_claims_million": -20000.0,
+      "fcff_million": [
+        45000,
+        55000,
+        63000,
+        70000,
+        76000
+      ],
+      "valuation": {
+        "dcf_cash_flows": [
+          45000.0,
+          55000.0,
+          63000.0,
+          70000.0,
+          76000.0
+        ],
+        "discount_times": [
+          1.0,
+          2.0,
+          3.0,
+          4.0,
+          5.0
+        ],
+        "explicit_pv": 216477.09682907414,
+        "terminal_value": 869777.7777777778,
+        "terminal_pv": 493535.2696183549,
+        "enterprise_value": 710012.366447429,
+        "terminal_share": 0.6951079909886293,
+        "equity_value": 730012.366447429,
+        "per_share": 30.417181935309543
+      },
+      "checks": [],
+      "limitations": [
+        "Uploaded/synthetic forecast is not a reconciled three-statement model. Sustainable final FCFF is an explicit assumption."
+      ],
+      "bridge": {
+        "net_claims": -20000.0
+      }
+    }
+  },
+  "investment": {
+    "signal": "ELIGIBLE FOR HYPOTHETICAL RESEARCH",
+    "eligible": true,
+    "errors": [],
+    "checks": [
+      {
+        "rule": "Minimum margin of safety",
+        "pass": true,
+        "actual": 0.23904486689696347,
+        "limit": 0.15
+      },
+      {
+        "rule": "Maximum direct stock position",
+        "pass": true,
+        "actual": 0.04,
+        "limit": 0.3
+      },
+      {
+        "rule": "Minimum cash",
+        "pass": true,
+        "actual": 0,
+        "limit": 0.0
+      },
+      {
+        "rule": "Maximum equity allocation",
+        "pass": true,
+        "actual": 1.0,
+        "limit": 1.0
+      },
+      {
+        "rule": "One-way turnover budget including used",
+        "pass": true,
+        "actual": 0.039999999999999994,
+        "limit": 0.15
+      },
+      {
+        "rule": "Adverse-scenario loss ceiling",
+        "pass": true,
+        "actual": 0.33,
+        "limit": 0.4
+      }
+    ],
+    "warnings": [
+      "Existing positions above the long-term target: VOO. Hold permitted; diversify new contributions. No immediate sale required.",
+      "ETF indirect stock exposures are unknown; direct-position limits do not establish total issuer exposure.",
+      "Constraints are hypothetical research presets, not adopted account requirements.",
+      "Synthetic company inputs: this signal cannot support a real security purchase."
+    ],
+    "before": {
+      "VOO": 0.5,
+      "QQQ": 0.3,
+      "SCHD": 0.2
+    },
+    "proposed": {
+      "VOO": 0.5,
+      "QQQ": 0.26,
+      "SCHD": 0.2,
+      "MSFT": 0.04
+    },
+    "one_way_turnover": 0.039999999999999994,
+    "before_scenario_loss": 0.33,
+    "proposed_scenario_loss": 0.33,
+    "scenario_definition": "One simultaneous user-assumed shock; not VaR, probability, historical estimate or maximum possible loss.",
+    "policy_classification": "research preset",
+    "policy_owner": "Codex-authored demonstration; analyst adoption pending",
+    "personal_concentration_target": {
+      "weight": 0.3,
+      "owner": "Nicolas Cerioni",
+      "classification": "analyst long-term target",
+      "confirmed": true,
+      "rule": "No additions when at or above target; existing overweight positions may remain while new money diversifies; additions below target must not cross it."
+    },
+    "objective": "Evaluate a user-specified, explicitly funded long-only proposal; no return-target or Sharpe optimization.",
+    "source": "QQQ",
+    "amount": 0.04,
+    "valuation_consumed": {
+      "ticker": "MSFT",
+      "fair_value": 210.26206807693,
+      "price": 160.0,
+      "margin_of_safety": 0.23904486689696347,
+      "admissible": true
+    },
+    "system_recommendation": "DEFER for live decision use; analyst review, sourced current inputs, valid AI briefing and evidence remain required."
+  },
+  "goal": {
+    "status": "scenario arithmetic only",
+    "years": 37.7056810403833,
+    "target": 5000000.0,
+    "target_basis": "nominal dollars",
+    "total_nominal_deposits": 682000.0,
+    "number_of_deposits": 446,
+    "contribution_phases": [
+      {
+        "months": 60,
+        "monthly_amount": 500
+      },
+      {
+        "months": 120,
+        "monthly_amount": 1000
+      },
+      {
+        "months": null,
+        "monthly_amount": 2000
+      }
+    ],
+    "first_deposit": "2027-06-30",
+    "last_deposit": "2064-07-31",
+    "rows": [
+      {
+        "annual_net_nominal_return_scenario": 0.0,
+        "final_nominal_balance": 687000.0,
+        "final_purchasing_power": 270773.4566178349,
+        "contribution_schedule_multiplier_required": 7.3240469208211145,
+        "target_met_in_this_path": false
+      },
+      {
+        "annual_net_nominal_return_scenario": 0.04,
+        "final_nominal_balance": 1338552.5057198256,
+        "final_purchasing_power": 527575.6751648055,
+        "contribution_schedule_multiplier_required": 3.7809592097969746,
+        "target_met_in_this_path": false
+      },
+      {
+        "annual_net_nominal_return_scenario": 0.07,
+        "final_nominal_balance": 2385885.116646028,
+        "final_purchasing_power": 940370.2476379785,
+        "contribution_schedule_multiplier_required": 2.1259107181450387,
+        "target_met_in_this_path": false
+      },
+      {
+        "annual_net_nominal_return_scenario": 0.08,
+        "final_nominal_balance": 2931925.0776135228,
+        "final_purchasing_power": 1155585.8628965465,
+        "contribution_schedule_multiplier_required": 1.7279686988706526,
+        "target_met_in_this_path": false
+      },
+      {
+        "annual_net_nominal_return_scenario": 0.1,
+        "final_nominal_balance": 4506870.3873017,
+        "final_purchasing_power": 1776333.1489057376,
+        "contribution_schedule_multiplier_required": 1.1140178268610135,
+        "target_met_in_this_path": false
+      },
+      {
+        "annual_net_nominal_return_scenario": 0.12,
+        "final_nominal_balance": 7072453.362486132,
+        "final_purchasing_power": 2787529.32129374,
+        "contribution_schedule_multiplier_required": 0.691310827065709,
+        "target_met_in_this_path": true
+      }
+    ],
+    "annual_paths": [
+      {
+        "date": "2026-12-10",
+        "4% scenario": 5000.0,
+        "7% scenario": 5000.0,
+        "10% scenario": 5000.0,
+        "12% scenario": 5000.0
+      },
+      {
+        "date": "2026-12-31",
+        "4% scenario": 5011.287670346625,
+        "7% scenario": 5019.488004655389,
+        "10% scenario": 5027.474439431517,
+        "12% scenario": 5032.6854587822445
+      },
+      {
+        "date": "2027-12-31",
+        "4% scenario": 8746.369274228322,
+        "7% scenario": 8930.89632829802,
+        "10% scenario": 9115.225885785801,
+        "12% scenario": 9238.009355463671
+      },
+      {
+        "date": "2028-12-31",
+        "4% scenario": 15206.678781874689,
+        "7% scenario": 15748.414044017281,
+        "10% scenario": 16300.237021534387,
+        "12% scenario": 16673.73861279324
+      },
+      {
+        "date": "2029-12-31",
+        "4% scenario": 21924.187870668055,
+        "7% scenario": 23040.95140973171,
+        "10% scenario": 24200.474718209793,
+        "12% scenario": 24997.72675055386
+      },
+      {
+        "date": "2030-12-31",
+        "4% scenario": 28910.209779933637,
+        "7% scenario": 30843.605043186195,
+        "10% scenario": 32890.169282864284,
+        "12% scenario": 34319.870325043405
+      },
+      {
+        "date": "2031-12-31",
+        "4% scenario": 36175.477526003095,
+        "7% scenario": 39192.05780667725,
+        "10% scenario": 42448.20975280638,
+        "12% scenario": 44759.86127471523
+      },
+      {
+        "date": "2032-12-31",
+        "4% scenario": 47270.018834372815,
+        "7% scenario": 51692.648477739254,
+        "10% scenario": 56559.06065281279,
+        "12% scenario": 60069.310848174384
+      },
+      {
+        "date": "2033-12-31",
+        "4% scenario": 61378.83284932894,
+        "7% scenario": 67690.42992625396,
+        "10% scenario": 74753.67549770106,
+        "12% scenario": 79921.5857205131
+      },
+      {
+        "date": "2034-12-31",
+        "4% scenario": 76051.6055273249,
+        "7% scenario": 84807.26338031686,
+        "10% scenario": 94766.44622612376,
+        "12% scenario": 102154.40892705365
+      },
+      {
+        "date": "2035-12-31",
+        "4% scenario": 91310.8794699771,
+        "7% scenario": 103121.42703088517,
+        "10% scenario": 116779.05796002566,
+        "12% scenario": 127053.23945967031
+      },
+      {
+        "date": "2036-12-31",
+        "4% scenario": 107190.40713934903,
+        "7% scenario": 122737.31197945993,
+        "10% scenario": 141025.15843764922,
+        "12% scenario": 154982.26653189817
+      },
+      {
+        "date": "2037-12-31",
+        "4% scenario": 123694.36379644937,
+        "7% scenario": 143704.6995843628,
+        "10% scenario": 167660.32198092568,
+        "12% scenario": 186215.85059927937
+      },
+      {
+        "date": "2038-12-31",
+        "4% scenario": 140858.0179533778,
+        "7% scenario": 166138.76537998128,
+        "10% scenario": 196957.09060449412,
+        "12% scenario": 221194.75136214693
+      },
+      {
+        "date": "2039-12-31",
+        "4% scenario": 158707.73909233318,
+        "7% scenario": 190142.10416523155,
+        "10% scenario": 229181.4338261284,
+        "12% scenario": 260368.0814525712
+      },
+      {
+        "date": "2040-12-31",
+        "4% scenario": 177288.78631644926,
+        "7% scenario": 215862.37342930786,
+        "10% scenario": 264691.9722044284,
+        "12% scenario": 304329.6398150597
+      },
+      {
+        "date": "2041-12-31",
+        "4% scenario": 196594.72109588308,
+        "7% scenario": 243343.90095527587,
+        "10% scenario": 303684.9430970149,
+        "12% scenario": 353471.93424298655
+      },
+      {
+        "date": "2042-12-31",
+        "4% scenario": 223741.8942827421,
+        "7% scenario": 279868.3594499685,
+        "10% scenario": 353745.1425621685,
+        "12% scenario": 415710.7125090876
+      },
+      {
+        "date": "2043-12-31",
+        "4% scenario": 257123.98944937153,
+        "7% scenario": 324208.9919221337,
+        "10% scenario": 414179.80757248786,
+        "12% scenario": 490858.2355626428
+      },
+      {
+        "date": "2044-12-31",
+        "4% scenario": 291869.3743251447,
+        "7% scenario": 371715.92888794886,
+        "10% scenario": 480773.0656758304,
+        "12% scenario": 575188.212935347
+      },
+      {
+        "date": "2045-12-31",
+        "4% scenario": 327974.6666733559,
+        "7% scenario": 422481.340140539,
+        "10% scenario": 553901.4077851817,
+        "12% scenario": 669459.181559938
+      },
+      {
+        "date": "2046-12-31",
+        "4% scenario": 365523.1627082681,
+        "7% scenario": 476797.8147363506,
+        "10% scenario": 634337.336594924,
+        "12% scenario": 775034.4767045865
+      },
+      {
+        "date": "2047-12-31",
+        "4% scenario": 404572.5502852016,
+        "7% scenario": 534913.7511529376,
+        "10% scenario": 722811.0864005891,
+        "12% scenario": 893269.635497388
+      },
+      {
+        "date": "2048-12-31",
+        "4% scenario": 445228.2279053083,
+        "7% scenario": 597201.345656781,
+        "10% scenario": 820333.9209277157,
+        "12% scenario": 1025993.8746384463
+      },
+      {
+        "date": "2049-12-31",
+        "4% scenario": 487463.5928406774,
+        "7% scenario": 663739.5631993609,
+        "10% scenario": 927393.9825077679,
+        "12% scenario": 1174322.3592866212
+      },
+      {
+        "date": "2050-12-31",
+        "4% scenario": 531387.1932235272,
+        "7% scenario": 734932.1589772133,
+        "10% scenario": 1045152.36787828,
+        "12% scenario": 1340437.376174278
+      },
+      {
+        "date": "2051-12-31",
+        "4% scenario": 577066.5113386781,
+        "7% scenario": 811104.7088406862,
+        "10% scenario": 1174678.141732813,
+        "12% scenario": 1526471.763979412
+      },
+      {
+        "date": "2052-12-31",
+        "4% scenario": 624636.3955178492,
+        "7% scenario": 892766.7302705531,
+        "10% scenario": 1317484.9691019985,
+        "12% scenario": 1735345.3109258849
+      },
+      {
+        "date": "2053-12-31",
+        "4% scenario": 674043.0783427273,
+        "7% scenario": 979979.8793645541,
+        "10% scenario": 1474224.461159105,
+        "12% scenario": 1968734.3435906796
+      },
+      {
+        "date": "2054-12-31",
+        "4% scenario": 725424.6491179039,
+        "7% scenario": 1073293.6274521037,
+        "10% scenario": 1646626.6551802412,
+        "12% scenario": 2230109.7846899726
+      },
+      {
+        "date": "2055-12-31",
+        "4% scenario": 778860.0482253939,
+        "7% scenario": 1173134.7141758667,
+        "10% scenario": 1836256.6974447216,
+        "12% scenario": 2522827.5719390824
+      },
+      {
+        "date": "2056-12-31",
+        "4% scenario": 834518.5761332952,
+        "7% scenario": 1280192.6571164015,
+        "10% scenario": 2045363.8187339688,
+        "12% scenario": 2851523.528967975
+      },
+      {
+        "date": "2057-12-31",
+        "4% scenario": 892314.6865776953,
+        "7% scenario": 1394506.4239950292,
+        "10% scenario": 2274838.96495253,
+        "12% scenario": 3218756.9807091323
+      },
+      {
+        "date": "2058-12-31",
+        "4% scenario": 952421.0278565631,
+        "7% scenario": 1516816.4902667312,
+        "10% scenario": 2527245.1592190466,
+        "12% scenario": 3630026.543547248
+      },
+      {
+        "date": "2059-12-31",
+        "4% scenario": 1014929.9447049944,
+        "7% scenario": 1647682.2006694984,
+        "10% scenario": 2804873.86086253,
+        "12% scenario": 4090612.72521207
+      },
+      {
+        "date": "2060-12-31",
+        "4% scenario": 1080051.04171774,
+        "7% scenario": 1788029.0161964905,
+        "10% scenario": 3111051.242480139,
+        "12% scenario": 4607851.5642675115
+      },
+      {
+        "date": "2061-12-31",
+        "4% scenario": 1147661.5958763384,
+        "7% scenario": 1937866.1647357414,
+        "10% scenario": 3447018.6599564855,
+        "12% scenario": 5185691.800653276
+      },
+      {
+        "date": "2062-12-31",
+        "4% scenario": 1217974.6846129845,
+        "7% scenario": 2098184.4891879205,
+        "10% scenario": 3816558.7109822617,
+        "12% scenario": 5832822.665997621
+      },
+      {
+        "date": "2063-12-31",
+        "4% scenario": 1291098.3338599687,
+        "7% scenario": 2269717.1525208773,
+        "10% scenario": 4223026.249822539,
+        "12% scenario": 6557553.016207676
+      },
+      {
+        "date": "2064-08-24",
+        "4% scenario": 1338552.5057198256,
+        "7% scenario": 2385885.116646028,
+        "10% scenario": 4506870.3873017,
+        "12% scenario": 7072453.362486132
+      }
+    ],
+    "required_annual_return": 0.10468483363148375,
+    "limitations": "Constant net nominal return scenarios, monthly end-of-month deposits and actual-days/365.25 compounding. Future contribution raises are personal estimates. No historical portfolio backtest, taxes, stochastic returns, unemployment, withdrawal or sequence-of-returns sustainability model. A path missing the target does not prove all feasible portfolios fail."
+  },
+  "monitoring": {
+    "status": "UNAVAILABLE",
+    "message": "No cash-flow-adjusted monthly account returns supplied; the personal calendar-year loss trigger cannot be evaluated."
+  },
+  "analyst_review": "Pending; provisional software output, not adopted personal judgment.",
+  "sensitivity": {
+    "COHR": [
+      {
+        "wacc_percent": 10.8,
+        "growth_percent": 2.5,
+        "fair_value": 86.21231771680698,
+        "admissible": false,
+        "errors": [
+          "price_as_of is future-dated or stale (86 days; limit 30).",
+          "assumptions_as_of is future-dated or stale (86 days; limit 30).",
+          "Source verification not confirmed; diagnostic only."
+        ]
+      },
+      {
+        "wacc_percent": 10.8,
+        "growth_percent": 3.0,
+        "fair_value": 89.36067932654692,
+        "admissible": false,
+        "errors": [
+          "price_as_of is future-dated or stale (86 days; limit 30).",
+          "assumptions_as_of is future-dated or stale (86 days; limit 30).",
+          "Source verification not confirmed; diagnostic only."
+        ]
+      },
+      {
+        "wacc_percent": 10.8,
+        "growth_percent": 3.4999999999999996,
+        "fair_value": 92.94032334857991,
+        "admissible": false,
+        "errors": [
+          "price_as_of is future-dated or stale (86 days; limit 30).",
+          "assumptions_as_of is future-dated or stale (86 days; limit 30).",
+          "Source verification not confirmed; diagnostic only."
+        ]
+      },
+      {
+        "wacc_percent": 11.8,
+        "growth_percent": 2.5,
+        "fair_value": 73.42676100463328,
+        "admissible": false,
+        "errors": [
+          "price_as_of is future-dated or stale (86 days; limit 30).",
+          "assumptions_as_of is future-dated or stale (86 days; limit 30).",
+          "Source verification not confirmed; diagnostic only."
+        ]
+      },
+      {
+        "wacc_percent": 11.8,
+        "growth_percent": 3.0,
+        "fair_value": 75.60225831132372,
+        "admissible": false,
+        "errors": [
+          "price_as_of is future-dated or stale (86 days; limit 30).",
+          "assumptions_as_of is future-dated or stale (86 days; limit 30).",
+          "Source verification not confirmed; diagnostic only."
+        ]
+      },
+      {
+        "wacc_percent": 11.8,
+        "growth_percent": 3.4999999999999996,
+        "fair_value": 78.03986372725392,
+        "admissible": false,
+        "errors": [
+          "price_as_of is future-dated or stale (86 days; limit 30).",
+          "assumptions_as_of is future-dated or stale (86 days; limit 30).",
+          "Source verification not confirmed; diagnostic only."
+        ]
+      },
+      {
+        "wacc_percent": 12.8,
+        "growth_percent": 2.5,
+        "fair_value": 63.20317602629043,
+        "admissible": false,
+        "errors": [
+          "price_as_of is future-dated or stale (86 days; limit 30).",
+          "assumptions_as_of is future-dated or stale (86 days; limit 30).",
+          "Source verification not confirmed; diagnostic only."
+        ]
+      },
+      {
+        "wacc_percent": 12.8,
+        "growth_percent": 3.0,
+        "fair_value": 64.73011939880212,
+        "admissible": false,
+        "errors": [
+          "price_as_of is future-dated or stale (86 days; limit 30).",
+          "assumptions_as_of is future-dated or stale (86 days; limit 30).",
+          "Source verification not confirmed; diagnostic only."
+        ]
+      },
+      {
+        "wacc_percent": 12.8,
+        "growth_percent": 3.4999999999999996,
+        "fair_value": 66.42125023072363,
+        "admissible": false,
+        "errors": [
+          "price_as_of is future-dated or stale (86 days; limit 30).",
+          "assumptions_as_of is future-dated or stale (86 days; limit 30).",
+          "Source verification not confirmed; diagnostic only."
+        ]
+      }
+    ],
+    "MSFT": [
+      {
+        "wacc_percent": 8.0,
+        "growth_percent": 2.0,
+        "fair_value": 231.65224531208708,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 8.0,
+        "growth_percent": 2.5,
+        "fair_value": 248.50796675213675,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 8.0,
+        "growth_percent": 3.0000000000000004,
+        "fair_value": 268.7348324801964,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 9.0,
+        "growth_percent": 2.0,
+        "fair_value": 198.47952818395382,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 9.0,
+        "growth_percent": 2.5,
+        "fair_value": 210.26206807693,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 9.0,
+        "growth_percent": 3.0000000000000004,
+        "fair_value": 224.00836461873564,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 10.0,
+        "growth_percent": 2.0,
+        "fair_value": 173.6260815148869,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 10.0,
+        "growth_percent": 2.5,
+        "fair_value": 182.2406656366085,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 10.0,
+        "growth_percent": 3.0000000000000004,
+        "fair_value": 192.08590463286177,
+        "admissible": true,
+        "errors": []
+      }
+    ],
+    "AAPL": [
+      {
+        "wacc_percent": 8.5,
+        "growth_percent": 1.5,
+        "fair_value": 86.27784571056415,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 8.5,
+        "growth_percent": 2.0,
+        "fair_value": 91.45837903351357,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 8.5,
+        "growth_percent": 2.5,
+        "fair_value": 97.50233457695454,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 9.5,
+        "growth_percent": 1.5,
+        "fair_value": 75.2913262352362,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 9.5,
+        "growth_percent": 2.0,
+        "fair_value": 79.07834183309157,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 9.5,
+        "growth_percent": 2.5,
+        "fair_value": 83.40635965921197,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 10.5,
+        "growth_percent": 1.5,
+        "fair_value": 66.74733521229123,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 10.5,
+        "growth_percent": 2.0,
+        "fair_value": 69.61147541764981,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 10.5,
+        "growth_percent": 2.5,
+        "fair_value": 72.83363314867823,
+        "admissible": true,
+        "errors": []
+      }
+    ],
+    "NVDA": [
+      {
+        "wacc_percent": 11.0,
+        "growth_percent": 2.5,
+        "fair_value": 32.76412450951531,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 11.0,
+        "growth_percent": 3.0,
+        "fair_value": 34.29793437578431,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 11.0,
+        "growth_percent": 3.4999999999999996,
+        "fair_value": 36.036252224222494,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 12.0,
+        "growth_percent": 2.5,
+        "fair_value": 29.24029660493023,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 12.0,
+        "growth_percent": 3.0,
+        "fair_value": 30.417181935309543,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 12.0,
+        "growth_percent": 3.4999999999999996,
+        "fair_value": 31.732524363380545,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 13.0,
+        "growth_percent": 2.5,
+        "fair_value": 26.392353492551678,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 13.0,
+        "growth_percent": 3.0,
+        "fair_value": 27.317199193020578,
+        "admissible": true,
+        "errors": []
+      },
+      {
+        "wacc_percent": 13.0,
+        "growth_percent": 3.4999999999999996,
+        "fair_value": 28.339397072486207,
+        "admissible": true,
+        "errors": []
+      }
+    ]
+  }
+}

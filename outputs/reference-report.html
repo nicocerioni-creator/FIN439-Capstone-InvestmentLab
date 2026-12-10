@@ -1,0 +1,712 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Executed research evidence</title><style>body{max-width:1100px;margin:3rem auto;padding:0 2rem;background:#f9faf7;color:#172b29;font:16px/1.6 system-ui}pre{white-space:pre-wrap;overflow-wrap:anywhere}</style><h1>Executed research evidence</h1><pre># Investment Research &amp; Portfolio Lab — executed reference
+
+OpenAI Codex assisted with implementation, tests and documentation. This run is AI-assisted software validation, not the personal AI-off experiment.
+Provisional analysis awaits Nicolas Cerioni’s review and adoption. Education, not investment advice.
+
+Generated UTC: 2026-12-10T18:23:13.263166+00:00
+Case: Personal investor research lab — reproducible demonstration
+Decision date: 2026-12-10; input SHA256: `371cce33eccb88426c80afc1cc211535f6e57e066030bb01d87bb7c7263adc6a`.
+
+**Research signal: ELIGIBLE FOR HYPOTHETICAL RESEARCH.** Proposed 4.0% addition to MSFT, funded from QQQ.
+**System-use recommendation: DEFER for live decision use; analyst review, sourced current inputs, valid AI briefing and evidence remain required.**
+
+## Company evidence
+
+| Company | Classification | Reference price | FCFF value/share | Valuation gap | Margin of safety | Eligible input |
+|---|---|---:|---:|---:|---:|---|
+| COHR | historical | $271.17 | $75.60 | -72.12% | -258.68% | False |
+| MSFT | synthetic | $160.00 | $210.26 | 31.41% | 23.90% | True |
+| AAPL | synthetic | $220.00 | $79.08 | -64.06% | -178.21% | True |
+| NVDA | synthetic | $100.00 | $30.42 | -69.58% | -228.76% | True |
+
+Valuation gap = value / reference price − 1. Margin of safety = (value − price) / value for positive value. Neither is a guaranteed return.
+
+## Material inputs and dates
+
+### COHR
+
+Validation: price_as_of is future-dated or stale (86 days; limit 30).; assumptions_as_of is future-dated or stale (86 days; limit 30).; Source verification not confirmed; diagnostic only.
+Signed forecast FCFF ($m): [-435.46718839999835, 0.9347304862771812, 647.9119732003742, 1313.5851875467113, 1863.1866596278403]
+WACC 11.80%; terminal growth 3.00%; terminal PV/EV 87.40%.
+Common shares 195.832246m; net claims 1,968.402m.
+Price date 2026-09-15; financial period 2026-06-30; assumption date 2026-09-15; asserted availability 2026-09-15; inspected/created 2026-12-10.
+Source: Project 1 frozen research/model; FY2026 SEC 10-K; inherited market reference (https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm).
+Terms: Selected factual filing inputs retained; no raw vendor price series redistributed. Inherited single price has not been reverified for this capstone.
+Limitations: Historical facts plus judgment forecasts, not current data. Revenue, cash capex and shares rechecked against filing on Dec 10; remaining inputs and market price inherited, not fully independently audited.
+
+### MSFT
+
+Validation: No deterministic input errors.
+Signed forecast FCFF ($m): [80000, 88000, 96000, 104000, 112000]
+WACC 9.00%; terminal growth 2.50%; terminal PV/EV 75.72%.
+Common shares 7,400.000000m; net claims -40,000.000m.
+Price date 2026-12-10; financial period 2026-12-10; assumption date 2026-12-10; asserted availability 2026-12-10; inspected/created 2026-12-10.
+Source: Original synthetic software fixture authored with Codex; no company estimates or market quotes (cases/reference.json).
+Terms: Original demo data; redistribution permitted by project author.
+Limitations: Every price, FCFF, discount rate, share count and net-claims input is synthetic. Not actual company financials or investment evidence.
+
+### AAPL
+
+Validation: No deterministic input errors.
+Signed forecast FCFF ($m): [90000, 92000, 94000, 96000, 98000]
+WACC 9.50%; terminal growth 2.00%; terminal PV/EV 70.19%.
+Common shares 15,000.000000m; net claims 20,000.000m.
+Price date 2026-12-10; financial period 2026-12-10; assumption date 2026-12-10; asserted availability 2026-12-10; inspected/created 2026-12-10.
+Source: Original synthetic software fixture authored with Codex; no company estimates or market quotes (cases/reference.json).
+Terms: Original demo data; redistribution permitted by project author.
+Limitations: Every price, FCFF, discount rate, share count and net-claims input is synthetic. Not actual company financials or investment evidence.
+
+### NVDA
+
+Validation: No deterministic input errors.
+Signed forecast FCFF ($m): [45000, 55000, 63000, 70000, 76000]
+WACC 12.00%; terminal growth 3.00%; terminal PV/EV 69.51%.
+Common shares 24,000.000000m; net claims -20,000.000m.
+Price date 2026-12-10; financial period 2026-12-10; assumption date 2026-12-10; asserted availability 2026-12-10; inspected/created 2026-12-10.
+Source: Original synthetic software fixture authored with Codex; no company estimates or market quotes (cases/reference.json).
+Terms: Original demo data; redistribution permitted by project author.
+Limitations: Every price, FCFF, discount rate, share count and net-claims input is synthetic. Not actual company financials or investment evidence.
+
+## Portfolio effects
+
+Policy: research preset; owner: Codex-authored demonstration; analyst adoption pending.
+Selection objective: Evaluate a user-specified, explicitly funded long-only proposal; no return-target or Sharpe optimization.
+
+| Asset | Before | Proposed diagnostic |
+|---|---:|---:|
+| MSFT | 0.0% | 4.0% |
+| QQQ | 30.0% | 26.0% |
+| SCHD | 20.0% | 20.0% |
+| VOO | 50.0% | 50.0% |
+
+One-way turnover: 4.00%.
+Assumed simultaneous loss: 33.00% → 33.00%. One simultaneous user-assumed shock; not VaR, probability, historical estimate or maximum possible loss.
+
+| Rule | Observed | Limit | Result |
+|---|---:|---:|---|
+| Minimum margin of safety | 23.90% | 15.00% | PASS |
+| Maximum direct stock position | 4.00% | 30.00% | PASS |
+| Minimum cash | 0.00% | 0.00% | PASS |
+| Maximum equity allocation | 100.00% | 100.00% | PASS |
+| One-way turnover budget including used | 4.00% | 15.00% | PASS |
+| Adverse-scenario loss ceiling | 33.00% | 40.00% | PASS |
+
+- Existing positions above the long-term target: VOO. Hold permitted; diversify new contributions. No immediate sale required.
+- ETF indirect stock exposures are unknown; direct-position limits do not establish total issuer exposure.
+- Constraints are hypothetical research presets, not adopted account requirements.
+- Synthetic company inputs: this signal cannot support a real security purchase.
+
+## Personal planning and monitoring
+
+{
+  &quot;status&quot;: &quot;scenario arithmetic only&quot;,
+  &quot;years&quot;: 37.7056810403833,
+  &quot;target&quot;: 5000000.0,
+  &quot;target_basis&quot;: &quot;nominal dollars&quot;,
+  &quot;total_nominal_deposits&quot;: 682000.0,
+  &quot;number_of_deposits&quot;: 446,
+  &quot;contribution_phases&quot;: [
+    {
+      &quot;months&quot;: 60,
+      &quot;monthly_amount&quot;: 500
+    },
+    {
+      &quot;months&quot;: 120,
+      &quot;monthly_amount&quot;: 1000
+    },
+    {
+      &quot;months&quot;: null,
+      &quot;monthly_amount&quot;: 2000
+    }
+  ],
+  &quot;first_deposit&quot;: &quot;2027-06-30&quot;,
+  &quot;last_deposit&quot;: &quot;2064-07-31&quot;,
+  &quot;rows&quot;: [
+    {
+      &quot;annual_net_nominal_return_scenario&quot;: 0.0,
+      &quot;final_nominal_balance&quot;: 687000.0,
+      &quot;final_purchasing_power&quot;: 270773.4566178349,
+      &quot;contribution_schedule_multiplier_required&quot;: 7.3240469208211145,
+      &quot;target_met_in_this_path&quot;: false
+    },
+    {
+      &quot;annual_net_nominal_return_scenario&quot;: 0.04,
+      &quot;final_nominal_balance&quot;: 1338552.5057198256,
+      &quot;final_purchasing_power&quot;: 527575.6751648055,
+      &quot;contribution_schedule_multiplier_required&quot;: 3.7809592097969746,
+      &quot;target_met_in_this_path&quot;: false
+    },
+    {
+      &quot;annual_net_nominal_return_scenario&quot;: 0.07,
+      &quot;final_nominal_balance&quot;: 2385885.116646028,
+      &quot;final_purchasing_power&quot;: 940370.2476379785,
+      &quot;contribution_schedule_multiplier_required&quot;: 2.1259107181450387,
+      &quot;target_met_in_this_path&quot;: false
+    },
+    {
+      &quot;annual_net_nominal_return_scenario&quot;: 0.08,
+      &quot;final_nominal_balance&quot;: 2931925.0776135228,
+      &quot;final_purchasing_power&quot;: 1155585.8628965465,
+      &quot;contribution_schedule_multiplier_required&quot;: 1.7279686988706526,
+      &quot;target_met_in_this_path&quot;: false
+    },
+    {
+      &quot;annual_net_nominal_return_scenario&quot;: 0.1,
+      &quot;final_nominal_balance&quot;: 4506870.3873017,
+      &quot;final_purchasing_power&quot;: 1776333.1489057376,
+      &quot;contribution_schedule_multiplier_required&quot;: 1.1140178268610135,
+      &quot;target_met_in_this_path&quot;: false
+    },
+    {
+      &quot;annual_net_nominal_return_scenario&quot;: 0.12,
+      &quot;final_nominal_balance&quot;: 7072453.362486132,
+      &quot;final_purchasing_power&quot;: 2787529.32129374,
+      &quot;contribution_schedule_multiplier_required&quot;: 0.691310827065709,
+      &quot;target_met_in_this_path&quot;: true
+    }
+  ],
+  &quot;annual_paths&quot;: [
+    {
+      &quot;date&quot;: &quot;2026-12-10&quot;,
+      &quot;4% scenario&quot;: 5000.0,
+      &quot;7% scenario&quot;: 5000.0,
+      &quot;10% scenario&quot;: 5000.0,
+      &quot;12% scenario&quot;: 5000.0
+    },
+    {
+      &quot;date&quot;: &quot;2026-12-31&quot;,
+      &quot;4% scenario&quot;: 5011.287670346625,
+      &quot;7% scenario&quot;: 5019.488004655389,
+      &quot;10% scenario&quot;: 5027.474439431517,
+      &quot;12% scenario&quot;: 5032.6854587822445
+    },
+    {
+      &quot;date&quot;: &quot;2027-12-31&quot;,
+      &quot;4% scenario&quot;: 8746.369274228322,
+      &quot;7% scenario&quot;: 8930.89632829802,
+      &quot;10% scenario&quot;: 9115.225885785801,
+      &quot;12% scenario&quot;: 9238.009355463671
+    },
+    {
+      &quot;date&quot;: &quot;2028-12-31&quot;,
+      &quot;4% scenario&quot;: 15206.678781874689,
+      &quot;7% scenario&quot;: 15748.414044017281,
+      &quot;10% scenario&quot;: 16300.237021534387,
+      &quot;12% scenario&quot;: 16673.73861279324
+    },
+    {
+      &quot;date&quot;: &quot;2029-12-31&quot;,
+      &quot;4% scenario&quot;: 21924.187870668055,
+      &quot;7% scenario&quot;: 23040.95140973171,
+      &quot;10% scenario&quot;: 24200.474718209793,
+      &quot;12% scenario&quot;: 24997.72675055386
+    },
+    {
+      &quot;date&quot;: &quot;2030-12-31&quot;,
+      &quot;4% scenario&quot;: 28910.209779933637,
+      &quot;7% scenario&quot;: 30843.605043186195,
+      &quot;10% scenario&quot;: 32890.169282864284,
+      &quot;12% scenario&quot;: 34319.870325043405
+    },
+    {
+      &quot;date&quot;: &quot;2031-12-31&quot;,
+      &quot;4% scenario&quot;: 36175.477526003095,
+      &quot;7% scenario&quot;: 39192.05780667725,
+      &quot;10% scenario&quot;: 42448.20975280638,
+      &quot;12% scenario&quot;: 44759.86127471523
+    },
+    {
+      &quot;date&quot;: &quot;2032-12-31&quot;,
+      &quot;4% scenario&quot;: 47270.018834372815,
+      &quot;7% scenario&quot;: 51692.648477739254,
+      &quot;10% scenario&quot;: 56559.06065281279,
+      &quot;12% scenario&quot;: 60069.310848174384
+    },
+    {
+      &quot;date&quot;: &quot;2033-12-31&quot;,
+      &quot;4% scenario&quot;: 61378.83284932894,
+      &quot;7% scenario&quot;: 67690.42992625396,
+      &quot;10% scenario&quot;: 74753.67549770106,
+      &quot;12% scenario&quot;: 79921.5857205131
+    },
+    {
+      &quot;date&quot;: &quot;2034-12-31&quot;,
+      &quot;4% scenario&quot;: 76051.6055273249,
+      &quot;7% scenario&quot;: 84807.26338031686,
+      &quot;10% scenario&quot;: 94766.44622612376,
+      &quot;12% scenario&quot;: 102154.40892705365
+    },
+    {
+      &quot;date&quot;: &quot;2035-12-31&quot;,
+      &quot;4% scenario&quot;: 91310.8794699771,
+      &quot;7% scenario&quot;: 103121.42703088517,
+      &quot;10% scenario&quot;: 116779.05796002566,
+      &quot;12% scenario&quot;: 127053.23945967031
+    },
+    {
+      &quot;date&quot;: &quot;2036-12-31&quot;,
+      &quot;4% scenario&quot;: 107190.40713934903,
+      &quot;7% scenario&quot;: 122737.31197945993,
+      &quot;10% scenario&quot;: 141025.15843764922,
+      &quot;12% scenario&quot;: 154982.26653189817
+    },
+    {
+      &quot;date&quot;: &quot;2037-12-31&quot;,
+      &quot;4% scenario&quot;: 123694.36379644937,
+      &quot;7% scenario&quot;: 143704.6995843628,
+      &quot;10% scenario&quot;: 167660.32198092568,
+      &quot;12% scenario&quot;: 186215.85059927937
+    },
+    {
+      &quot;date&quot;: &quot;2038-12-31&quot;,
+      &quot;4% scenario&quot;: 140858.0179533778,
+      &quot;7% scenario&quot;: 166138.76537998128,
+      &quot;10% scenario&quot;: 196957.09060449412,
+      &quot;12% scenario&quot;: 221194.75136214693
+    },
+    {
+      &quot;date&quot;: &quot;2039-12-31&quot;,
+      &quot;4% scenario&quot;: 158707.73909233318,
+      &quot;7% scenario&quot;: 190142.10416523155,
+      &quot;10% scenario&quot;: 229181.4338261284,
+      &quot;12% scenario&quot;: 260368.0814525712
+    },
+    {
+      &quot;date&quot;: &quot;2040-12-31&quot;,
+      &quot;4% scenario&quot;: 177288.78631644926,
+      &quot;7% scenario&quot;: 215862.37342930786,
+      &quot;10% scenario&quot;: 264691.9722044284,
+      &quot;12% scenario&quot;: 304329.6398150597
+    },
+    {
+      &quot;date&quot;: &quot;2041-12-31&quot;,
+      &quot;4% scenario&quot;: 196594.72109588308,
+      &quot;7% scenario&quot;: 243343.90095527587,
+      &quot;10% scenario&quot;: 303684.9430970149,
+      &quot;12% scenario&quot;: 353471.93424298655
+    },
+    {
+      &quot;date&quot;: &quot;2042-12-31&quot;,
+      &quot;4% scenario&quot;: 223741.8942827421,
+      &quot;7% scenario&quot;: 279868.3594499685,
+      &quot;10% scenario&quot;: 353745.1425621685,
+      &quot;12% scenario&quot;: 415710.7125090876
+    },
+    {
+      &quot;date&quot;: &quot;2043-12-31&quot;,
+      &quot;4% scenario&quot;: 257123.98944937153,
+      &quot;7% scenario&quot;: 324208.9919221337,
+      &quot;10% scenario&quot;: 414179.80757248786,
+      &quot;12% scenario&quot;: 490858.2355626428
+    },
+    {
+      &quot;date&quot;: &quot;2044-12-31&quot;,
+      &quot;4% scenario&quot;: 291869.3743251447,
+      &quot;7% scenario&quot;: 371715.92888794886,
+      &quot;10% scenario&quot;: 480773.0656758304,
+      &quot;12% scenario&quot;: 575188.212935347
+    },
+    {
+      &quot;date&quot;: &quot;2045-12-31&quot;,
+      &quot;4% scenario&quot;: 327974.6666733559,
+      &quot;7% scenario&quot;: 422481.340140539,
+      &quot;10% scenario&quot;: 553901.4077851817,
+      &quot;12% scenario&quot;: 669459.181559938
+    },
+    {
+      &quot;date&quot;: &quot;2046-12-31&quot;,
+      &quot;4% scenario&quot;: 365523.1627082681,
+      &quot;7% scenario&quot;: 476797.8147363506,
+      &quot;10% scenario&quot;: 634337.336594924,
+      &quot;12% scenario&quot;: 775034.4767045865
+    },
+    {
+      &quot;date&quot;: &quot;2047-12-31&quot;,
+      &quot;4% scenario&quot;: 404572.5502852016,
+      &quot;7% scenario&quot;: 534913.7511529376,
+      &quot;10% scenario&quot;: 722811.0864005891,
+      &quot;12% scenario&quot;: 893269.635497388
+    },
+    {
+      &quot;date&quot;: &quot;2048-12-31&quot;,
+      &quot;4% scenario&quot;: 445228.2279053083,
+      &quot;7% scenario&quot;: 597201.345656781,
+      &quot;10% scenario&quot;: 820333.9209277157,
+      &quot;12% scenario&quot;: 1025993.8746384463
+    },
+    {
+      &quot;date&quot;: &quot;2049-12-31&quot;,
+      &quot;4% scenario&quot;: 487463.5928406774,
+      &quot;7% scenario&quot;: 663739.5631993609,
+      &quot;10% scenario&quot;: 927393.9825077679,
+      &quot;12% scenario&quot;: 1174322.3592866212
+    },
+    {
+      &quot;date&quot;: &quot;2050-12-31&quot;,
+      &quot;4% scenario&quot;: 531387.1932235272,
+      &quot;7% scenario&quot;: 734932.1589772133,
+      &quot;10% scenario&quot;: 1045152.36787828,
+      &quot;12% scenario&quot;: 1340437.376174278
+    },
+    {
+      &quot;date&quot;: &quot;2051-12-31&quot;,
+      &quot;4% scenario&quot;: 577066.5113386781,
+      &quot;7% scenario&quot;: 811104.7088406862,
+      &quot;10% scenario&quot;: 1174678.141732813,
+      &quot;12% scenario&quot;: 1526471.763979412
+    },
+    {
+      &quot;date&quot;: &quot;2052-12-31&quot;,
+      &quot;4% scenario&quot;: 624636.3955178492,
+      &quot;7% scenario&quot;: 892766.7302705531,
+      &quot;10% scenario&quot;: 1317484.9691019985,
+      &quot;12% scenario&quot;: 1735345.3109258849
+    },
+    {
+      &quot;date&quot;: &quot;2053-12-31&quot;,
+      &quot;4% scenario&quot;: 674043.0783427273,
+      &quot;7% scenario&quot;: 979979.8793645541,
+      &quot;10% scenario&quot;: 1474224.461159105,
+      &quot;12% scenario&quot;: 1968734.3435906796
+    },
+    {
+      &quot;date&quot;: &quot;2054-12-31&quot;,
+      &quot;4% scenario&quot;: 725424.6491179039,
+      &quot;7% scenario&quot;: 1073293.6274521037,
+      &quot;10% scenario&quot;: 1646626.6551802412,
+      &quot;12% scenario&quot;: 2230109.7846899726
+    },
+    {
+      &quot;date&quot;: &quot;2055-12-31&quot;,
+      &quot;4% scenario&quot;: 778860.0482253939,
+      &quot;7% scenario&quot;: 1173134.7141758667,
+      &quot;10% scenario&quot;: 1836256.6974447216,
+      &quot;12% scenario&quot;: 2522827.5719390824
+    },
+    {
+      &quot;date&quot;: &quot;2056-12-31&quot;,
+      &quot;4% scenario&quot;: 834518.5761332952,
+      &quot;7% scenario&quot;: 1280192.6571164015,
+      &quot;10% scenario&quot;: 2045363.8187339688,
+      &quot;12% scenario&quot;: 2851523.528967975
+    },
+    {
+      &quot;date&quot;: &quot;2057-12-31&quot;,
+      &quot;4% scenario&quot;: 892314.6865776953,
+      &quot;7% scenario&quot;: 1394506.4239950292,
+      &quot;10% scenario&quot;: 2274838.96495253,
+      &quot;12% scenario&quot;: 3218756.9807091323
+    },
+    {
+      &quot;date&quot;: &quot;2058-12-31&quot;,
+      &quot;4% scenario&quot;: 952421.0278565631,
+      &quot;7% scenario&quot;: 1516816.4902667312,
+      &quot;10% scenario&quot;: 2527245.1592190466,
+      &quot;12% scenario&quot;: 3630026.543547248
+    },
+    {
+      &quot;date&quot;: &quot;2059-12-31&quot;,
+      &quot;4% scenario&quot;: 1014929.9447049944,
+      &quot;7% scenario&quot;: 1647682.2006694984,
+      &quot;10% scenario&quot;: 2804873.86086253,
+      &quot;12% scenario&quot;: 4090612.72521207
+    },
+    {
+      &quot;date&quot;: &quot;2060-12-31&quot;,
+      &quot;4% scenario&quot;: 1080051.04171774,
+      &quot;7% scenario&quot;: 1788029.0161964905,
+      &quot;10% scenario&quot;: 3111051.242480139,
+      &quot;12% scenario&quot;: 4607851.5642675115
+    },
+    {
+      &quot;date&quot;: &quot;2061-12-31&quot;,
+      &quot;4% scenario&quot;: 1147661.5958763384,
+      &quot;7% scenario&quot;: 1937866.1647357414,
+      &quot;10% scenario&quot;: 3447018.6599564855,
+      &quot;12% scenario&quot;: 5185691.800653276
+    },
+    {
+      &quot;date&quot;: &quot;2062-12-31&quot;,
+      &quot;4% scenario&quot;: 1217974.6846129845,
+      &quot;7% scenario&quot;: 2098184.4891879205,
+      &quot;10% scenario&quot;: 3816558.7109822617,
+      &quot;12% scenario&quot;: 5832822.665997621
+    },
+    {
+      &quot;date&quot;: &quot;2063-12-31&quot;,
+      &quot;4% scenario&quot;: 1291098.3338599687,
+      &quot;7% scenario&quot;: 2269717.1525208773,
+      &quot;10% scenario&quot;: 4223026.249822539,
+      &quot;12% scenario&quot;: 6557553.016207676
+    },
+    {
+      &quot;date&quot;: &quot;2064-08-24&quot;,
+      &quot;4% scenario&quot;: 1338552.5057198256,
+      &quot;7% scenario&quot;: 2385885.116646028,
+      &quot;10% scenario&quot;: 4506870.3873017,
+      &quot;12% scenario&quot;: 7072453.362486132
+    }
+  ],
+  &quot;required_annual_return&quot;: 0.10468483363148375,
+  &quot;limitations&quot;: &quot;Constant net nominal return scenarios, monthly end-of-month deposits and actual-days/365.25 compounding. Future contribution raises are personal estimates. No historical portfolio backtest, taxes, stochastic returns, unemployment, withdrawal or sequence-of-returns sustainability model. A path missing the target does not prove all feasible portfolios fail.&quot;
+}
+
+{
+  &quot;status&quot;: &quot;UNAVAILABLE&quot;,
+  &quot;message&quot;: &quot;No cash-flow-adjusted monthly account returns supplied; the personal calendar-year loss trigger cannot be evaluated.&quot;
+}
+
+No retirement withdrawal sustainability, tax, performance guarantee, ETF look-through, actual-trade or risk-probability claim is made.
+
+## Exact replay inputs
+
+```json
+{
+  &quot;schema_version&quot;: 1,
+  &quot;name&quot;: &quot;Personal investor research lab \u2014 reproducible demonstration&quot;,
+  &quot;decision_date&quot;: &quot;2026-12-10&quot;,
+  &quot;selected&quot;: [
+    &quot;COHR&quot;,
+    &quot;MSFT&quot;,
+    &quot;AAPL&quot;,
+    &quot;NVDA&quot;
+  ],
+  &quot;companies&quot;: {
+    &quot;MSFT&quot;: {
+      &quot;ticker&quot;: &quot;MSFT&quot;,
+      &quot;name&quot;: &quot;Microsoft \u2014 synthetic example&quot;,
+      &quot;currency&quot;: &quot;USD&quot;,
+      &quot;units&quot;: &quot;millions&quot;,
+      &quot;engine&quot;: &quot;signed_fcff&quot;,
+      &quot;reference_price&quot;: 160,
+      &quot;inputs&quot;: {
+        &quot;fcff_million&quot;: [
+          80000,
+          88000,
+          96000,
+          104000,
+          112000
+        ],
+        &quot;wacc&quot;: 0.09,
+        &quot;terminal_growth&quot;: 0.025,
+        &quot;shares_million&quot;: 7400,
+        &quot;net_claims_million&quot;: -40000,
+        &quot;terminal_policy&quot;: &quot;last_fcff_grows&quot;
+      },
+      &quot;provenance&quot;: {
+        &quot;source&quot;: &quot;Original synthetic software fixture authored with Codex; no company estimates or market quotes&quot;,
+        &quot;source_url&quot;: &quot;cases/reference.json&quot;,
+        &quot;observed_on&quot;: &quot;2026-12-10&quot;,
+        &quot;available_on&quot;: &quot;2026-12-10&quot;,
+        &quot;price_as_of&quot;: &quot;2026-12-10&quot;,
+        &quot;financial_as_of&quot;: &quot;2026-12-10&quot;,
+        &quot;assumptions_as_of&quot;: &quot;2026-12-10&quot;,
+        &quot;data_type&quot;: &quot;synthetic&quot;,
+        &quot;verified&quot;: true,
+        &quot;terms&quot;: &quot;Original demo data; redistribution permitted by project author.&quot;,
+        &quot;limitations&quot;: &quot;Every price, FCFF, discount rate, share count and net-claims input is synthetic. Not actual company financials or investment evidence.&quot;
+      }
+    },
+    &quot;AAPL&quot;: {
+      &quot;ticker&quot;: &quot;AAPL&quot;,
+      &quot;name&quot;: &quot;Apple \u2014 synthetic example&quot;,
+      &quot;currency&quot;: &quot;USD&quot;,
+      &quot;units&quot;: &quot;millions&quot;,
+      &quot;engine&quot;: &quot;signed_fcff&quot;,
+      &quot;reference_price&quot;: 220,
+      &quot;inputs&quot;: {
+        &quot;fcff_million&quot;: [
+          90000,
+          92000,
+          94000,
+          96000,
+          98000
+        ],
+        &quot;wacc&quot;: 0.095,
+        &quot;terminal_growth&quot;: 0.02,
+        &quot;shares_million&quot;: 15000,
+        &quot;net_claims_million&quot;: 20000,
+        &quot;terminal_policy&quot;: &quot;last_fcff_grows&quot;
+      },
+      &quot;provenance&quot;: {
+        &quot;source&quot;: &quot;Original synthetic software fixture authored with Codex; no company estimates or market quotes&quot;,
+        &quot;source_url&quot;: &quot;cases/reference.json&quot;,
+        &quot;observed_on&quot;: &quot;2026-12-10&quot;,
+        &quot;available_on&quot;: &quot;2026-12-10&quot;,
+        &quot;price_as_of&quot;: &quot;2026-12-10&quot;,
+        &quot;financial_as_of&quot;: &quot;2026-12-10&quot;,
+        &quot;assumptions_as_of&quot;: &quot;2026-12-10&quot;,
+        &quot;data_type&quot;: &quot;synthetic&quot;,
+        &quot;verified&quot;: true,
+        &quot;terms&quot;: &quot;Original demo data; redistribution permitted by project author.&quot;,
+        &quot;limitations&quot;: &quot;Every price, FCFF, discount rate, share count and net-claims input is synthetic. Not actual company financials or investment evidence.&quot;
+      }
+    },
+    &quot;NVDA&quot;: {
+      &quot;ticker&quot;: &quot;NVDA&quot;,
+      &quot;name&quot;: &quot;NVIDIA \u2014 synthetic example&quot;,
+      &quot;currency&quot;: &quot;USD&quot;,
+      &quot;units&quot;: &quot;millions&quot;,
+      &quot;engine&quot;: &quot;signed_fcff&quot;,
+      &quot;reference_price&quot;: 100,
+      &quot;inputs&quot;: {
+        &quot;fcff_million&quot;: [
+          45000,
+          55000,
+          63000,
+          70000,
+          76000
+        ],
+        &quot;wacc&quot;: 0.12,
+        &quot;terminal_growth&quot;: 0.03,
+        &quot;shares_million&quot;: 24000,
+        &quot;net_claims_million&quot;: -20000,
+        &quot;terminal_policy&quot;: &quot;last_fcff_grows&quot;
+      },
+      &quot;provenance&quot;: {
+        &quot;source&quot;: &quot;Original synthetic software fixture authored with Codex; no company estimates or market quotes&quot;,
+        &quot;source_url&quot;: &quot;cases/reference.json&quot;,
+        &quot;observed_on&quot;: &quot;2026-12-10&quot;,
+        &quot;available_on&quot;: &quot;2026-12-10&quot;,
+        &quot;price_as_of&quot;: &quot;2026-12-10&quot;,
+        &quot;financial_as_of&quot;: &quot;2026-12-10&quot;,
+        &quot;assumptions_as_of&quot;: &quot;2026-12-10&quot;,
+        &quot;data_type&quot;: &quot;synthetic&quot;,
+        &quot;verified&quot;: true,
+        &quot;terms&quot;: &quot;Original demo data; redistribution permitted by project author.&quot;,
+        &quot;limitations&quot;: &quot;Every price, FCFF, discount rate, share count and net-claims input is synthetic. Not actual company financials or investment evidence.&quot;
+      }
+    },
+    &quot;COHR&quot;: {
+      &quot;ticker&quot;: &quot;COHR&quot;,
+      &quot;name&quot;: &quot;Coherent \u2014 inherited dated model&quot;,
+      &quot;engine&quot;: &quot;cohr_project1&quot;,
+      &quot;currency&quot;: &quot;USD&quot;,
+      &quot;units&quot;: &quot;millions&quot;,
+      &quot;reference_price&quot;: 271.17,
+      &quot;controls&quot;: {},
+      &quot;provenance&quot;: {
+        &quot;source&quot;: &quot;Project 1 frozen research/model; FY2026 SEC 10-K; inherited market reference&quot;,
+        &quot;source_url&quot;: &quot;https://www.sec.gov/Archives/edgar/data/820318/000082031826000020/iivi-20260630.htm&quot;,
+        &quot;observed_on&quot;: &quot;2026-12-10&quot;,
+        &quot;available_on&quot;: &quot;2026-09-15&quot;,
+        &quot;price_as_of&quot;: &quot;2026-09-15&quot;,
+        &quot;financial_as_of&quot;: &quot;2026-06-30&quot;,
+        &quot;assumptions_as_of&quot;: &quot;2026-09-15&quot;,
+        &quot;data_type&quot;: &quot;historical&quot;,
+        &quot;verified&quot;: false,
+        &quot;terms&quot;: &quot;Selected factual filing inputs retained; no raw vendor price series redistributed. Inherited single price has not been reverified for this capstone.&quot;,
+        &quot;limitations&quot;: &quot;Historical facts plus judgment forecasts, not current data. Revenue, cash capex and shares rechecked against filing on Dec 10; remaining inputs and market price inherited, not fully independently audited.&quot;
+      }
+    }
+  },
+  &quot;intended_user&quot;: &quot;A student building a personal long-term brokerage account; target $5 million by August 2064. No guarantee or recommendation of a path.&quot;,
+  &quot;strategy&quot;: {
+    &quot;owner&quot;: &quot;Nicolas Cerioni&quot;,
+    &quot;recorded_on&quot;: &quot;2026-12-10&quot;,
+    &quot;rules&quot;: &quot;Long-only individual stocks and ETFs; diversified growth; no borrowing/options. No additional money at or above thirty percent; existing overweight can dilute through diversified contributions.&quot;,
+    &quot;themes&quot;: [
+      &quot;nuclear energy&quot;,
+      &quot;space&quot;,
+      &quot;defense&quot;,
+      &quot;AI infrastructure&quot;,
+      &quot;technology&quot;,
+      &quot;healthcare&quot;,
+      &quot;robotics&quot;
+    ]
+  },
+  &quot;portfolio&quot;: {
+    &quot;provenance&quot;: {
+      &quot;allocation&quot;: &quot;Nicolas Cerioni user-reported holdings weights, supplied 2026-12-10; not broker-verified&quot;,
+      &quot;shocks&quot;: &quot;Codex-authored hypothetical simultaneous losses on 2026-12-10; not historical returns or forecasts&quot;,
+      &quot;capital&quot;: &quot;User-authorized publication of personal planning amounts; no account identifiers&quot;
+    },
+    &quot;weights&quot;: {
+      &quot;VOO&quot;: 0.5,
+      &quot;QQQ&quot;: 0.3,
+      &quot;SCHD&quot;: 0.2
+    },
+    &quot;asset_types&quot;: {
+      &quot;VOO&quot;: &quot;equity ETF&quot;,
+      &quot;QQQ&quot;: &quot;equity ETF&quot;,
+      &quot;SCHD&quot;: &quot;equity ETF&quot;,
+      &quot;BONDS&quot;: &quot;bond&quot;,
+      &quot;CASH&quot;: &quot;cash&quot;,
+      &quot;COHR&quot;: &quot;stock&quot;,
+      &quot;MSFT&quot;: &quot;stock&quot;,
+      &quot;AAPL&quot;: &quot;stock&quot;,
+      &quot;NVDA&quot;: &quot;stock&quot;
+    },
+    &quot;shocks&quot;: {
+      &quot;VOO&quot;: -0.3,
+      &quot;QQQ&quot;: -0.4,
+      &quot;SCHD&quot;: -0.3,
+      &quot;BONDS&quot;: -0.1,
+      &quot;CASH&quot;: 0.0,
+      &quot;COHR&quot;: -0.55,
+      &quot;MSFT&quot;: -0.4,
+      &quot;AAPL&quot;: -0.35,
+      &quot;NVDA&quot;: -0.6
+    },
+    &quot;turnover_used&quot;: 0,
+    &quot;classification&quot;: &quot;User-reported starting allocation; not independently verified brokerage holdings&quot;
+  },
+  &quot;proposal&quot;: {
+    &quot;ticker&quot;: &quot;MSFT&quot;,
+    &quot;source&quot;: &quot;QQQ&quot;,
+    &quot;amount&quot;: 0.04
+  },
+  &quot;policy&quot;: {
+    &quot;owner&quot;: &quot;Codex-authored demonstration; analyst adoption pending&quot;,
+    &quot;classification&quot;: &quot;research preset&quot;,
+    &quot;confirmed_by_analyst&quot;: false,
+    &quot;max_direct_stock_weight&quot;: 0.3,
+    &quot;min_cash_weight&quot;: 0.0,
+    &quot;max_equity_weight&quot;: 1.0,
+    &quot;turnover_budget&quot;: 0.15,
+    &quot;max_scenario_loss&quot;: 0.4,
+    &quot;concentration_target&quot;: {
+      &quot;weight&quot;: 0.3,
+      &quot;owner&quot;: &quot;Nicolas Cerioni&quot;,
+      &quot;classification&quot;: &quot;analyst long-term target&quot;,
+      &quot;confirmed&quot;: true,
+      &quot;rule&quot;: &quot;No additions when at or above target; existing overweight positions may remain while new money diversifies; additions below target must not cross it.&quot;
+    },
+    &quot;minimum_margin_of_safety&quot;: 0.15,
+    &quot;max_data_age_days&quot;: 30
+  },
+  &quot;goal&quot;: {
+    &quot;provenance&quot;: &quot;Nicolas Cerioni supplied nominal target, starting balance and contribution estimates on 2026-12-10. June 2027 month-end start is the explicit implementation assumption after May graduation. Future pay raises are estimates, not guaranteed.&quot;,
+    &quot;target&quot;: 5000000,
+    &quot;target_date&quot;: &quot;2064-08-24&quot;,
+    &quot;start_date&quot;: &quot;2026-12-10&quot;,
+    &quot;starting_balance&quot;: 5000,
+    &quot;contribution_start&quot;: &quot;2027-06-01&quot;,
+    &quot;phases&quot;: [
+      {
+        &quot;months&quot;: 60,
+        &quot;monthly_amount&quot;: 500
+      },
+      {
+        &quot;months&quot;: 120,
+        &quot;monthly_amount&quot;: 1000
+      },
+      {
+        &quot;months&quot;: null,
+        &quot;monthly_amount&quot;: 2000
+      }
+    ],
+    &quot;funding_confirmed&quot;: true,
+    &quot;target_basis&quot;: &quot;nominal dollars \u2014 analyst supplied target&quot;,
+    &quot;inflation&quot;: 0.025
+  },
+  &quot;monitoring&quot;: {
+    &quot;rule_owner&quot;: &quot;Nicolas Cerioni; instruction supplied Dec 10, 2026&quot;,
+    &quot;loss_review_threshold&quot;: -0.2,
+    &quot;year&quot;: 2026,
+    &quot;monthly_returns&quot;: [],
+    &quot;cash_flow_adjusted_confirmed&quot;: false
+  }
+}
+```
+</pre></html>
