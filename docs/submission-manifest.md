@@ -28,3 +28,5 @@ A final current-version clean-clone check is recorded separately when executed. 
 ## Final attachment boundary
 
 Attach the same decision-memo.md, validation-and-ai-use.md, launch-post.md and submission-manifest.md as the final repository revision, plus three separate corrected transcripts and three YouTube links. Videos must be Unlisted or Public with face visible and captions enabled. Verify actual titles, durations and per-video timestamp indices. Confirm logged-out access and retain the real Brightspace receipt. The manifest is not a claim that these outstanding steps have been completed.
+
+Current-version reproduction is now complete: [actual clean-clone record](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/cold-start.json) and [command log](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/cold-start-log.txt) identify source commit abf7f3d9dcf867a768ca9fa9718c5ea147bbe933, 89 passing tests, exact result replay and HTTP 200. This is same-host/new-environment evidence, not a fresh OS or completed submission.

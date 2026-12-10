@@ -56,3 +56,9 @@ Nicolas confirmed in chat that the new record has **not started**. No prediction
 Codex assisted reuse inspection, development, financial source mapping, tests, interface revision and draft documentation. Purdue models provide research synthesis through the documented API. Prompt, model, response and actual timestamp are preserved for genuine interactions; unsupported personal reflections, experiments or endorsements are not supplied by AI.
 
 Current app execution and tests are verified locally. A fresh installation of the final published revision still needs a current record; older cold-clone checks concern archived commits. User adoption of judgments, the personal locked record, AI challenge, recordings, corrected transcripts and Brightspace receipt remain outstanding. No submission-complete claim is made.
+
+## Current-version clean-clone result
+
+Executed December 10, 2026, **23:14:21–23:15:03 UTC** against published commit `abf7f3d9dcf867a768ca9fa9718c5ea147bbe933`. A fresh anonymous GitHub clone and new virtual environment installed the locked dependencies without copying a local key. The full suite returned **89 passed in 23.14s**. `scripts/reproduce_library.py` exactly reproduced the committed current-library results; health and HTTP root both returned 200. [Machine-readable record](../outputs/library/cold-start.json); [actual command log](../outputs/library/cold-start-log.txt).
+
+This reused the same macOS 15.7.3 ARM64 host, preinstalled Python 3.11.7, network and download caches. It was not a fresh OS/container and does not verify Windows/Linux. Later additions of this documentation and run record are not misrepresented as the earlier tested source commit. Personal evidence, judgments and recordings remain pending.

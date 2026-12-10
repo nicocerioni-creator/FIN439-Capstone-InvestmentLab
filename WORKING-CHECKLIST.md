@@ -13,7 +13,8 @@ This status supersedes earlier interface/source-access entries below. The user c
 - [x] Updated current memo, validation, launch draft, recording guide, reuse map and manifest; personal adoption still pending.
 - [x] Current same-prompt Purdue comparison: gpt-oss accepted, Qwen rejected. Actual failures and Codex technical checks preserved; personal challenge remains pending.
 - [x] Prepared current-library baseline and neutral runner/protocol for a FUTURE AI-off experiment. No selected personal changed input or prediction generated.
-- [ ] Publish matching revision, verify fresh installation and complete personal evidence/videos. Earlier synthetic reference evidence remains archived.
+- [x] Published current app and draft package. Fresh anonymous clone of abf7f3d installed, passed 89 tests, reproduced current-library results exactly and served HTTP 200; actual record is outputs/library/cold-start.json.
+- [ ] Complete personal AI challenge, AI-off locked experiment, final judgment adoption, videos/transcripts and submission. Earlier synthetic reference evidence remains archived.
 
 # Working checklist — not a completed-submission claim
 

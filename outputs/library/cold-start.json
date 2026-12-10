@@ -1,0 +1,74 @@
+{
+  "started_at_utc": "2026-12-10T23:14:21.109362+00:00",
+  "host": "macOS-15.7.3-arm64-arm-64bit",
+  "host_python": "3.11.7 (main, Dec 15 2023, 12:09:56) [Clang 14.0.6 ]",
+  "isolation": "New ordinary anonymous remote clone and new venv; same macOS host, preinstalled Python, network and download caches reused. No fresh OS/container or Windows/Linux claim.",
+  "local_secrets_copied": false,
+  "commands": [
+    {
+      "argv": [
+        "git",
+        "-c",
+        "credential.helper=",
+        "clone",
+        "https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab.git",
+        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-pxp_giqe/repository"
+      ],
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "/Users/nicocerioni/Documents/School/Business/AI Finance 2026/FIN439 Capstone Project/.venv/bin/python",
+        "-m",
+        "venv",
+        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-pxp_giqe/venv"
+      ],
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-pxp_giqe/venv/bin/python",
+        "-m",
+        "pip",
+        "install",
+        "-r",
+        "requirements.lock.txt"
+      ],
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-pxp_giqe/venv/bin/python",
+        "-m",
+        "pytest",
+        "-q"
+      ],
+      "exit_code": 0
+    },
+    {
+      "argv": [
+        "/var/folders/ft/s_1kn51j4dq14zb5tngkm0g00000gn/T/fin439-capstone-cold-pxp_giqe/venv/bin/python",
+        "scripts/reproduce_library.py",
+        "--output-dir",
+        "cold-output"
+      ],
+      "exit_code": 0
+    }
+  ],
+  "clone_commit": "abf7f3d9dcf867a768ca9fa9718c5ea147bbe933",
+  "pytest_summary": "89 passed in 23.14s",
+  "exact_result_match": true,
+  "required_files_present": true,
+  "health_status": 200,
+  "http_root_status": 200,
+  "passed": true,
+  "completed_at_utc": "2026-12-10T23:15:03.490456+00:00"
+}
