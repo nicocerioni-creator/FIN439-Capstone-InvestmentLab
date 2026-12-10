@@ -1,0 +1,26 @@
+{
+  "case_hash": "d5d6ae832c2786334c64475afe6f7ae8797556aa17c535b0760551f8e4a370be",
+  "facts": [
+    {"evidence_id": "AAPL.price", "value": 399.81, "unit": "USD/share", "data_type": "market price"},
+    {"evidence_id": "AAPL.fair_value", "value": 276.05, "unit": "USD/share", "data_type": "SEC-derived fair value"},
+    {"evidence_id": "AAPL.margin_of_safety", "value": -1.23, "unit": "ratio", "data_type": "margin of safety"}
+  ],
+  "bull_case": [
+    "Current price ($399.81) exceeds fair value ($276.05) by 44.8%, suggesting potential for reversion to intrinsic value",
+    "Portfolio target weights include NVDA and GOOGL (10% each) which could enhance growth exposure",
+    "Portfolio scenario return (4.06%) exceeds stress loss (32%) threshold, indicating risk mitigation"
+  ],
+  "bear_case": [
+    "Negative margin of safety (-1.23) indicates price is 44.8% above fair value",
+    "Market overvaluation risks persist given high price-to-fair value ratio",
+    "Portfolio stress loss (32%) could erode returns if market declines"
+  ],
+  "valuation_link": "Adding overvalued assets (NVDA, GOOGL) would increase portfolio risk exposure while reducing diversification benefits from existing ETF holdings (VOO, QQQ, SCHD)",
+  "key_evidence": [
+    "Verify fair value calculation methodology for NVDA and GOOGL",
+    "Assess model assumptions about WACC (10%) and terminal growth (2.5%)",
+    "Confirm share count adjustments for split-adjusted valuations"
+  ],
+  "investment_screen": "REVIEW / SCREEN NOT MET",
+  "system_use": "defer"
+}

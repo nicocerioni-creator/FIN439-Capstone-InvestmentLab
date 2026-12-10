@@ -1,10 +1,12 @@
+I used OpenAI Codex to assist development, source mapping and testing, and Purdue-hosted gpt-oss:120b for guarded research review.
+
+The analysis and decisions are mine. This is education, not investment advice.
+
 # Investment Lab
 
 A two-page Streamlit app for researching **ten selected S&P 500 operating companies** and testing a hypothetical portfolio allocation. There is **no optional company download or upload**.
 
 The bundled companies are Apple, NVIDIA, Microsoft, Alphabet, Amazon, Broadcom, Meta, Eli Lilly, Tesla and Micron. Each has three annual periods from eligible SEC 10-Ks, source links, editable aggregate three-statement forecasts, DCF and reverse DCF. Financial models work offline. Purdue AI provides a guarded research review when connected.
-
-OpenAI Codex assisted with development, source mapping and testing. Purdue AI assists research review. The investor owns the assumptions and decisions. This is an educational model, not investment advice or a brokerage connection.
 
 ## Start the app
 
@@ -44,10 +46,11 @@ Edits save to ignored `local/investment-workspace.json` on the same computer. Hi
 
 ```sh
 python -m pytest -q
+python scripts/reproduce_library.py
 ```
 
 `lab/proforma.py` uses the inherited Project 1 signed-FCFF DCF through `lab/valuation.py`. `lab/library_analysis.py` uses the Project 2 weight, turnover and stress arithmetic in `lab/portfolio.py`; changed valuations affect portfolio screening and scenarios. `lab/assistant.py` rejects AI output with unsupported figures, invalid references, stale input hashes or a contradictory screen signal. Human challenge remains required; a structure check does not prove the AI's reasoning.
 
 The two pages are in `app_pages/`, their presentation in `lab/company_ui.py` and `lab/portfolio_ui.py`, shared state in `lab/workspace.py`, and the frozen library in `cases/universe/` with manifest `cases/sp500-universe.json`. Maintainer-only acquisition scripts are in `scripts/`; they are not an end-user import feature. They require Beautiful Soup, lxml and pypdf, included in the lock.
 
-The previous interface is retained in `legacy/capstone_ui.py` for regression and traceability. Its synthetic reference cases and original evidence are **archived examples**, not the data shown by the new app. Existing capstone memos, videos and experiment artifacts have not yet been revised for this interface; that work follows user review of the app.
+The previous interface is retained in `legacy/capstone_ui.py` for regression and traceability. Its synthetic reference cases and original evidence are **archived examples**, not the data shown by the new app. Current memo, validation, launch draft, recording guide and manifest now describe the ten-company interface. Personal adoption, AI challenge, the new locked experiment, videos and transcripts remain pending. The current example report is `outputs/library/report.md`; `python scripts/reproduce_library.py` regenerates its calculations.

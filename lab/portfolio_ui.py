@@ -6,7 +6,7 @@ import os
 import pandas as pd
 import streamlit as st
 from .workspace import workspace,save_workspace
-from .library_analysis import analyze,packet,ETFS,DEFAULT_POLICY
+from .library_analysis import analyze,packet,addition_price_checks,ETFS,DEFAULT_POLICY
 from .portfolio import weights_valid
 from .assistant import AIError,call_purdue,build_prompt,make_record,validate_output
 from .storage import ROOT
@@ -128,6 +128,26 @@ def render_portfolio():
         if result['signal']=='PASSES RESEARCH SCREEN':st.success(result['signal'])
         elif result['errors']:st.error(result['signal']+': '+' '.join(result['errors']))
         else:st.warning(result['signal'])
+        price_checks = addition_price_checks(state,result)
+        if price_checks:
+            st.markdown('**Does the price support your stock additions?**')
+            comparisons = pd.DataFrame([{
+                'Stock': row['ticker'], 'Oct 30 price': row['october_price'],
+                'Calculated DCF / share': row['dcf_value'],
+                'Maximum buy price': row['maximum_buy_price'],
+                'Buy rule': 'Pass' if row['passed'] else 'Needs review',
+            } for row in price_checks])
+            st.dataframe(comparisons,hide_index=True,column_config={
+                name:st.column_config.NumberColumn(format='$%.2f') for name in
+                ['Oct 30 price','Calculated DCF / share','Maximum buy price']},
+                alt='October 30 stock prices compared with DCF values and maximum prices allowed by your margin-of-safety rule')
+            for row in price_checks:
+                if row['passed']:st.write(row['explanation'])
+                else:st.warning(row['explanation'])
+            st.caption('Maximum buy price = DCF value × (1 − required margin of safety). '
+                'These are conditional model judgments based on your forecast assumptions. '
+                'They do not establish that a stock is objectively a good or bad investment. '
+                'Open Company research to inspect the assumptions. December prices do not enter this check.')
         checks=pd.DataFrame(result['checks']);checks['Result']=checks['pass'].map({True:'Pass',False:'Review'})
         st.dataframe(checks[['check','Result','actual','limit']],hide_index=True,column_config={'check':'Research check','actual':st.column_config.NumberColumn('Actual',format='percent'),'limit':st.column_config.NumberColumn('Limit',format='percent')},alt='Valuation and portfolio checks')
         st.caption('Limits apply to direct positions. VOO, QQQ and SCHD also hold stocks indirectly; this model does not calculate combined issuer exposure. Stress is a chosen scenario, not maximum possible loss.')

@@ -1,0 +1,26 @@
+{
+  "same_prompt_hash": "99e9e4468cad34104fd78f42b6c98c077dfabcca86f67849a72ce839cffc7fad",
+  "same_case_hash": "d5d6ae832c2786334c64475afe6f7ae8797556aa17c535b0760551f8e4a370be",
+  "runs": [
+    {
+      "model": "qwen3:8b",
+      "developer": "Alibaba Qwen",
+      "status": "genuine API response",
+      "guard_accepted": false,
+      "guard_errors": [
+        "Missing or extra response fields."
+      ],
+      "raw_characters": 1539,
+      "recorded_at_utc": "2026-12-10T23:09:57.153649+00:00"
+    },
+    {
+      "model": "gpt-oss:120b",
+      "developer": "OpenAI",
+      "status": "genuine API response",
+      "guard_accepted": true,
+      "guard_errors": [],
+      "raw_characters": 1782,
+      "recorded_at_utc": "2026-12-10T23:10:12.740684+00:00"
+    }
+  ]
+}

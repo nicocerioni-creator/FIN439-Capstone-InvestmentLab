@@ -1,0 +1,11 @@
+{
+  "classification": "AI-assisted engineering test; not a personal locked experiment",
+  "trigger": "NVDA terminal growth equals WACC while the target allocation adds NVDA",
+  "before_signal": "REVIEW / SCREEN NOT MET",
+  "after_signal": "BLOCKED",
+  "after_errors": [
+    "NVDA: added allocation has no positive, financially consistent valuation."
+  ],
+  "after_nvda_available": false,
+  "after_scenario_value": null
+}

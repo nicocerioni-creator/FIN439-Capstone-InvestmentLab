@@ -1,41 +1,21 @@
-# Recording preparation — not transcripts or actual timestamp indices
+# Recording preparation — current ten-company app
 
-Record your face and clear audio. YouTube must be Unlisted or Public, never Private, with transcripts enabled. These are suggested segments and screen actions; final manifest indices must come from each real recording. Do not read claims of personal verification unless you actually performed the check.
+These are suggested topics, not transcripts or actual timestamp indices. Record after your personal experiment, AI challenge and final judgments are complete. Keep your face visible and audio clear. Each video must open with an accurate statement naming the AI used and its purpose, then a statement that the analysis and decisions are yours and this is education, not investment advice. Video 3 opens with the app already running live. Keep keys and unrelated personal tabs off-screen.
 
-Open **each** recording with your app/repository visible and two accurate statements in your own voice:
+## Video 1 — build with AI, maximum 6 minutes
 
-- Which AI you actually used and what you used it for. Distinguish Codex development assistance from the actual in-app model/provider and manual/API route.
-- “The analysis and decisions are mine. This is education, not investment advice.”
+Explain the investor decision, the simplification to ten sourced companies, and how the Project 1 corporate engine and Project 2 portfolio arithmetic were reused. Show a genuine AI response, the specific claim you personally challenged, the evidence you checked and your own disposition. Explain the current two-model comparison and shared Purdue hosting. Distinguish your own judgment from Codex's implementation and documentation assistance.
 
-Video 3 starts with the app already running live. Do not record or display `.env`, a key, private account identifiers or unrelated browser tabs.
+## Video 2 — technical overview, maximum 10 minutes
 
-## Video 1 — maximum 6:00; aim for five minutes
+Show the README, dependencies, source library and per-input sources. Trace `lab/proforma.py:project` → `lab/valuation.py:dcf` → inherited `discounted_fcff`; then trace `lab/library_analysis.py:analyze` to the portfolio checks. Explain FCFF/WACC, the enterprise-to-common-equity bridge and signed cash flows. Show the October price versus DCF/maximum-buy-price explanation, and the actual shared-input failure in `outputs/library/cross-component-test.json`.
 
-1. Define your personal investor problem and nominal long-term goal. Explain why your contribution schedule is an estimate and why themes are research interests, not valuation evidence.
-2. Show what you carried from Project 1 and Project 2. Explain the choices you personally made: diversified long-only growth, no additional money at/above 30%, and review after a >20% calendar-year loss.
-3. Show **one genuine AI output** and the exact claim you challenged. Show your actual calculation/source check and whether you accepted, qualified, corrected or rejected the claim. A synthetic pytest fixture does not satisfy this segment.
-4. Explain your genuine same-task comparison with two independent systems, what mattered and why agreement alone is not evidence.
-5. Discuss your actual investment/system-use judgments and one limitation that changed your conditions. No submitted Edition A/B comparison is required.
+Show the Purdue evidence packet, prompt, API function, guard and human-review gate. Explain that reference checks cannot establish semantic truth. Show current clean-install/reproduction evidence when complete and the actual personal locked record without modifying its prediction. Do not present archived goal/monitoring screens or synthetic MSFT examples as features/data in the current app.
 
-## Video 2 — maximum 10:00; aim for eight minutes
+## Video 3 — committee presentation, maximum 8 minutes
 
-1. Open the submitted GitHub repository: show README, app, engine, tests, dependency lock and visible executed output. Explain that the originals were preserved and point to the precise reuse map.
-2. Trace `run_case` → `value_company` → `evaluate`. Show signed cash flows, WACC/FCFF pairing, net-claims/common-share bridge and admission flag.
-3. Demonstrate a meaningful existing failure test, such as the shared-input validation test, and explain the actual decision effect. Do not substitute a demonstration for your personal locked experiment.
-4. Show the user's holdings, named donor, weights/turnover, adopted contribution cap versus research presets, and missing ETF look-through.
-5. Open `assistant.py`: bounded packet, exact prompt, API/manual route, guard rejection and committee-packet readiness. Explain semantic limitations.
-6. Show README setup and `python scripts/reproduce.py`; compare the output to the committed reference. Identify the actual cold environment and any failures honestly.
-7. Point to your completed personal locked evidence if available, without rewriting its prediction. Explain a real limit: synthetic company examples, dated COHR evidence, hypothetical stress or absence of a matching-horizon historical backtest.
+Begin in the live Portfolio page. State your adopted financial action with conditions and separately your system-use recommendation. Show the proposed holdings and funding, then explain any valuation failure through the explicit October/DCF comparison. Open Company research to defend the inputs and model assumptions, and show the linked SEC evidence. Describe portfolio limits, stress assumptions and unknown ETF look-through. Show December prices only as later comparison data and explain the retrospective boundary. End with the evidence or conditions that would reverse your judgment and your committee ask.
 
-## Video 3 — maximum 8:00; aim for six minutes
+## After recording
 
-1. Start with the live Overview. State your investment action with its conditions and the separate system-use recommendation, using judgments you have actually adopted.
-2. Defend the company evidence and labels. Do not describe synthetic MSFT inputs as actual Microsoft valuation research or COHR's historical reference as a current quote.
-3. Show the valuation sensitivity and actual portfolio connection. Explain why an apparent base-case margin is not a guaranteed return, why the assumed portfolio loss can remain unchanged, and what unknown ETF exposure means.
-4. Show your personal goal and phased deposits. Explain the approximate 10.47% hurdle versus the lower-return scenarios, without implying historical certainty.
-5. Show how existing VOO can remain overweight while receiving no contributions; demonstrate the boundary without falsely claiming a real trade.
-6. Discuss evidence still required, reversal/monitoring triggers and the committee ask. Distinguish a 20% realized calendar-year review rule from hypothetical shocks. The app cannot establish withdrawal sustainability.
-
-## After each real recording
-
-Preserve its actual title, URL, duration and corrected caption-derived transcript as `docs/transcript-video-N.txt`. Check finance terms, tickers, source attribution and material numbers against audio. Build a **separate actual timestamp index for each recording**. Verify anonymous full playback and captions; an oEmbed title alone is insufficient. Scripts/planned segment times must never be labeled corrected transcripts or actual timestamps.
+Upload three separate videos to YouTube as Unlisted or Public with captions enabled. Preserve actual titles, URLs and durations. Correct each real caption-derived transcript against the audio and save as `docs/transcript-video-1.txt`, `docs/transcript-video-2.txt` and `docs/transcript-video-3.txt`. Create actual per-video timestamp indices after recording, then verify logged-out playback/captions. Attach matching Markdown documents/transcripts and video links in Brightspace and retain the real receipt. No recording or submission is claimed by this guide.

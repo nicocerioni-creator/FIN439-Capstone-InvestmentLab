@@ -1,0 +1,18 @@
+{
+  "generated_at_utc": "2026-12-10T23:09:03.733834+00:00",
+  "case_hash": "d5d6ae832c2786334c64475afe6f7ae8797556aa17c535b0760551f8e4a370be",
+  "config_hash": "f1db9dfbce8038144c1ba22f0d7b820adbeac15e074e0076d32983b32537610f",
+  "library_hashes": {
+    "AAPL": "57f48136c909017b92c2d32937997dfb67e47d7fe4dfcc5067e694d669817f48",
+    "NVDA": "f615d8225897d9a5c9d396f26cdc14c1545081add3c5d51a15fd431785a03b3a",
+    "MSFT": "69ecea03419e3650eca16d7fddefa996ba244abc74f1f722b1e85c06cc3c24f0",
+    "GOOGL": "66e3742fedc063407771bdcc9f6a9e0289440104900761ec21beb2a818d8bdbd",
+    "AMZN": "fe353393a21800e2c4f53932bbafdec9f7a54b29ebe2ea0a1e563f5c8b7ed45a",
+    "AVGO": "b77a70564de911acc4936962cf10394c5136251a0ddd674a747ca7e0b9fe68e3",
+    "META": "326f76fbfd0762cf62b2c55eb272bf4f651d00f8d7d67d271c8d6c4447f1a084",
+    "LLY": "d0e555a135e23cede1453f74ec07f295f7c30a8964090155ec21246e496e4696",
+    "TSLA": "a98c8c2bddd2011e0ab098c4a6d0823fa6056a44dee0fa4c6032cc42f1d34f20",
+    "MU": "80d46ad0c797664277ce38bc5491f97d7afbe225ca8d17b1f6881a35529c4b7c"
+  },
+  "classification": "Reproducible engineering example based on the allocation discussed in chat; not an adopted investment recommendation or personal AI-off experiment"
+}

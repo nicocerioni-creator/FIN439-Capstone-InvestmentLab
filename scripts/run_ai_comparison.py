@@ -15,15 +15,22 @@ from lab.storage import read_case,digest,write_case,ROOT
 from lab.workflow import run_case
 
 load_dotenv(ROOT/'.env',override=True)
-case=read_case()
-result=run_case(case)
-packet=evidence_packet(case,result)
-prompt=build_prompt(packet)
 # Different model developers and weights; same hosting/access route, disclosed.
 models=[('qwen3:8b','Alibaba Qwen','qwen3-8b'),('gpt-oss:120b','OpenAI','gpt-oss')]
 parser=argparse.ArgumentParser()
 parser.add_argument('--output',default='local/ai-comparison-'+datetime.now(timezone.utc).strftime('%Y%m%dT%H%M%SZ'))
+parser.add_argument('--library',action='store_true',help='Use the current ten-company engineering example instead of the archived synthetic reference')
 args=parser.parse_args()
+if args.library:
+    from reproduce_library import replay
+    from lab.library_analysis import packet as library_packet
+    case,result,_=replay()
+    packet=library_packet(case,result)
+else:
+    case=read_case()
+    result=run_case(case)
+    packet=evidence_packet(case,result)
+prompt=build_prompt(packet)
 output=Path(args.output)
 output.mkdir(parents=True,exist_ok=False)
 (output/'exact-same-task-prompt.txt').write_text(prompt)
@@ -45,7 +52,7 @@ for model,developer,slug in models:
         summary.append({'model':model,'developer':developer,'status':'genuine API response','guard_accepted':record['validation']['accepted'],
                         'guard_errors':record['validation']['errors'],'raw_characters':len(raw),'recorded_at_utc':record['recorded_at_utc']})
         # The app restores the real evidence locally; no synthetic assistant response.
-        if record['validation']['accepted']:
+        if record['validation']['accepted'] and not args.library:
             write_case(record,ROOT/'local/ai-record-latest.json')
     except AIError as exc:
         summary.append({'model':model,'status':'API failure','error':str(exc),'started_utc':started})

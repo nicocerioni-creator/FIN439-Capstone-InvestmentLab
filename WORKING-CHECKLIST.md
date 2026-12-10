@@ -6,10 +6,14 @@ This status supersedes earlier interface/source-access entries below. The user c
 - [x] Three eligible annual filing references and three annual financial periods for each of ten selected operating companies, with per-input sources and explicit derived mappings.
 - [x] Exact October 30 and December 1 closes bundled from keyless Yahoo; observation, retrieval and source metadata retained. December is excluded from historical valuation and AI evidence.
 - [x] Editable aggregate pro formas, DCF, reverse DCF, funded allocation changes, scenario return illustrations and separate historical performance.
-- [x] All ten baseline models pass balance-sheet and cash-funding checks. 87 finance, AI, UI and regression tests pass; new interface also inspected in native Safari.
+- [x] All ten baseline models pass balance-sheet and cash-funding checks. 89 finance, AI, UI and regression tests pass; new interface also inspected in native Safari.
 - [x] Genuine Purdue gpt-oss:120b review of the new library packet passed the output guard. Live UI-check record is local/library-ai-ui-check.json, not an analyst-adopted decision or independent locked experiment.
-- [ ] User review of appearance, source mappings and modeling assumptions.
-- [ ] Update submission narrative/videos and publish a matching revision after user review. Earlier synthetic reference evidence remains archived and is not relabeled as sourced evidence.
+- [x] User approved the app appearance and workflow.
+- [ ] User adoption of source/model assumptions and financial/system judgments.
+- [x] Updated current memo, validation, launch draft, recording guide, reuse map and manifest; personal adoption still pending.
+- [x] Current same-prompt Purdue comparison: gpt-oss accepted, Qwen rejected. Actual failures and Codex technical checks preserved; personal challenge remains pending.
+- [x] Prepared current-library baseline and neutral runner/protocol for a FUTURE AI-off experiment. No selected personal changed input or prediction generated.
+- [ ] Publish matching revision, verify fresh installation and complete personal evidence/videos. Earlier synthetic reference evidence remains archived.
 
 # Working checklist — not a completed-submission claim
 

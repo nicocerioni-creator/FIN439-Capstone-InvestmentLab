@@ -14,6 +14,7 @@ import requests
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from lab.storage import read_case, digest
 from lab.workflow import run_case
+from lab.library_analysis import analyze
 
 
 def flatten(obj,prefix=''):
@@ -55,7 +56,16 @@ def run(args):
     if not isinstance(change['old'],(int,float)) or isinstance(change['old'],bool) or not isinstance(change['new'],(int,float)) or isinstance(change['new'],bool):
         raise ValueError('Changed-input runner requires one numeric finance input.')
     now=datetime.now(timezone.utc).isoformat()
-    before_result,after_result=run_case(before),run_case(after)
+    if args.library:
+        engine_files=['lab/library_analysis.py','lab/proforma.py','lab/valuation.py','lab/portfolio.py',
+                      'lab/storage.py','legacy/project1/engine.py','requirements.lock.txt','scripts/run_locked_experiment.py']
+        for filename in engine_files:
+            snapshot=subprocess.check_output(['git','show',args.prediction_commit+':'+filename])
+            if Path(filename).read_bytes()!=snapshot:
+                raise ValueError('Finance engine/environment differs from the published prediction snapshot: '+filename)
+        before_result,after_result=analyze(before),analyze(after)
+    else:
+        before_result,after_result=run_case(before),run_case(after)
     out=Path(args.output)
     out.mkdir(parents=True,exist_ok=False)
     for name,value in [('before-case',before),('after-case',after),('before-result',before_result),('after-result',after_result)]:
@@ -66,8 +76,9 @@ def run(args):
      'prediction_sha256':hashlib.sha256(original).hexdigest(),'published_bytes_verified_before_execution':True,
      'authorship_boundary':'Human must attest AI was disabled for selection, prediction and run. Software cannot prove this.',
      'changed_input':change,'before_case_hash':digest(before),'after_case_hash':digest(after),
-     'before_signal':before_result['investment']['signal'],'after_signal':after_result['investment']['signal'],
-     'before_goal_hurdle':before_result['goal'].get('required_annual_return'),'after_goal_hurdle':after_result['goal'].get('required_annual_return'),
+     'engine':'ten-company library' if args.library else 'archived reference',
+     'before_signal':before_result['signal'] if args.library else before_result['investment']['signal'],
+     'after_signal':after_result['signal'] if args.library else after_result['investment']['signal'],
      'human_reconciliation':'Not supplied by this runner; preserve your own actual decision-effect explanation after the run.'}
     (out/'audit.json').write_text(json.dumps(audit,indent=2)+'\n')
     print(json.dumps(audit,indent=2))
@@ -77,6 +88,7 @@ if __name__=='__main__':
     p=argparse.ArgumentParser()
     p.add_argument('--prediction-commit',required=True)
     p.add_argument('--prediction-file',required=True)
+    p.add_argument('--library',action='store_true',help='Use the current ten-company analysis engine')
     p.add_argument('--before',default='cases/reference.json')
     p.add_argument('--after',required=True)
     p.add_argument('--output',default='evidence/locked/actual-run')

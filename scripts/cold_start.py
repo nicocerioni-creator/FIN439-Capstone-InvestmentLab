@@ -17,7 +17,7 @@ import urllib.request
 
 ROOT=Path(__file__).resolve().parents[1]
 remote='https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab.git'
-output=ROOT/'outputs'
+output=ROOT/'outputs/library'
 work=Path(tempfile.mkdtemp(prefix='fin439-capstone-cold-'))
 clone=work/'repository'
 env=os.environ.copy()
@@ -47,12 +47,12 @@ try:
     py=str(work/'venv/bin/python')
     run([py,'-m','pip','install','-r','requirements.lock.txt'],clone)
     record['pytest_summary']=run([py,'-m','pytest','-q'],clone).strip().splitlines()[-1]
-    run([py,'scripts/reproduce.py','--output','cold-output'],clone)
-    original=json.loads((clone/'outputs/reference-result.json').read_text())
-    replay=json.loads((clone/'cold-output/reference-result.json').read_text())
+    run([py,'scripts/reproduce_library.py','--output-dir','cold-output'],clone)
+    original=json.loads((clone/'outputs/library/result.json').read_text())
+    replay=json.loads((clone/'cold-output/result.json').read_text())
     record['exact_result_match']=original==replay
     if not record['exact_result_match']:raise RuntimeError('Reproduced result differs from committed reference.')
-    record['required_files_present']=all((clone/f).is_file() for f in ('README.md','legacy/project1/engine.py','tests/test_finance.py','requirements.lock.txt','docs/decision-memo.md','outputs/reference-report.md'))
+    record['required_files_present']=all((clone/f).is_file() for f in ('README.md','legacy/project1/engine.py','tests/test_library.py','requirements.lock.txt','docs/decision-memo.md','outputs/library/report.md'))
     if not record['required_files_present']:raise RuntimeError('Required cold files missing.')
     server=subprocess.Popen([py,'-m','streamlit','run','streamlit_app.py','--server.address','127.0.0.1','--server.port','8503'],cwd=clone,env=env,stdout=subprocess.PIPE,stderr=subprocess.STDOUT)
     try:

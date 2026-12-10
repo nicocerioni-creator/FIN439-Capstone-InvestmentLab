@@ -107,3 +107,36 @@ def packet(state,result):
     return {'case_hash':result['case_hash'],'decision_date':'2026-10-30','target':'Proposed portfolio allocation',
             'source_of_funds':'Sales of existing simulated holdings; fully invested weights must sum to one',
             'evidence':evidence}
+
+
+def addition_price_checks(state, result):
+    """Explain the existing margin-of-safety rule without changing the screen."""
+    required = state.get('policy', DEFAULT_POLICY)['minimum_margin_of_safety']
+    rows = []
+    for ticker, company in state['companies'].items():
+        if state['target_weights'].get(ticker, 0) <= state['current_weights'].get(ticker, 0)+1e-9:
+            continue
+        valuation = result['companies'][ticker]
+        price = company['prices']['historical']['price']
+        fair = valuation.get('fair_value')
+        usable = valuation['admissible']
+        ceiling = fair*(1-required) if usable else None
+        passed = usable and valuation['margin_of_safety'] >= required
+        if not usable:
+            explanation = f'{ticker}: no usable positive DCF value with passing financial checks. Review the company model before adding.'
+        elif not passed and price > fair:
+            explanation = (f'{ticker}: the October 30 price of ${price:,.2f} is ${price-fair:,.2f} '
+                f'above the calculated DCF value of ${fair:,.2f}. The model does not support adding at this price. '
+                f'Your {required:.0%} margin-of-safety rule requires a price of ${ceiling:,.2f} or less.')
+        elif not passed:
+            explanation = (f'{ticker}: the October 30 price of ${price:,.2f} is below the DCF value of ${fair:,.2f}, '
+                f'but the discount is smaller than your required {required:.0%} margin of safety. '
+                f'Your rule requires a price of ${ceiling:,.2f} or less.')
+        else:
+            explanation = (f'{ticker}: the October 30 price of ${price:,.2f} meets your '
+                f'{required:.0%} margin-of-safety rule against a DCF value of ${fair:,.2f}. '
+                f'The maximum price under this rule is ${ceiling:,.2f}.')
+        rows.append({'ticker':ticker,'october_price':price,'dcf_value':fair,
+            'maximum_buy_price':ceiling,'dcf_upside':valuation.get('upside'),
+            'passed':passed,'explanation':explanation})
+    return rows

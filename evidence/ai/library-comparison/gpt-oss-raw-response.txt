@@ -1,0 +1,48 @@
+{
+  "case_hash": "d5d6ae832c2786334c64475afe6f7ae8797556aa17c535b0760551f8e4a370be",
+  "facts": [
+    {
+      "evidence_id": "NVDA.margin_of_safety",
+      "value": -0.7386674172977337,
+      "unit": "ratio",
+      "text": "margin of safety is negative, implying the market price exceeds the calculated fair value"
+    },
+    {
+      "evidence_id": "GOOGL.margin_of_safety",
+      "value": -1.4461251016751326,
+      "unit": "ratio",
+      "text": "margin of safety is negative, implying the market price exceeds the calculated fair value"
+    }
+  ],
+  "bull_case": [
+    {
+      "text": "turnover and stress‑loss checks pass, indicating the proposed rebalancing stays within the defined risk limits and does not breach position caps",
+      "evidence_ids": [
+        "portfolio.one_way_turnover",
+        "portfolio.assumed_stress_loss"
+      ]
+    }
+  ],
+  "bear_case": [
+    {
+      "text": "margin‑of‑safety checks fail for the new positions, showing that their current market prices are substantially above the model‑derived fair values",
+      "evidence_ids": [
+        "NVDA.margin_of_safety",
+        "GOOGL.margin_of_safety"
+      ]
+    }
+  ],
+  "assumptions": [
+    "model uses a constant weighted average cost of capital",
+    "model applies a steady terminal growth rate",
+    "fair‑value calculations are based on historical annual filings without forward quarterly updates",
+    "cash holdings generate no return in the scenario"
+  ],
+  "open_questions": [
+    "whether updated quarterly financials would materially change the fair‑value estimates",
+    "how split‑adjusted share counts affect the valuation basis",
+    "the impact of dividend cash flows that are omitted from the model"
+  ],
+  "investment_signal": "REVIEW / SCREEN NOT MET",
+  "system_use": "defer"
+}

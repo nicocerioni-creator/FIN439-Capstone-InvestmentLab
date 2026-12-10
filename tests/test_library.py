@@ -150,3 +150,37 @@ def test_reset_forecast_persists_after_new_session(app):
     assert not app.exception
     reloaded=AppTest.from_file(ROOT/'streamlit_app.py',default_timeout=30).run()
     assert reloaded.session_state['investment_workspace']['companies']['AAPL']['assumptions']['wacc']==.1
+
+
+def test_addition_explanations_show_actual_price_value_and_rule(state):
+    from lab.library_analysis import addition_price_checks
+    state['target_weights']={'VOO':.3,'QQQ':.3,'SCHD':.2,'NVDA':.1,'GOOGL':.1}
+    result=analyze(state)
+    comparisons=addition_price_checks(state,result)
+    assert {r['ticker'] for r in comparisons}=={'NVDA','GOOGL'}
+    for row in comparisons:
+        assert not row['passed']
+        assert row['maximum_buy_price']==row['dcf_value']
+        assert f"${row['october_price']:,.2f}" in row['explanation']
+        assert f"${row['dcf_value']:,.2f}" in row['explanation']
+        assert 'above the calculated DCF value' in row['explanation']
+    # A price below DCF can still fail a positive required safety buffer.
+    state['policy']['minimum_margin_of_safety']=.2
+    state['companies']['NVDA']['prices']['historical']['price']=result['companies']['NVDA']['fair_value']*.9
+    second=addition_price_checks(state,analyze(state))
+    nvda=next(r for r in second if r['ticker']=='NVDA')
+    assert not nvda['passed'] and 'discount is smaller' in nvda['explanation']
+    assert nvda['maximum_buy_price']==pytest.approx(nvda['dcf_value']*.8)
+    state['companies']['NVDA']['prices']['historical']['price']=nvda['dcf_value']*.7
+    assert next(r for r in addition_price_checks(state,analyze(state)) if r['ticker']=='NVDA')['passed']
+
+
+def test_portfolio_visibly_explains_nvda_and_googl_review(app):
+    state=app.session_state['investment_workspace']
+    state['target_weights']={'VOO':.3,'QQQ':.3,'SCHD':.2,'NVDA':.1,'GOOGL':.1}
+    app.run()
+    assert not app.exception
+    frames=[e.value for e in app.dataframe if 'Calculated DCF / share' in e.value.columns]
+    assert len(frames)==1 and set(frames[0]['Stock'])=={'NVDA','GOOGL'}
+    assert any('NVDA: the October 30 price of $204.64' in w.value for w in app.warning)
+    assert any('GOOGL: the October 30 price of $279.84' in w.value for w in app.warning)
