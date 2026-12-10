@@ -1,3 +1,7 @@
+## Margin rule update
+
+User explicitly selected −50% minimum margin of safety after clarification. Current example and future experiment baseline match; published older model/clone evidence retains its own original snapshot. Personal locked evidence remains untouched.
+
 ## Current app — ten-company version (December 10)
 
 This status supersedes earlier interface/source-access entries below. The user chose **no optional company download/upload** and **Purdue AI**. Submission materials are deferred until the app is satisfactory.
@@ -6,7 +10,7 @@ This status supersedes earlier interface/source-access entries below. The user c
 - [x] Three eligible annual filing references and three annual financial periods for each of ten selected operating companies, with per-input sources and explicit derived mappings.
 - [x] Exact October 30 and December 1 closes bundled from keyless Yahoo; observation, retrieval and source metadata retained. December is excluded from historical valuation and AI evidence.
 - [x] Editable aggregate pro formas, DCF, reverse DCF, funded allocation changes, scenario return illustrations and separate historical performance.
-- [x] All ten baseline models pass balance-sheet and cash-funding checks. 89 finance, AI, UI and regression tests pass; new interface also inspected in native Safari.
+- [x] All ten baseline models pass balance-sheet and cash-funding checks. 91 finance, AI, UI and regression tests pass; new interface also inspected in native Safari.
 - [x] Genuine Purdue gpt-oss:120b review of the new library packet passed the output guard. Live UI-check record is local/library-ai-ui-check.json, not an analyst-adopted decision or independent locked experiment.
 - [x] User approved the app appearance and workflow.
 - [ ] User adoption of source/model assumptions and financial/system judgments.

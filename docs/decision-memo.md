@@ -12,12 +12,12 @@ The decision is whether to sell 20 percentage points of VOO to fund 10% direct p
 
 **Proposed financial recommendation: defer these two stock additions under the current assumptions.** The weights are valid, but both additions fail the valuation rule:
 
-| Stock | October 30 close | Calculated DCF value | Maximum price under 0% minimum margin |
+| Stock | October 30 close | Calculated DCF value | Maximum price under −50% minimum margin |
 |---|---:|---:|---:|
-| NVDA | $204.64 | $117.70 | $117.70 |
-| GOOGL | $279.84 | $114.40 | $114.40 |
+| NVDA | $204.64 | $117.70 | $176.55 |
+| GOOGL | $279.84 | $114.40 | $171.60 |
 
-The October prices exceed calculated values by $86.94 and $165.44 per share respectively. The app now shows these comparisons and the reason for review beside the allocation. Margin of safety is `1 − price / DCF value`; maximum buy price is `DCF value × (1 − required margin)`. A 0% requirement means value must at least equal price. Passing that threshold would still require broader financial judgment.
+The October prices exceed calculated values by $86.94 and $165.44 per share respectively. The app now shows these comparisons and the reason for review beside the allocation. Margin of safety is `1 − price / DCF value`; maximum buy price is `DCF value × (1 − required margin)`. The user selected a −50% requirement, which permits a price up to 150% of DCF value. Both prices still exceed their permitted ceilings. This rule tolerates a premium and provides no discount cushion. Passing that threshold would still require broader financial judgment.
 
 The rule is conditional on a simplified DCF. NVIDIA's seeded revenue growth is capped at 20% annually. Operating-margin, D&A and capex ratios start from averages of three annual observations; WACC starts at 10% and terminal growth at 2.5%. These are editable teaching assumptions, not SEC forecasts or consensus estimates. A low value under them does not independently prove a security is overpriced. Assumptions must be defended before changing them to obtain a desired result.
 

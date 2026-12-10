@@ -91,7 +91,7 @@ def render_portfolio():
             c=st.columns(3)
             turnover=c[0].number_input('One-way turnover limit (%)',min_value=0.,max_value=100.,value=state['policy']['turnover_budget']*100,step=5.)/100
             loss=c[1].number_input('Scenario loss ceiling (%)',min_value=0.,max_value=100.,value=state['policy']['max_scenario_loss']*100,step=5.)/100
-            mos=c[2].number_input('Minimum margin of safety for additions (%)',min_value=0.,max_value=100.,value=state['policy']['minimum_margin_of_safety']*100,step=5.)/100
+            mos=c[2].number_input('Minimum margin of safety for additions (%)',min_value=-100.,max_value=100.,value=state['policy']['minimum_margin_of_safety']*100,step=5.,help='Negative values permit a premium to DCF value. −50% allows a price up to 150% of DCF value.')/100
             if st.form_submit_button('Save portfolio settings'):
                 try:
                     weights=_weights(current)
@@ -100,6 +100,7 @@ def render_portfolio():
                     save_workspace();st.success('Starting holdings and assumptions saved.')
                 except ValueError as exc:st.error('Settings not saved: '+str(exc))
             st.caption('Scenario rates and limits are teaching presets, not SEC facts, probabilities or personal investment mandates. Cash earns zero in this scenario.')
+            st.caption('A −50% minimum margin of safety permits prices up to 50% above DCF value. It provides no discount cushion.')
     result=analyze(state)
     cols=st.columns(3)
     cols[0].metric('Portfolio value',f"${state['capital']:,.0f}")

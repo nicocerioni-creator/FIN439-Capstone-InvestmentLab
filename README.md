@@ -25,7 +25,7 @@ On Windows, create the environment with `py -3.11 -m venv .venv` and activate wi
 
 ## Use it
 
-1. **Portfolio:** open Starting portfolio and scenario settings to enter current holdings, capital, horizon and risk limits. Edit target percentages and click Analyze allocation. Percentages must total 100; CASH holds any uninvested balance. Buy/sell dollar amounts are simulated.
+1. **Portfolio:** open Starting portfolio and scenario settings to enter current holdings, capital, horizon and risk limits. Edit target percentages and click Analyze allocation. Percentages must total 100; CASH holds any uninvested balance. Buy/sell dollar amounts are simulated. The selected minimum margin of safety is −50%, allowing a price up to 150% of calculated DCF value; the screen shows the actual price and ceiling for each stock addition.
 2. **Company research:** choose a company from the dropdown. Change growth, margins, WACC, terminal growth or reinvestment inputs and click Recalculate & save. Historical financials and Sources & methodology show the reported figures and their mappings. There is no arbitrary-ticker import.
 3. **Help & AI:** open [Purdue GenAI Studio](https://genai.rcac.purdue.edu/), obtain your API key under Settings → Account → API Keys, paste it into the password field, connect and choose a returned model. Then use Purdue AI research review on Portfolio. A private `GENAI_API_KEY` in `.env` also works. Keys stay out of saved workspaces and evidence exports; never commit `.env`.
 

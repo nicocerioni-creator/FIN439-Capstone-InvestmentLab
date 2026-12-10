@@ -9,7 +9,7 @@ python -m pytest -q
 python scripts/reproduce_library.py
 ```
 
-The full local suite reports **89 passed** on macOS ARM64 / Python 3.11. The ten-company engineering example is in [cases/library-review.json](../cases/library-review.json); its [visible executed report](../outputs/library/report.md), [complete results](../outputs/library/result.json), [input/source hashes](../outputs/library/run.json) and [cross-component test](../outputs/library/cross-component-test.json) are generated from the actual current engines. It reproduces the allocation discussed in chat; this does not establish personal adoption or an AI-off experiment.
+The full local suite reports **91 passed** on macOS ARM64 / Python 3.11. The ten-company engineering example is in [cases/library-review.json](../cases/library-review.json); its [visible executed report](../outputs/library/report.md), [complete results](../outputs/library/result.json), [input/source hashes](../outputs/library/run.json) and [cross-component test](../outputs/library/cross-component-test.json) are generated from the actual current engines. It reproduces the allocation discussed in chat; this does not establish personal adoption or an AI-off experiment.
 
 The former synthetic reference is preserved in `cases/reference.json` and its original `outputs/` files. Its older test counts, model responses and clean-clone checks do not substitute for current-version evidence. Its prior narrative remains in Git history before the current documentation update.
 
@@ -62,3 +62,7 @@ Current app execution and tests are verified locally. A fresh installation of th
 Executed December 10, 2026, **23:14:21–23:15:03 UTC** against published commit `abf7f3d9dcf867a768ca9fa9718c5ea147bbe933`. A fresh anonymous GitHub clone and new virtual environment installed the locked dependencies without copying a local key. The full suite returned **89 passed in 23.14s**. `scripts/reproduce_library.py` exactly reproduced the committed current-library results; health and HTTP root both returned 200. [Machine-readable record](../outputs/library/cold-start.json); [actual command log](../outputs/library/cold-start-log.txt).
 
 This reused the same macOS 15.7.3 ARM64 host, preinstalled Python 3.11.7, network and download caches. It was not a fresh OS/container and does not verify Windows/Linux. Later additions of this documentation and run record are not misrepresented as the earlier tested source commit. Personal evidence, judgments and recordings remain pending.
+
+## User-selected margin rule revision
+
+After clarification, Nicolas explicitly selected a −50% minimum margin of safety, permitting prices up to 150% of DCF value. The UI, validation bounds, saved workspace, future experiment baseline and current example now use that rule. Additional tests cover passing and failing premiums, the exact ceiling, unchanged nonnegative bounds on other policy ratios and persistence of user edits. Earlier AI-comparison and clean-clone records remain evidence for their named pre-change input/source snapshots; their historical hashes are not overwritten. A policy change invalidates previous AI readiness.

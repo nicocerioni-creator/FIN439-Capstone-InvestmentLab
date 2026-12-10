@@ -11,7 +11,12 @@ from .proforma import project, reverse_dcf
 from .storage import digest
 
 ETFS=('VOO','QQQ','SCHD')
-DEFAULT_POLICY={'max_stock_weight':.30,'turnover_budget':1.,'max_scenario_loss':.40,'minimum_margin_of_safety':0.}
+DEFAULT_POLICY={'max_stock_weight':.30,'turnover_budget':1.,'max_scenario_loss':.40,'minimum_margin_of_safety':-.5}
+
+
+def margin_passes(actual, required):
+    # Avoid rejecting the exact maximum buy price because of float roundoff.
+    return actual >= required or math.isclose(actual, required, rel_tol=1e-12, abs_tol=1e-12)
 
 
 def company_result(company, include_reverse=False):
@@ -48,7 +53,9 @@ def analyze(state):
     except (ValueError,TypeError) as exc: errors.append(str(exc))
     policy=state.get('policy',DEFAULT_POLICY)
     for k,v in policy.items():
-        if not isinstance(v,(float,int)) or not 0<=v<=1:errors.append('Policy ratios must lie between zero and one.')
+        lower=-1. if k=='minimum_margin_of_safety' else 0.
+        if isinstance(v,bool) or not isinstance(v,(float,int)) or not math.isfinite(v) or not lower<=v<=1:
+            errors.append('Minimum margin of safety must lie between -100% and 100%; other policy ratios must lie between 0% and 100%.')
     trades=[{'ticker':t,'current_weight':current.get(t,0),'target_weight':target.get(t,0),
              'change_weight':target.get(t,0)-current.get(t,0),
              'trade_value':(target.get(t,0)-current.get(t,0))*state['capital']} for t in sorted(allowed)]
@@ -59,7 +66,7 @@ def analyze(state):
     for t,r in results.items():
         if target.get(t,0)>current.get(t,0)+1e-9:
             if not r['admissible']:errors.append(t+': added allocation has no positive, financially consistent valuation.')
-            else:checks.append({'check':t+' margin of safety','pass':r['margin_of_safety']>=policy['minimum_margin_of_safety'],'actual':r['margin_of_safety'],'limit':policy['minimum_margin_of_safety']})
+            else:checks.append({'check':t+' margin of safety','pass':margin_passes(r['margin_of_safety'],policy['minimum_margin_of_safety']),'actual':r['margin_of_safety'],'limit':policy['minimum_margin_of_safety']})
     checks.extend([
        {'check':'Largest direct stock position','pass':max([target.get(t,0) for t in results] or [0])<=policy['max_stock_weight']+1e-9,'actual':max([target.get(t,0) for t in results] or [0]),'limit':policy['max_stock_weight']},
        {'check':'One-way turnover','pass':turnover<=policy['turnover_budget']+1e-9,'actual':turnover,'limit':policy['turnover_budget']},
@@ -121,12 +128,12 @@ def addition_price_checks(state, result):
         fair = valuation.get('fair_value')
         usable = valuation['admissible']
         ceiling = fair*(1-required) if usable else None
-        passed = usable and valuation['margin_of_safety'] >= required
+        passed = usable and margin_passes(valuation['margin_of_safety'],required)
         if not usable:
             explanation = f'{ticker}: no usable positive DCF value with passing financial checks. Review the company model before adding.'
         elif not passed and price > fair:
             explanation = (f'{ticker}: the October 30 price of ${price:,.2f} is ${price-fair:,.2f} '
-                f'above the calculated DCF value of ${fair:,.2f}. The model does not support adding at this price. '
+                f'above the calculated DCF value of ${fair:,.2f}. It exceeds the price allowed by your buy rule. '
                 f'Your {required:.0%} margin-of-safety rule requires a price of ${ceiling:,.2f} or less.')
         elif not passed:
             explanation = (f'{ticker}: the October 30 price of ${price:,.2f} is below the DCF value of ${fair:,.2f}, '
@@ -136,6 +143,9 @@ def addition_price_checks(state, result):
             explanation = (f'{ticker}: the October 30 price of ${price:,.2f} meets your '
                 f'{required:.0%} margin-of-safety rule against a DCF value of ${fair:,.2f}. '
                 f'The maximum price under this rule is ${ceiling:,.2f}.')
+        if usable and required < 0:
+            explanation += (f' This rule allows a price up to {-required:.0%} above DCF value; '
+                'a pass does not mean the stock is priced below intrinsic value.')
         rows.append({'ticker':ticker,'october_price':price,'dcf_value':fair,
             'maximum_buy_price':ceiling,'dcf_upside':valuation.get('upside'),
             'passed':passed,'explanation':explanation})

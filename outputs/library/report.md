@@ -4,7 +4,7 @@ Reproducible engineering example based on the allocation discussed in chat; not 
 
 Historical cutoff: **October 30, 2026**. Three eligible annual 10-Ks per company. Prepared retrospectively.
 
-Input hash: `d5d6ae832c2786334c64475afe6f7ae8797556aa17c535b0760551f8e4a370be`
+Input hash: `a36f540281a42ac55e9c286d6d4196ed822290f4d63c8a5b271824f4b248fea7`
 
 Screen: **REVIEW / SCREEN NOT MET**
 
@@ -20,12 +20,12 @@ Screen: **REVIEW / SCREEN NOT MET**
 
 | Stock | October close | DCF / share | Maximum buy price | Buy rule |
 |---|---:|---:|---:|---|
-| NVDA | $204.64 | $117.70 | $117.70 | Needs review |
-| GOOGL | $279.84 | $114.40 | $114.40 | Needs review |
+| NVDA | $204.64 | $117.70 | $176.55 | Needs review |
+| GOOGL | $279.84 | $114.40 | $171.60 | Needs review |
 
-NVDA: the October 30 price of $204.64 is $86.94 above the calculated DCF value of $117.70. The model does not support adding at this price. Your 0% margin-of-safety rule requires a price of $117.70 or less.
+NVDA: the October 30 price of $204.64 is $86.94 above the calculated DCF value of $117.70. It exceeds the price allowed by your buy rule. Your -50% margin-of-safety rule requires a price of $176.55 or less. This rule allows a price up to 50% above DCF value; a pass does not mean the stock is priced below intrinsic value.
 
-GOOGL: the October 30 price of $279.84 is $165.44 above the calculated DCF value of $114.40. The model does not support adding at this price. Your 0% margin-of-safety rule requires a price of $114.40 or less.
+GOOGL: the October 30 price of $279.84 is $165.44 above the calculated DCF value of $114.40. It exceeds the price allowed by your buy rule. Your -50% margin-of-safety rule requires a price of $171.60 or less. This rule allows a price up to 50% above DCF value; a pass does not mean the stock is priced below intrinsic value.
 
 One-way turnover: 20.0%. Assumed stress loss: 32.0%.
 

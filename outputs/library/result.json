@@ -2168,13 +2168,13 @@
       "check": "NVDA margin of safety",
       "pass": false,
       "actual": -0.7386674172977337,
-      "limit": 0.0
+      "limit": -0.5
     },
     {
       "check": "GOOGL margin of safety",
       "pass": false,
       "actual": -1.4461251016751326,
-      "limit": 0.0
+      "limit": -0.5
     },
     {
       "check": "Largest direct stock position",
@@ -2197,7 +2197,7 @@
   ],
   "errors": [],
   "signal": "REVIEW / SCREEN NOT MET",
-  "case_hash": "d5d6ae832c2786334c64475afe6f7ae8797556aa17c535b0760551f8e4a370be",
+  "case_hash": "a36f540281a42ac55e9c286d6d4196ed822290f4d63c8a5b271824f4b248fea7",
   "scenario_value": 6102.188403424181,
   "scenario_annualized_return": 0.04064624522859761,
   "scenario_limitation": "Illustrative buy-and-hold scenario: stocks reach TODAY\u2019S model value at the selected horizon; ETF rates are editable assumptions; cash earns zero. Excludes stock dividends, taxes, fees and additional contributions. Not a forecast or probability estimate."

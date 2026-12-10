@@ -7,6 +7,7 @@ import streamlit as st
 from .storage import ROOT, write_case, digest
 from .proforma import project, reverse_dcf
 from .assistant import AIError, list_models
+from .library_analysis import DEFAULT_POLICY
 
 WORKSPACE_PATH = ROOT/'local/investment-workspace.json'
 
@@ -52,6 +53,12 @@ def initialize_workspace():
                 company['assumptions_authored_at_utc'] = prior['assumptions_authored_at_utc']
     # Bring in newly verified bundled names without resetting user assumptions.
     state = st.session_state.investment_workspace
+    if state.get('policy_defaults_version',1) < 2:
+        state.setdefault('policy',deepcopy(DEFAULT_POLICY))
+        if state['policy'].get('minimum_margin_of_safety') == 0.:
+            state['policy']['minimum_margin_of_safety'] = DEFAULT_POLICY['minimum_margin_of_safety']
+        state['policy_defaults_version'] = 2
+        write_case(state, WORKSPACE_PATH)
     state.pop('custom_company', None)
     state['companies'] = {ticker: data for ticker, data in state['companies'].items() if ticker in bundle}
     for ticker, data in bundle.items():

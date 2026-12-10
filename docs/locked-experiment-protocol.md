@@ -4,7 +4,7 @@
 
 ## What the baseline is
 
-`cases/library-locked-baseline.json` is the starting set of inputs, prepared from the sourced ten-company library. It includes annual financials, October prices, forecast assumptions and the discussed portfolio configuration. It contains no prediction or selected changed input. It is not a real-account verification or an adopted recommendation. `cases/library-review.json` and `outputs/library/` are a separate reproducible engineering example.
+`cases/library-locked-baseline.json` is the starting set of inputs, prepared from the sourced ten-company library. It includes annual financials, October prices, forecast assumptions and the discussed portfolio configuration. The baseline includes the user-selected −50% minimum margin of safety. It contains no prediction or selected changed input. It is not a real-account verification or an adopted recommendation. `cases/library-review.json` and `outputs/library/` are a separate reproducible engineering example.
 
 The comparison runner below uses `lab/library_analysis.py:analyze`, the current app's finance logic. The older runner mode without `--library` uses the archived reference; do not use that mode for this new record.
 

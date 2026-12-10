@@ -28,3 +28,7 @@ The full prompt and October evidence packet were identical, with fresh requests 
 The comparison demonstrates why a genuine failed response is useful evidence. Mechanical acceptance verifies only the implemented contract, not economic truth, completeness or suitability. Nicolas must read an actual response, independently check a material claim and supply his own disposition. The technical review here must not be presented as his personal challenge.
 
 Earlier genuine two-model outputs for the synthetic reference remain in `evidence/ai/` for traceability. They concern a different packet and do not substitute for this current-library comparison.
+
+## Subsequent policy change
+
+The user later changed the minimum margin from 0% to −50%. These genuine responses retain their original pre-change packet and hash and are not presented as new-policy AI approval. The current app requires a fresh review when its input hash changes.

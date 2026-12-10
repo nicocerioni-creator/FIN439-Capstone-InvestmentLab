@@ -154,6 +154,7 @@ def test_reset_forecast_persists_after_new_session(app):
 
 def test_addition_explanations_show_actual_price_value_and_rule(state):
     from lab.library_analysis import addition_price_checks
+    state['policy']['minimum_margin_of_safety']=0.
     state['target_weights']={'VOO':.3,'QQQ':.3,'SCHD':.2,'NVDA':.1,'GOOGL':.1}
     result=analyze(state)
     comparisons=addition_price_checks(state,result)
@@ -184,3 +185,35 @@ def test_portfolio_visibly_explains_nvda_and_googl_review(app):
     assert len(frames)==1 and set(frames[0]['Stock'])=={'NVDA','GOOGL'}
     assert any('NVDA: the October 30 price of $204.64' in w.value for w in app.warning)
     assert any('GOOGL: the October 30 price of $279.84' in w.value for w in app.warning)
+
+
+def test_negative_safety_margin_allows_premium_and_still_enforces_ceiling(state):
+    from lab.library_analysis import addition_price_checks
+    state['target_weights']={'VOO':.45,'QQQ':.3,'SCHD':.2,'MSFT':.05}
+    assert state['policy']['minimum_margin_of_safety']==-.5
+    original=analyze(state)
+    fair=original['companies']['MSFT']['fair_value']
+    original_hash=original['case_hash']
+    for multiple,passed in [(1.4,True),(1.5,True),(1.51,False)]:
+        state['companies']['MSFT']['prices']['historical']['price']=fair*multiple
+        result=analyze(state)
+        check=next(c for c in result['checks'] if c['check']=='MSFT margin of safety')
+        comparison=addition_price_checks(state,result)[0]
+        assert check['pass'] is passed
+        assert comparison['passed'] is passed
+        assert comparison['maximum_buy_price']==pytest.approx(fair*1.5)
+        assert 'allows a price up to 50% above DCF value' in comparison['explanation']
+        assert result['case_hash']!=original_hash
+    state['policy']['max_stock_weight']=-.5
+    assert analyze(state)['signal']=='BLOCKED'
+
+
+def test_negative_margin_is_visible_and_editable_without_reset_on_rerun(app):
+    margin=next(n for n in app.number_input if n.label=='Minimum margin of safety for additions (%)')
+    assert margin.value==-50.
+    margin.set_value(-25.)
+    next(b for b in app.button if b.label=='Save portfolio settings').click().run()
+    assert not app.exception
+    assert app.session_state['investment_workspace']['policy']['minimum_margin_of_safety']==-.25
+    app.run()
+    assert app.session_state['investment_workspace']['policy']['minimum_margin_of_safety']==-.25
