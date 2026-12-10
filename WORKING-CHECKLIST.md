@@ -1,6 +1,32 @@
+## Current app — ten-company version (December 10)
+
+This status supersedes earlier interface/source-access entries below. The user chose **no optional company download/upload** and **Purdue AI**. Submission materials are deferred until the app is satisfactory.
+
+- [x] Two pages: Portfolio and Company research; ten-company dropdown; no company upload control.
+- [x] Three eligible annual filing references and three annual financial periods for each of ten selected operating companies, with per-input sources and explicit derived mappings.
+- [x] Exact October 30 and December 1 closes bundled from keyless Yahoo; observation, retrieval and source metadata retained. December is excluded from historical valuation and AI evidence.
+- [x] Editable aggregate pro formas, DCF, reverse DCF, funded allocation changes, scenario return illustrations and separate historical performance.
+- [x] All ten baseline models pass balance-sheet and cash-funding checks. 87 finance, AI, UI and regression tests pass; new interface also inspected in native Safari.
+- [x] Genuine Purdue gpt-oss:120b review of the new library packet passed the output guard. Live UI-check record is local/library-ai-ui-check.json, not an analyst-adopted decision or independent locked experiment.
+- [ ] User review of appearance, source mappings and modeling assumptions.
+- [ ] Update submission narrative/videos and publish a matching revision after user review. Earlier synthetic reference evidence remains archived and is not relabeled as sourced evidence.
+
 # Working checklist — not a completed-submission claim
 
 Deadline supplied by Nicolas: December 10, 2026, 8:00 PM America/Indiana/Indianapolis. The app and drafts do not complete the personal evidence requirements.
+
+## Scope and data upgrade — December 10
+
+- [x] Ordinary operating companies only; visible exclusions and backend checks for banks, insurers, REITs, funds and other financial businesses.
+- [x] App AI & downloads setup screen with official website buttons, two-file SEC upload, and optional local Ollama instructions; no Purdue account required for core research.
+- [x] Three-period SEC annual-data parser, per-field source ledger, filing-date/acceptance cutoff, missing-value review, keyless price request and CSV fallback.
+- [x] Editable aggregate pro formas, connected corporate DCF and reverse DCF, October 30 historical cutoff and separate December 1 comparison.
+- [x] 78 software checks passed after the feature changes, using clearly artificial source/model fixtures. Live Yahoo close retrieval succeeded.
+- [ ] Import a genuine company dataset: SEC automatic requests currently return HTTP 403 on this machine. Use the in-app official download/upload fallback; the browser may need a different network if also blocked.
+- [ ] Verify a genuine local Ollama briefing: Ollama is not installed on this machine. Mocked transport/guard checks are not a genuine inference record.
+- [ ] Review source mappings, forecast assumptions, market/share split basis and model limitations; adopt and publish a sourced baseline before the locked experiment.
+
+The older frozen reference/results and existing AI records remain synthetic/historical demonstrations. The new data workflow has not automatically converted them to an adopted sourced baseline. No personal prediction or user evidence has been changed by this upgrade.
 
 ## Finished and verified
 

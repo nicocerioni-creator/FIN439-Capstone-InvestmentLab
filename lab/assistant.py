@@ -11,6 +11,7 @@ import requests
 from .storage import digest
 
 BASE = 'https://genai.rcac.purdue.edu/api'
+OLLAMA_BASE = 'http://127.0.0.1:11434/api'
 QUESTION = 'Assess whether the proposed addition deserves further research. Explain the strongest supporting case, strongest countercase, the valuation-to-portfolio link, and the most important evidence to obtain before a real investment. Distinguish the investment screen from approval of the system.'
 
 
@@ -28,6 +29,12 @@ def evidence_packet(case, result):
                         'price_as_of': row['provenance']['price_as_of'], 'financial_as_of': row['provenance']['financial_as_of'],
                         'assumptions_as_of': row['provenance']['assumptions_as_of'], 'admissible': row['admissible'],
                         'source': row['provenance']['source'], 'limitations': row['provenance']['limitations']}
+                    if case['companies'][ticker].get('engine') == 'ordinary_proforma':
+                        evidence[f'{ticker}.{key}'].update(
+                            source_url=row['provenance']['source_url'],
+                            historical_quote=case['companies'][ticker]['historical_quote'],
+                            assumptions_authored_at_utc=row['provenance'].get('assumptions_authored_at_utc'),
+                        )
     inv = result['investment']
     for name in ('amount', 'one_way_turnover', 'before_scenario_loss', 'proposed_scenario_loss'):
         if inv.get(name) is not None:
@@ -125,8 +132,8 @@ def _key():
     return key
 
 
-def _request(method, path, body=None):
-    key = _key()
+def _request(method, path, body=None, api_key=None):
+    key = api_key.strip() if isinstance(api_key, str) and api_key.strip() else _key()
     try:
         response = requests.request(method, BASE+path, headers={'Authorization': 'Bearer '+key, 'Content-Type': 'application/json'},
                                     json=body, timeout=(10, 90), allow_redirects=False)
@@ -144,8 +151,8 @@ def _request(method, path, body=None):
         raise AIError('Purdue returned invalid JSON; no output accepted.') from None
 
 
-def list_models():
-    data = _request('GET', '/models')
+def list_models(api_key=None):
+    data = _request('GET', '/models', api_key=api_key)
     rows = data.get('data', data.get('models', [])) if isinstance(data, dict) else []
     ids = [x['id'] for x in rows if isinstance(x, dict) and isinstance(x.get('id'), str)]
     if not ids:
@@ -153,11 +160,11 @@ def list_models():
     return ids
 
 
-def call_purdue(prompt, model):
+def call_purdue(prompt, model, api_key=None):
     if not isinstance(model, str) or not model.strip():
         raise AIError('Select an account-available model ID first.')
     body = {'model': model, 'messages': [{'role': 'user', 'content': prompt}], 'stream': False}
-    data = _request('POST', '/chat/completions', body)
+    data = _request('POST', '/chat/completions', body, api_key=api_key)
     try:
         content = data['choices'][0]['message']['content']
         if not isinstance(content, str) or not content.strip():
@@ -167,8 +174,61 @@ def call_purdue(prompt, model):
         raise AIError('Purdue response has no usable chat content; no output accepted.') from None
 
 
+def _ollama_request(method, path, body=None):
+    # Deliberately local: no key, paid endpoint or cloud fallback. Ignore proxy
+    # environment variables so a local financial packet stays on this machine.
+    try:
+        with requests.Session() as session:
+            session.trust_env = False
+            response = session.request(method, OLLAMA_BASE+path, json=body,
+                                       timeout=(3, 180), allow_redirects=False)
+        if response.status_code != 200:
+            raise AIError(f'Local Ollama returned HTTP {response.status_code}. Open Ollama and check the installed model. No cloud fallback used.')
+        data = response.json()
+        if not isinstance(data, dict) or data.get('error'):
+            raise AIError('Local Ollama returned an unusable response. No briefing accepted.')
+        return data
+    except requests.RequestException:
+        raise AIError('Cannot reach local Ollama or the request timed out. See App AI & downloads for setup, or use Manual paste.') from None
+    except ValueError as exc:
+        if isinstance(exc, AIError):
+            raise
+        raise AIError('Local Ollama returned invalid JSON. No briefing accepted.') from None
+
+
+def list_local_models():
+    rows = _ollama_request('GET', '/tags').get('models', [])
+    if not isinstance(rows, list):
+        raise AIError('Local Ollama model list is malformed.')
+    names = sorted({r['name'] for r in rows if isinstance(r, dict)
+                    and isinstance(r.get('name'), str) and r['name'].strip()
+                    and not r['name'].lower().endswith(('-cloud', ':cloud'))
+                    and not r.get('remote_host') and not r.get('remote_model')})
+    if not names:
+        raise AIError('No local models installed. Download a local model in Ollama; cloud models are excluded from the free local mode.')
+    return names
+
+
+def call_local(prompt, model):
+    if not isinstance(model, str) or model not in list_local_models():
+        raise AIError('Choose an installed local model first. Cloud models are excluded.')
+    # /show prevents a cloud alias with an ordinary-looking name from routing
+    # a supposedly local briefing to a remote provider.
+    metadata = _ollama_request('POST', '/show', {'model': model})
+    if metadata.get('remote_host') or metadata.get('remote_model'):
+        raise AIError('This model is a cloud alias. Choose a locally installed model.')
+    data = _ollama_request('POST', '/chat', {
+        'model': model, 'messages': [{'role': 'user', 'content': prompt}],
+        'stream': False, 'format': 'json', 'options': {'temperature': 0},
+    })
+    content = data.get('message', {}).get('content') if isinstance(data.get('message'), dict) else None
+    if data.get('done') is not True or not isinstance(content, str) or not content.strip():
+        raise AIError('Local Ollama did not return a complete briefing. No output accepted.')
+    return content
+
+
 def make_record(packet, prompt, raw, model, mode):
-    if mode not in ('Purdue live API', 'Manual paste'):
+    if mode not in ('Purdue live API', 'Local Ollama', 'Manual paste'):
         raise ValueError('Unknown evidence mode.')
     return {'recorded_at_utc': datetime.now(timezone.utc).isoformat(), 'mode': mode,
             'provider_model_as_reported': model, 'case_hash': packet['case_hash'],

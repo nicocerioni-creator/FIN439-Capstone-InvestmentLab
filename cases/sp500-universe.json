@@ -1,0 +1,59 @@
+{
+  "schema_version": 1,
+  "financial_cutoff": "2026-10-30",
+  "comparison_date": "2026-12-01",
+  "selection_status": "Fixed ten-company teaching universe",
+  "selection_note": "Ten selected large S&P 500 operating companies. Alphabet is represented once by GOOGL. Financial firms, insurers, REITs and funds are outside company valuation scope. This is a selected research basket, not an index replica.",
+  "selection_sources": [
+    {
+      "title": "S&P 500 factsheet, October 30, 2026 (provider document hosted by TopForeignStocks)",
+      "url": "https://topforeignstocks.com/wp-content/uploads/2026/11/SP-500-Factsheet-Oct-31-2026.pdf"
+    },
+    {
+      "title": "October 2026 portfolio holdings, Mirae Asset S&P 500 Top 50 ETF",
+      "url": "https://nsearchives.nseindia.com/corporate/MIRAEAMC_09112026160545_MonthlyPortfolio31102026.pdf"
+    }
+  ],
+  "companies": [
+    {
+      "ticker": "AAPL",
+      "file": "cases/universe/AAPL.json"
+    },
+    {
+      "ticker": "NVDA",
+      "file": "cases/universe/NVDA.json"
+    },
+    {
+      "ticker": "MSFT",
+      "file": "cases/universe/MSFT.json"
+    },
+    {
+      "ticker": "GOOGL",
+      "file": "cases/universe/GOOGL.json"
+    },
+    {
+      "ticker": "AMZN",
+      "file": "cases/universe/AMZN.json"
+    },
+    {
+      "ticker": "AVGO",
+      "file": "cases/universe/AVGO.json"
+    },
+    {
+      "ticker": "META",
+      "file": "cases/universe/META.json"
+    },
+    {
+      "ticker": "LLY",
+      "file": "cases/universe/LLY.json"
+    },
+    {
+      "ticker": "TSLA",
+      "file": "cases/universe/TSLA.json"
+    },
+    {
+      "ticker": "MU",
+      "file": "cases/universe/MU.json"
+    }
+  ]
+}

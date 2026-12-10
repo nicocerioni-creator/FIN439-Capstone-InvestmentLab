@@ -1,0 +1,45 @@
+{
+  "ticker": "QQQ",
+  "prices": {
+    "historical": {
+      "ticker": "QQQ",
+      "price": 690.489990234375,
+      "currency": "USD",
+      "session_date": "2026-10-30",
+      "session_close": "2026-10-30T16:00:00-04:00",
+      "price_type": "regular-session Close, not dividend-adjusted Adj Close",
+      "source": "Yahoo Finance chart API",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1793232000&period2=1796256000&interval=1d&events=div%2Csplits",
+      "retrieved_at_utc": "2026-12-10T22:40:17.011001+00:00",
+      "share_basis_note": "Vendor Close may be split-adjusted. Verify price and common shares use the same split basis before adopting the valuation."
+    },
+    "comparison": {
+      "ticker": "QQQ",
+      "price": 670.010009765625,
+      "currency": "USD",
+      "session_date": "2026-12-01",
+      "session_close": "2026-12-01T16:00:00-05:00",
+      "price_type": "regular-session Close, not dividend-adjusted Adj Close",
+      "source": "Yahoo Finance chart API",
+      "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1793232000&period2=1796256000&interval=1d&events=div%2Csplits",
+      "retrieved_at_utc": "2026-12-10T22:40:17.011001+00:00",
+      "share_basis_note": "Vendor Close may be split-adjusted. Verify price and common shares use the same split basis before adopting the valuation."
+    },
+    "corporate_actions_in_download": {},
+    "comparison_is_holdout": true
+  },
+  "historical_performance": {
+    "start_date": "2021-10-29",
+    "end_date": "2026-10-30",
+    "start_adjusted_close": 374.7406005859375,
+    "end_adjusted_close": 690.489990234375,
+    "annualized_return": 0.1299612118635851,
+    "annualized_volatility": 0.23065230776373738,
+    "maximum_drawdown": -0.35118722627234444,
+    "observations": 1256,
+    "source": "Yahoo Finance chart API; adjusted closes (vendor dividend/split adjustments)",
+    "source_url": "https://query1.finance.yahoo.com/v8/finance/chart/QQQ?period1=1635465600&period2=1793404800&interval=1d&events=div%2Csplits",
+    "retrieved_at_utc": "2026-12-10T22:40:17.158013+00:00",
+    "limitation": "Retrospectively retrieved adjusted series ending at the cutoff. Historical performance is not a forecast; vendor adjustment revisions can occur."
+  }
+}

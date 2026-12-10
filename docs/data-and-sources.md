@@ -1,6 +1,34 @@
+# Current ten-company library
+
+The active app uses `cases/sp500-universe.json` and `cases/universe/`, not the archived synthetic reference. Its fixed company universe has no download/upload workflow. Three eligible 10-Ks are linked per company; rows are selected annual financial facts or explicitly identified derivations. Issuer copies are distinguished from SEC URLs. No raw complete filings or vendor price panels are redistributed.
+
+October 30, 2026 closes feed DCF and reverse DCF. December 1 closes are later comparisons only. Per-quote sources, session timestamps and retrieval timestamps are stored alongside the facts. The Yahoo adjusted-price history produces only endpoint observations and derived historical statistics; it is not a predicted return. The entire library was prepared retrospectively.
+
+Forecast seeds use capped historical revenue CAGR, three-year average operating-margin/D&A/capex ratios, latest annual working-capital and bounded tax ratios, and explicit WACC/growth/payout presets. These are modeling choices, not reported company forecasts. Historical figures are not edited by forecast controls. Company-specific mappings and approximations, including combined debt lines, share classes, noncontrolling interests and noncash-charge composition, are disclosed in each company's source ledger and notes. There is no automatic blanket missing-value-to-zero rule.
+
+The UI uses annual-only aggregate statements and rolling twelve-month projection periods, not a fiscal-year stub or an interim quarterly bridge. Projected cash and balance sheets are checked; a computed value is not independent confirmation of the economic assumptions. Purdue receives bounded October facts and calculations. A real new-library API smoke check passed its exact-value/reference guard; substantive analyst review remains outstanding.
+
+The material below documents earlier reference examples and the archived import implementation; it is retained for evidence traceability and does not describe the current two-page user flow.
+
 # Evidence boundaries and data terms
 
-All capstone inspection and demo creation below occurred December 10, 2026. Every reference case includes its own decision date, input hash and source metadata. There is no live market-data feed.
+All capstone inspection and demo creation below occurred December 10, 2026. Every reference case includes its own decision date, input hash and source metadata. The frozen reference has no market-data feed. The separate SEC research workflow now supports keyless historical-price retrieval and explicit uploads.
+
+## New SEC research workflow
+
+Scope is US ordinary operating companies, USD statements/prices only. Banks, insurers, all REITs, lenders, brokerages, funds and other financial businesses cannot enter this FCFF model. SEC SIC codes in the financial/real-estate range and excluded declared company types block valuation; unknown classifications require review. This is a conservative screen based on supplied metadata, not independent verification of arbitrary company identity.
+
+`lab/sec_data.py` imports SEC companyfacts/submissions JSON, retaining each reported field's annual period, filing date, accession, XBRL tag, original value/unit, conversion to millions and SEC filing-index URL. Facts must be from 10-K/10-K/A annual periods, filed by October 30, 2026. Cutoff-day facts require an acceptance timestamp before 4pm Eastern; uncertain same-day availability is excluded. Later restatements are excluded. Current company identity/SIC metadata is labeled as retrieved now, not claimed as a complete historical metadata archive. Unsupported/custom tags remain missing. User-entered missing values require a SEC filing URL, locator and eligible filing date, and retain their human-entered status.
+
+The two-file upload fallback uses exactly the same parser and cutoff as automatic downloads. Buttons open the official files; users save `financials.json` and `company.json`, then upload both. No AI service is needed for the instructions or extraction. PDFs/scanned filings are not automatically parsed.
+
+`lab/market_data.py` retrieves only the two required daily closes (October 30 and December 1) through Yahoo's keyless chart endpoint. Records retain ticker, currency, date, regular-session closing timestamp/time zone, provider URL, retrieval UTC and price/share split-basis caution. The CSV fallback requires Date/Close, exact dates and the website source URL. Dividend-adjusted Adj Close is not substituted. Downloading free data does not establish redistribution rights; only single-price research observations and sources are exported, not raw market panels.
+
+`lab/proforma.py` builds aggregate forecasts from sourced history plus editable, labeled analyst assumptions. WACC/terminal growth are not asserted SEC facts. Source annual financials and a prepared-now retrospective forecast are distinguished. The income, balance and cash-flow schedules reconcile; signed FCFF, cash shortfalls and negative noncurrent assets remain visible. All cash/investments are treated as excess, debt/nonoperating items are held constant, and forecast years are rolling twelve-month periods from the valuation date without an interim bridge. Review operating cash needs, NCI/preferred/lease claims, stock splits and missing financing components. Three annual years do not imply that interim 10-Q evidence has been incorporated.
+
+Reverse DCF solves historical price-implied revenue growth with the other inputs fixed, scans for multiple/no brackets and discloses failed funding checks. December comparison prices stay out of the historical model, connected case and AI packet. All calculations are retrospective, with actual preparation timestamps preserved.
+
+Actual source access: [source-access-check.json](../outputs/source-access-check.json). Yahoo succeeded; SEC was blocked with HTTP 403; no real local Ollama inference was possible. Artificial parser, cutoff, finance and local-transport tests are software checks, not evidence of a genuine SEC company import or analyst adoption. The frozen reference below remains unchanged.
 
 | Input | Source / dates / transformation | Classification and rights boundary |
 |---|---|---|

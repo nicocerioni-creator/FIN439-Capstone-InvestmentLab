@@ -5,6 +5,7 @@ No market fetch or implicit data filling. One company failing never creates a va
 from datetime import date
 from math import isfinite
 from legacy.project1.engine import run as cohr_run, discounted_fcff
+from .company_scope import scope_error
 
 
 def number(value, name):
@@ -63,6 +64,10 @@ def value_company(ticker, company, decision_date, max_age):
     if not company:
         return {'ticker': ticker, 'available': False, 'admissible': False,
                 'errors': ['No input record. Supply signed FCFF, WACC, terminal policy, equity bridge, common shares, reference price, dates and provenance.']}
+    problem = scope_error(company)
+    if problem:
+        return {'ticker': ticker, 'available': False, 'admissible': False,
+                'errors': [problem], 'provenance': company.get('provenance', {})}
     errors = provenance(company, decision_date, max_age)
     try:
         if company.get('ticker') != ticker:
@@ -88,6 +93,20 @@ def value_company(ticker, company, decision_date, max_age):
             wacc, growth = result['assumptions']['wacc'], result['assumptions']['terminal_growth']
             details = {'statements': result['statements'], 'checks': checks, 'bridge': result['bridge'],
                        'wacc_build': result['wacc_build'], 'limitations': result['limitations']}
+        elif company.get('engine') == 'ordinary_proforma':
+            from .proforma import project
+            model = company['model']
+            if model['cutoff'] != decision_date:
+                raise ValueError('SEC model cutoff and decision date disagree; rebuild the historical analysis before changing dates.')
+            result = project(model['history'], model['assumptions'], model['cutoff'])
+            v = result['valuation']
+            shares, net_claims = result['shares_million'], result['net_claims_million']
+            fcff = [r['fcff'] for r in result['statements']]
+            wacc, growth = result['wacc'], result['terminal_growth']
+            if not result['all_checks_pass']:
+                errors.append('SEC pro forma accounting/funding checks failed; allocation blocked.')
+            details = {'checks': result['checks'], 'statements': result['statements'],
+                       'limitations': result['limitations'], 'bridge': {'net_claims': net_claims}}
         elif company.get('engine') == 'signed_fcff':
             inputs = company['inputs']
             shares = number(inputs['shares_million'], 'common shares million')
@@ -131,6 +150,8 @@ def sensitivity(ticker, company, decision_date, max_age):
             c = deepcopy(company)
             if c['engine'] == 'cohr_project1':
                 c.setdefault('controls', {}).update(wacc_pct=round(w*100, 6), terminal_growth_pct=round(g*100, 6))
+            elif c['engine'] == 'ordinary_proforma':
+                c['model']['assumptions'].update(wacc=w, terminal_growth=g)
             else:
                 c['inputs'].update(wacc=w, terminal_growth=g)
             v = value_company(ticker, c, decision_date, max_age)

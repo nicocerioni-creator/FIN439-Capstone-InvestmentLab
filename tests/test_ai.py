@@ -103,3 +103,39 @@ def test_ai_guard_has_committee_packet_effect(packet):
     assert committee_status(result,[invalid]).startswith('INCOMPLETE')
     result['investment']['eligible']=False
     assert committee_status(result,[valid]).startswith('RESTRICTED REVIEW')
+
+
+def test_local_models_need_no_purdue_key_and_exclude_cloud(monkeypatch,packet):
+    from lab import assistant
+    monkeypatch.delenv('GENAI_API_KEY',raising=False)
+    requests_seen=[]
+    def local(method,path,body=None):
+        requests_seen.append((method,path,body))
+        if path=='/tags':
+            return {'models':[{'name':'fixture-local'},{'name':'qwen3:8b-cloud'},{'name':'other:cloud'}, {'name':'alias','remote_model':'cloud'}]}
+        if path=='/show':
+            return {'details':{'family':'fixture'}}
+        if path=='/chat':
+            assert body['stream'] is False and body['format']=='json'
+            return {'done':True,'message':{'content':json.dumps(fixture_response(packet))}}
+        pytest.fail('Unexpected endpoint')
+    monkeypatch.setattr(assistant,'_ollama_request',local)
+    assert assistant.list_local_models()==['fixture-local']
+    raw=assistant.call_local(assistant.build_prompt(packet),'fixture-local')
+    record=assistant.make_record(packet,assistant.build_prompt(packet),raw,'Fixture local model','Local Ollama')
+    assert record['validation']['accepted']
+    assert record['mode']=='Local Ollama'
+    with pytest.raises(AIError,match='installed local'):
+        assistant.call_local('prompt','other:cloud')
+    assert sum(path=='/chat' for _,path,_ in requests_seen)==1
+
+
+def test_local_cloud_alias_is_blocked_before_chat(monkeypatch):
+    from lab import assistant
+    monkeypatch.setattr(assistant,'list_local_models',lambda:['innocent-alias'])
+    def local(method,path,body=None):
+        assert path=='/show'
+        return {'remote_host':'https://ollama.com','remote_model':'paid-cloud'}
+    monkeypatch.setattr(assistant,'_ollama_request',local)
+    with pytest.raises(AIError,match='cloud alias'):
+        assistant.call_local('prompt','innocent-alias')

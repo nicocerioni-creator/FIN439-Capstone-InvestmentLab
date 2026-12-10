@@ -1,16 +1,27 @@
 [theme]
 base = "light"
-primaryColor = "#145B52"
-backgroundColor = "#F9FAF7"
-secondaryBackgroundColor = "#EEF2EC"
-textColor = "#172B29"
-borderColor = "#D2DDD7"
-showWidgetBorder = true
-showSidebarBorder = true
-baseRadius = "8px"
-font = "sans serif"
-headingFont = "sans serif"
-chartCategoricalColors = ["#145B52", "#B48738", "#486A9C", "#AC5144", "#7E6C95"]
+primaryColor = "#006C60"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F8"
+textColor = "#172B3A"
+borderColor = "#E4E9ED"
+showWidgetBorder = false
+showSidebarBorder = false
+baseRadius = "12px"
+buttonRadius = "full"
+font = "sans-serif"
+headingFont = "sans-serif"
+baseFontSize = 15
+headingFontSizes = ["42px", "28px", "21px", "18px", "16px", "14px"]
+headingFontWeights = [600, 600, 600, 500, 500, 500]
+metricValueFontSize = "2rem"
+metricValueFontWeight = 600
+paddingTop = "1rem"
+paddingBottom = "2rem"
+chartCategoricalColors = ["#006C60", "#254E70", "#5C8799", "#89A99E", "#C3A76B", "#7E7B9B", "#C17167", "#A8BDC6"]
+dataframeHeaderBackgroundColor = "#F4F6F8"
+dataframeHeaderTextColor = "#506372"
+dataframeBorderColor = "#EDF0F2"
 [server]
 headless = true
 [browser]
