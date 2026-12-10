@@ -20,7 +20,7 @@ python scripts/reproduce.py
 python scripts/cross_component_evidence.py
 ```
 
-The completed local suite reports **55 passed**. Six checks are retained Project 1 tests; capstone checks exercise the actual new pipeline and UI. No original Project 2 pass count is claimed as newly run here.
+The completed local suite reports **59 passed**. Six checks are retained Project 1 tests; capstone checks exercise the actual new pipeline and UI. No original Project 2 pass count is claimed as newly run here.
 
 | Risk / test | Observed behavior |
 |---|---|
@@ -44,7 +44,7 @@ The completed local suite reports **55 passed**. Six checks are retained Project
 | Load-bearing AI gate | Rejected/stale briefs keep the committee packet incomplete; a guarded brief still needs an actual human challenge. A valid brief cannot clear a failed financial screen. |
 | Real Streamlit UI | Seven screens render; a real form submission with invalid WACC/growth visibly blocks the portfolio; missing-key UI displays an error; saved-reference restore recomputes. |
 
-The first UI pytest attempt had **50 passing calculations/guard checks and four test-setup errors** because Streamlit resolved a relative app path against the test directory. The harness was corrected to an absolute repository path. The subsequent complete suite passed; later committee-gate coverage brought it to 55. This was a test-path defect, not an invented passing run.
+The first UI pytest attempt had **50 passing calculations/guard checks and four test-setup errors** because Streamlit resolved a relative app path against the test directory. The harness was corrected to an absolute repository path. The subsequent complete suite passed; later committee-gate coverage brought it to 55. Four further checks cover asset classification, security-versus-cash contribution caps, imported phase counts and explicit personal-rule adoption, bringing the current suite to 59. This was a test-path defect, not an invented passing run.
 
 ## Cross-component contradiction/shared-input test
 
@@ -66,11 +66,11 @@ The prompt contains current case hash, company values/dates/classifications, fun
 
 The guard checks schema, valid references, exact value/type/unit copies, case identity and unchanged investment signal. Numerical prose is prohibited so numeric claims go through typed fact checks. The full response is rejected on error; no “best effort” acceptance. The guard cannot establish semantic truth, detect every qualitative hallucination, or independently verify an uploaded source. Human challenge is mandatory; model agreement is not validation.
 
-**Genuine interaction status:** no genuine Purdue or manually pasted model output has yet been preserved in this record. An API client and synthetic test fixture are not proof of a real model call. A genuine personal challenge/correction remains absent. Until that evidence is recorded, the system stays deferred and its committee packet incomplete.
+**Genuine interaction status:** on December 10, 2026 at 18:42:06 UTC, Purdue `gpt-oss:120b` returned a genuine response through the same `call_purdue` function used by the app. The guard accepted its structure, references, exact numerical copies and unchanged signal. [Raw response](../evidence/ai/gpt-oss-raw-response.txt) and [full prompt/output/guard record](../evidence/ai/gpt-oss-genuine-record.json) are preserved. The initial `qwen2.5:72b` attempt timed out; [actual run status](../evidence/ai/comparison-run-status.json) preserves that failure. The actual key/account model listing worked. No key is exported. A personal challenge/correction remains absent until Nicolas supplies his own real check, so committee readiness remains incomplete and live use remains deferred.
 
 ## Two independent systems on the same task
 
-The neutral question, identical full packet and output contract are frozen in `outputs/same-task-prompt.txt`. The comparison has not yet been performed. No second provider, model, response or result is fabricated. A real Purdue output may supply one side; the other must be a genuinely independent system/provider, with the exact same prompt. The record must retain displayed model/provider/date, genuine raw outputs and verification of material claims against calculations/sources, including my disposition. Two outputs agreeing is not independent financial evidence.
+The neutral question, identical full packet and output contract are frozen in `outputs/same-task-prompt.txt`. Genuine responses from OpenAI `gpt-oss:120b` and Alibaba Qwen `qwen3:8b` are preserved, both through the same Purdue host. The first Qwen2.5 attempt timed out. Exact prompt and packet equality were checked between the successful records. Both guards passed. The [comparison and claim checks](ai-system-comparison.md) record Codex’s technical review; Nicolas’s personal disposition is pending, not fabricated. The successful pair uses distinct model developers/families and separate request contexts, with shared hosting explicitly disclosed. The record must retain displayed model/provider/date, genuine raw outputs and verification of material claims against calculations/sources, including my disposition. Two outputs agreeing is not independent financial evidence.
 
 ## Locked Changed-Input Record
 
@@ -85,3 +85,26 @@ The neutral question, identical full packet and output contract are frozen in `o
 | Dec 10 / Codex | Source review and historical-return context | Selected COHR SEC facts were checked. Current multi-company market evidence remains incomplete. No claim of complete financial-source verification or historical strategy validation. |
 
 What AI did well: organized the cross-component dependency, retained signed cash flows and made failure behavior observable. Limitations: draft wording and implementation still require my understanding; code generation cannot supply my prediction, authentic personal challenge, investment judgment, actual videos or provider-independent evidence. The separate [working checklist](../WORKING-CHECKLIST.md) records completion status.
+
+## Security and publication check
+
+The pre-push scan detected a newly created local credential text file. It was removed from the staging index and excluded before the first commit; it was not committed or pushed. The ignore policy now covers text-editor `.env` variants as well as `.env`, local state and Streamlit secrets. The subsequent tracked-file secret-pattern audit passed. Pattern scans are a useful check, not a proof against every possible secret format; no credential file is included in the published source.
+
+
+## Cold remote-clone reproduction and public access
+
+Actual run: December 10, 2026, 18:34:10–18:34:49 UTC. A fresh anonymous ordinary clone of commit `9c256a4f2f3fcc51fcdbb916acb233984cadf973` was installed into a new virtual environment on macOS 15.7.3 ARM64 / Python 3.11.7. Host prerequisites, network and package download caches were reused; this was not a new OS/container. No local credential file was copied. See [cold-start.json](../outputs/cold-start.json) and [full log](../outputs/cold-start-log.txt).
+
+The exact README dependency install succeeded; the clone's default suite reported **55 passed in 19.66s**. Regenerated result JSON exactly equaled the committed result, including sensitivity and case hash. The cold server returned HTTP 200 for health and root. README, engine, tests, dependency file, memo and visible output existed in that clone. No cold installation failure was observed. A `pytest.ini` discovery configuration was subsequently added to keep ignored original project clones out of discovery when working in this development folder; financial code/output did not change.
+
+Anonymous raw-file checks returned HTTP 200 for README, the retained engine, financial tests, visible report and memo. [Public access evidence](../outputs/public-access-check.json). This does not verify video playback or a Brightspace receipt. The public repository needs no private invitation; the final manifest links and videos still require review before submission.
+
+
+## Later repair checks
+
+Unknown positive-weight asset classifications now reject rather than silently disappear from equity exposure. The stock/ETF contribution cap explicitly exempts assets classified as cash/direct bonds. A separately adopted personal target requires owner/classification/confirmation metadata. The goal editor accepts imported contribution phase counts, and incomplete replay-case shapes reject before they can crash another screen. API tests disable local credential loading; a real key cannot accidentally turn a mocked missing-key test into a live request. The actual app reloads locally edited `.env` settings on rerun.
+
+
+## First genuine output: Codex's review, not my personal challenge
+
+The gpt-oss response copies the deterministic MSFT fair value and margin exactly and preserves the research-only signal/system deferral. It also describes all inputs as synthetic even though the packet identifies COHR as an inherited historical model, and uses COHR's margin reference in a bear case about the target MSFT. Its assumptions about synthetic inputs reflecting real fundamentals are not established by the packet. These are semantic limitations beyond an ID-existence guard. This paragraph records Codex's engineering/source review; it is not relabeled as Nicolas's own challenge or disposition. His genuine check must be preserved separately.

@@ -51,6 +51,8 @@ cp .env.example .env
 
 Edit `.env` locally: set `GENAI_API_KEY` to your Purdue key. `GENAI_MODEL` may remain empty. Launch the app, choose **Purdue live API**, and **List models available to my Purdue account**. Select an actual returned ID. The endpoints are Purdue's `/api/models` and `/api/chat/completions`; an OpenAI API key is not required. Key values are never included in evidence packets or error reports. Keep `.env` private.
 
+A genuine Purdue `gpt-oss:120b` call succeeded on December 10 and passed the guard; its [actual record](evidence/ai/gpt-oss-genuine-record.json) preserves the output and checks. A Qwen2.5 attempt timed out; a subsequent genuine Qwen3-8B response also passed. The [same-task comparison](docs/ai-system-comparison.md) discloses the different model developers and shared Purdue host; live-service success is not implied for every model. The personal challenge and comparison status remain in the validation record.
+
 The assistant receives only the bounded current-case evidence packet. Structured facts must copy exact values/types/units and valid evidence IDs. Narratives cannot smuggle numeric claims into unchecked text. It must preserve the deterministic signal and system deferral. The guard rejects the entire briefing on a violation. Reference correctness does not establish semantic truth: I must still check the reasoning.
 
 If the API fails, choose **Manual paste**, download the exact prompt, run it through an actual system, identify its displayed provider/model and paste the genuine output. The same guard applies. The export labels this manual evidence, never a live call. [Frozen same-task prompt](outputs/same-task-prompt.txt) supports the independent-system comparison.

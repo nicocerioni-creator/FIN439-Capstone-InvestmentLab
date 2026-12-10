@@ -8,6 +8,8 @@ from lab import storage
 @pytest.fixture
 def app(tmp_path,monkeypatch):
     monkeypatch.setattr(storage,'LOCAL',tmp_path/'active-case.json')
+    import dotenv
+    monkeypatch.setattr(dotenv,'load_dotenv',lambda *a,**k:False)
     a=AppTest.from_file(Path(__file__).resolve().parents[1]/'streamlit_app.py',default_timeout=30).run()
     assert not a.exception
     return a
@@ -52,3 +54,11 @@ def test_restore_reference_replaces_changed_goal_and_recomputes(app):
     next(b for b in app.button if b.label=='Restore saved reference').click().run()
     assert not app.exception
     assert app.session_state['case']['goal']['starting_balance']==5000
+
+
+def test_imported_single_phase_goal_still_operates(app):
+    case=app.session_state['case']
+    case['goal']['phases']=[{'months':None,'monthly_amount':1000}]
+    app.session_state['case']=case
+    app.radio(key='navigation').set_value('Personal goal').run()
+    assert not app.exception

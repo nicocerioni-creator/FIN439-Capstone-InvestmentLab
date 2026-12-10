@@ -16,7 +16,7 @@ from lab.report import markdown_report
 from lab.assistant import (AIError, QUESTION, evidence_packet, build_prompt, list_models,
                            call_purdue, make_record, validate_output, committee_status)
 
-load_dotenv(ROOT/'.env')
+load_dotenv(ROOT/'.env', override=True)
 st.set_page_config(page_title='Investment Research & Portfolio Lab', page_icon=':material/finance:', layout='wide')
 
 
@@ -227,7 +227,7 @@ elif view == 'Portfolio proposal':
         amount = st.number_input('Added weight (percentage points)', min_value=.01, max_value=100., value=float(case['proposal']['amount']*100))
         st.caption('Edit current weights and assumed simultaneous stress shocks. Weights must sum to exactly 100%. ETF look-through is unknown.')
         entries = [{'Asset': t, 'Weight %': w*100, 'Type': case['portfolio']['asset_types'].get(t, 'stock'), 'Stress %': case['portfolio']['shocks'].get(t, 0)*100} for t, w in case['portfolio']['weights'].items()]
-        edited = st.data_editor(pd.DataFrame(entries), num_rows='dynamic', hide_index=True, key='weights'+rev, alt='Editable current weights, classifications and hypothetical shocks')
+        edited = st.data_editor(pd.DataFrame(entries), num_rows='dynamic', hide_index=True, key='weights'+rev, column_config={'Type': st.column_config.SelectboxColumn('Type', options=['stock','equity ETF','bond ETF','bond','cash'])}, alt='Editable current weights, classifications and hypothetical shocks')
         candidate_shock = st.number_input('Candidate adverse-scenario shock (%)', min_value=-100., max_value=0., value=float(case['portfolio']['shocks'].get(tick, -.4)*100))
         used = st.number_input('One-way turnover already used (%)', min_value=0., max_value=100., value=float(case['portfolio'].get('turnover_used', 0)*100))
         if st.form_submit_button('Evaluate funded proposal', type='primary'):
@@ -284,9 +284,11 @@ elif view == 'Personal goal':
     with st.form('goal'+rev):
         goal = case['goal']
         balance = st.number_input('Starting account balance ($)', min_value=0., value=float(goal['starting_balance']))
-        contribution = st.number_input('Phase 1 monthly contribution ($, first five years)', min_value=0., value=float(goal.get('phases', [{'monthly_amount': 0}])[0]['monthly_amount']))
-        contribution2 = st.number_input('Phase 2 monthly contribution ($, next ten years)', min_value=0., value=float(goal['phases'][1]['monthly_amount']))
-        contribution3 = st.number_input('Phase 3 monthly contribution ($, thereafter)', min_value=0., value=float(goal['phases'][2]['monthly_amount']))
+        st.caption('Contribution phases: enter months per phase; leave only the final duration blank to continue until the goal.')
+        phase_frame = pd.DataFrame([{'Months': p['months'], 'Monthly dollars': float(p['monthly_amount'])} for p in goal['phases']])
+        phase_editor = st.data_editor(phase_frame, num_rows='dynamic', hide_index=True, key='phase_editor'+rev,
+            column_config={'Months': st.column_config.NumberColumn('Months (blank final = until goal)', min_value=1, step=1), 'Monthly dollars': st.column_config.NumberColumn('Monthly contribution ($)', min_value=0.)},
+            alt='Editable contribution amounts and phase lengths')
         contribution_start = st.date_input('Contribution start month (deposits at month end)', date.fromisoformat(goal['contribution_start']), min_value=date(2026,1,1), max_value=date(2100,1,1))
         target = st.number_input('Target balance ($ nominal at target date)', min_value=1., value=float(goal['target']))
         start_date = st.date_input('Planning start', date.fromisoformat(goal['start_date']))
@@ -295,8 +297,14 @@ elif view == 'Personal goal':
         confirmation = st.checkbox('These funding assumptions are mine; calculate scenarios', value=goal['funding_confirmed'])
         if st.form_submit_button('Calculate and save funding scenarios', type='primary'):
             new = deepcopy(case)
-            new['goal'].update(starting_balance=balance, contribution_start=contribution_start.isoformat(), phases=[{'months': 60, 'monthly_amount': contribution}, {'months': 120, 'monthly_amount': contribution2}, {'months': None, 'monthly_amount': contribution3}], target=target, start_date=start_date.isoformat(), target_date=target_date.isoformat(), inflation=inflation/100, funding_confirmed=confirmation, target_basis='nominal dollars')
             try:
+                phases = []
+                for _, phase in phase_editor.iterrows():
+                    months = phase['Months']
+                    if not pd.isna(months) and not float(months).is_integer():
+                        raise ValueError('Phase duration must be whole months.')
+                    phases.append({'months': None if pd.isna(months) else int(months), 'monthly_amount': float(phase['Monthly dollars'])})
+                new['goal'].update(starting_balance=balance, contribution_start=contribution_start.isoformat(), phases=phases, target=target, start_date=start_date.isoformat(), target_date=target_date.isoformat(), inflation=inflation/100, funding_confirmed=confirmation, target_basis='nominal dollars')
                 apply(new)
             except ValueError as exc:
                 st.error(str(exc))
@@ -324,7 +332,7 @@ elif view == 'Personal goal':
                 if not all(names) or len(set(names)) != len(names):
                     raise ValueError('Deposit asset names must be nonempty and unique.')
                 additions = {t: float(r['Add dollars']) for t,(_,r) in zip(names, contribution_rows.iterrows())}
-                funding = contribution_check(case['portfolio']['weights'], account_value, additions, case['policy'].get('concentration_target', {}).get('weight', .30))
+                funding = contribution_check(case['portfolio']['weights'], account_value, additions, case['policy'].get('concentration_target', {}).get('weight', .30), case['portfolio']['asset_types'])
                 (st.success if funding['compliant'] else st.error)('Concentration rule passed' if funding['compliant'] else 'Deposit allocation blocked')
                 st.write(funding['errors'])
                 st.dataframe(pd.DataFrame({'Before': funding['before'], 'After deposit': funding['after']}).fillna(0), alt='Contribution weights before and after proposed deposit')
@@ -400,6 +408,13 @@ elif view == 'AI committee assistant':
                 record = make_record(packet, prompt, raw, model, mode)
                 st.session_state.ai_records.append(record)
                 write_case(record, ROOT/'local/ai-record-latest.json')
+    if st.button('Restore latest saved AI evidence'):
+        try:
+            saved = json.loads((ROOT/'local/ai-record-latest.json').read_text())
+            saved['validation'] = validate_output(saved['raw_output'], packet)
+            st.session_state.ai_records.append(saved)
+        except (ValueError, KeyError, OSError, TypeError):
+            st.error('No usable saved AI record found; no briefing accepted.')
     records = st.session_state.ai_records
     if records:
         latest = records[-1]

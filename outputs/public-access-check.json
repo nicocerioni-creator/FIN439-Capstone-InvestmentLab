@@ -1,0 +1,32 @@
+{
+  "checked_at_utc": "2026-12-10T18:35:14.024104+00:00",
+  "repository": "https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab",
+  "files": [
+    {
+      "path": "README.md",
+      "anonymous_http_status": 200,
+      "bytes": 9547
+    },
+    {
+      "path": "legacy/project1/engine.py",
+      "anonymous_http_status": 200,
+      "bytes": 18319
+    },
+    {
+      "path": "tests/test_finance.py",
+      "anonymous_http_status": 200,
+      "bytes": 8565
+    },
+    {
+      "path": "outputs/reference-report.md",
+      "anonymous_http_status": 200,
+      "bytes": 25588
+    },
+    {
+      "path": "docs/decision-memo.md",
+      "anonymous_http_status": 200,
+      "bytes": 5089
+    }
+  ],
+  "limitations": "Verifies anonymous source/file availability; no nonexistent video playback or Brightspace receipt is claimed."
+}

@@ -1,0 +1,46 @@
+{
+  "case_hash": "371cce33eccb88426c80afc1cc211535f6e57e066030bb01d87bb7c7263adc6a",
+  "facts": [
+    {
+      "evidence_id": "MSFT.fair_value",
+      "value": 210.26206807693,
+      "unit": "USD/share",
+      "text": "Synthetic valuation suggests the share is assessed higher than its synthetic market price"
+    },
+    {
+      "evidence_id": "MSFT.margin_of_safety",
+      "value": 0.23904486689696347,
+      "unit": "ratio",
+      "text": "Synthetic analysis indicates a modest positive safety margin"
+    }
+  ],
+  "bull_case": [
+    {
+      "text": "Synthetic valuation places the target above its synthetic price, indicating a modest upside potential",
+      "evidence_ids": [
+        "MSFT.fair_value",
+        "MSFT.margin_of_safety"
+      ]
+    }
+  ],
+  "bear_case": [
+    {
+      "text": "All inputs are synthetic and unverified, creating substantial uncertainty despite a nominal positive safety margin",
+      "evidence_ids": [
+        "MSFT.fair_value",
+        "COHR.margin_of_safety"
+      ]
+    }
+  ],
+  "assumptions": [
+    "Synthetic model assumptions accurately reflect underlying fundamentals",
+    "The synthetic price proxy is comparable to a real market price"
+  ],
+  "open_questions": [
+    "Obtain current audited financial statements for the target",
+    "Confirm the actual market price of the target",
+    "Validate the discount rate and growth assumptions used in the synthetic model"
+  ],
+  "investment_signal": "ELIGIBLE FOR HYPOTHETICAL RESEARCH",
+  "system_use": "defer"
+}

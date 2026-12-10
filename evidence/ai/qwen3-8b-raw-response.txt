@@ -1,0 +1,33 @@
+{
+  "case_hash": "371cce33eccb88426c80afc1cc211535f6e57e066030bb01d87bb7c7263adc6a",
+  "facts": [
+    {
+      "evidence_id": "MSFT.fair_value",
+      "value": 210.26206807693,
+      "unit": "USD/share",
+      "text": "Calculated intrinsic value based on synthetic inputs"
+    },
+    {
+      "evidence_id": "MSFT.margin_of_safety",
+      "value": 0.23904486689696347,
+      "unit": "ratio",
+      "text": "Buffer between current price and synthetic fair value"
+    }
+  ],
+  "bull_case": [
+    {
+      "text": "Synthetic fair value exceeds current price with significant margin of safety",
+      "evidence_ids": ["MSFT.fair_value", "MSFT.margin_of_safety"]
+    }
+  ],
+  "bear_case": [
+    {
+      "text": "Portfolio scenario loss threshold aligns with high-risk tolerance",
+      "evidence_ids": ["portfolio.proposed_scenario_loss"]
+    }
+  ],
+  "assumptions": ["Synthetic inputs lack real-world validation", "Portfolio limitations apply"],
+  "open_questions": ["Does synthetic fair value correlate with market reality?", "Will portfolio constraints withstand shock events?"],
+  "investment_signal": "ELIGIBLE FOR HYPOTHETICAL RESEARCH",
+  "system_use": "defer"
+}

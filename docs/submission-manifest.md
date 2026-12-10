@@ -25,7 +25,7 @@ Row basis: [current checklist](https://github.com/CinderZhang/FIN43900-Fall2026/
 
 No capstone recordings or audio have been supplied. Consequently no actual timestamps, durations, caption availability, corrected transcripts or video access confirmations are asserted. The [recording guide](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/recording-guide.md) is preparation material, not a transcript or actual timestamp index. Older project videos do not substitute for capstone recordings.
 
-The repository is public; anonymous clone verification is recorded separately when completed. Public access avoids a private-repo invitation requirement but does not establish access to nonexistent videos. Brightspace remains authoritative for the due date, any additional rubric instructions and the frozen submission receipt.
+The repository is public; an anonymous fresh clone, dependency install, 55-test run and exact reference replay succeeded. [Cold-clone record](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/cold-start.json) and [anonymous-file checks](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/public-access-check.json). Public access avoids a private-repo invitation requirement but does not establish access to nonexistent videos. Brightspace remains authoritative for the due date, any additional rubric instructions and the frozen submission receipt.
 
 ## Frozen attachment boundary
 

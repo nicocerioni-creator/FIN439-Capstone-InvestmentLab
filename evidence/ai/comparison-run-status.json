@@ -1,0 +1,30 @@
+{
+  "same_prompt_hash": "db44fbbbf960fb63e81bfe2fc4802796b9f7db5e0e55da51f890a6f830d03627",
+  "same_case_hash": "371cce33eccb88426c80afc1cc211535f6e57e066030bb01d87bb7c7263adc6a",
+  "runs": [
+    {
+      "model": "qwen2.5:72b",
+      "status": "API failure",
+      "error": "Purdue API network/timeout failure. No previous response substituted.",
+      "started_utc": "2026-12-10T18:40:26.774916+00:00"
+    },
+    {
+      "model": "gpt-oss:120b",
+      "developer": "OpenAI",
+      "status": "genuine API response",
+      "guard_accepted": true,
+      "guard_errors": [],
+      "raw_characters": 1503,
+      "recorded_at_utc": "2026-12-10T18:42:06.319244+00:00"
+    },
+    {
+      "model": "qwen3:8b",
+      "developer": "Alibaba Qwen",
+      "status": "genuine API response",
+      "guard_accepted": true,
+      "guard_errors": [],
+      "raw_characters": 1161,
+      "recorded_at_utc": "2026-12-10T18:43:28.831324+00:00"
+    }
+  ]
+}

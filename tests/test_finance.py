@@ -182,3 +182,21 @@ def test_calendar_year_review_requires_adjusted_returns():
     assert monitor({'year':2026,'cash_flow_adjusted_confirmed':True,'monthly_returns':[{'month':1,'return':-.20}]})['status'] == 'NO TRIGGER'
     with pytest.raises(ValueError,match='January'):
         monitor({'year':2026,'cash_flow_adjusted_confirmed':True,'monthly_returns':[{'month':3,'return':-.1}]})
+
+
+def test_unknown_asset_class_not_silently_excluded_from_equity(case):
+    case['portfolio']['asset_types']['VOO']='misspelled category'
+    with pytest.raises(ValueError,match='Unrecognized asset classification'):
+        run_case(case)
+
+
+def test_security_contribution_cap_does_not_treat_cash_as_etf():
+    weights={'CASH':.6,'VOO':.4}
+    r=contribution_check(weights,5000,{'CASH':500},asset_types={'CASH':'cash','VOO':'equity ETF'})
+    assert r['compliant'] and 'CASH' not in r['no_additions_to']
+
+
+def test_unconfirmed_personal_rule_not_labeled_as_adopted(case):
+    case['policy']['concentration_target']['confirmed']=False
+    with pytest.raises(ValueError,match='explicit analyst'):
+        run_case(case)

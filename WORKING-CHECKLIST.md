@@ -10,7 +10,7 @@ Deadline supplied by Nicolas: December 10, 2026, 8:00 PM America/Indiana/Indiana
 - [x] Personal phased contribution schedule, nominal funding hurdle, 30% no-new-money rule and >20% calendar-year human-review rule.
 - [x] Local persistent cases, import/export, exact reference and real executed reports.
 - [x] Purdue API client/account-model listing, guarded briefing, manual fallback, exact prompt and evidence export.
-- [x] 55 actual finance/AI/UI/inherited checks passed; cross-component failures exported. Fixtures labeled synthetic.
+- [x] 59 actual finance/AI/UI/inherited checks passed; cross-component failures exported. Fixtures labeled synthetic.
 - [x] App started and dashboard checked in native Safari.
 - [x] Public GitHub repository created using existing authentication.
 - [x] README, decision memo, validation, launch draft, fourteen-row manifest, reuse map, data policy and recording guide prepared.
@@ -24,14 +24,15 @@ Deadline supplied by Nicolas: December 10, 2026, 8:00 PM America/Indiana/Indiana
 
 ## Access or evidence not yet available
 
-- [ ] Local Purdue credential/model access and actual live call evidence. Never put key in chat/GitHub.
-- [ ] Fresh remote-clone installation/reproduction and anonymous-file verification; append actual record when executed.
+- [x] Local Purdue key/account model listing worked; genuine gpt-oss:120b and qwen3:8b outputs passed guards on identical prompts. Qwen2.5 timeout preserved. Key excluded from Git; no personal challenge yet.
+- [x] Fresh anonymous remote-clone installation/reproduction: 55 tests passed, exact reference JSON matched, HTTP health/root 200. Same host/cache limits recorded in outputs/cold-start.json.
 - [ ] Current sourced complete multi-company market/valuation inputs; synthetic examples remain demonstrations. Matching-horizon historical ETF backtest unavailable.
 
 ## Human action required — priority tonight
 
 - [ ] Add Purdue key locally, then obtain a genuine in-app briefing. Challenge a material claim yourself and preserve prompt/output/guard/check/disposition.
-- [ ] Run the identical frozen prompt through a second genuinely independent system/provider. Preserve actual outputs/model names/dates; check material claims and record what I accepted/qualified/corrected/rejected.
+- [x] Two genuine independent model-family outputs preserved with exact same prompt/packet (Qwen3/OpenAI gpt-oss, shared Purdue host disclosed); Codex claim checks recorded.
+- [ ] Personally review both real outputs and record what I accepted/qualified/corrected/rejected; Codex’s technical comparison is not my judgment.
 - [ ] **With AI disabled:** independently choose the material input and write my own finance-grounded prediction, including decision/allocation effect. Commit AND push before execution. No AI prediction assistance.
 - [ ] **Keep AI off:** execute my chosen before/after comparison and preserve outputs, hash/timestamp and my own reconciliation, including a supported reason if the action stays unchanged. Only then return for documentation assistance.
 - [ ] Review/adopt final financial and system-use judgments before recording.

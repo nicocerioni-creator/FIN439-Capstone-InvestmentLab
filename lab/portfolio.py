@@ -58,6 +58,9 @@ def evaluate(case, valuation):
     checks = []
     cap = policy.get('concentration_target', {}).get('weight')
     if cap is not None:
+        target_policy = policy['concentration_target']
+        if target_policy.get('confirmed') is not True or not target_policy.get('owner') or target_policy.get('classification') != 'analyst long-term target':
+            raise ValueError('Personal concentration target requires explicit analyst owner, classification and confirmation.')
         cap = number(cap, 'personal position target')
         if not 0 < cap <= 1:
             raise ValueError('Position target must lie in (0,100%].')
@@ -97,6 +100,8 @@ def evaluate(case, valuation):
         for asset, weight in proposed.items():
             if weight > 1e-10 and asset not in asset_types:
                 raise ValueError('Missing asset classification: '+asset)
+            if weight > 1e-10 and asset_types[asset] not in ('stock', 'equity ETF', 'bond ETF', 'bond', 'cash'):
+                raise ValueError('Unrecognized asset classification: '+asset)
         if asset_types.get(ticker) != 'stock':
             errors.append('Candidate must have an explicit stock classification.')
         equity = sum(w for t, w in proposed.items() if asset_types.get(t) in ('stock', 'equity ETF'))
@@ -129,7 +134,7 @@ def evaluate(case, valuation):
             'system_recommendation': 'DEFER for live decision use; analyst review, sourced current inputs, valid AI briefing and evidence remain required.'}
 
 
-def contribution_check(weights, account_value, additions, cap=.30):
+def contribution_check(weights, account_value, additions, cap=.30, asset_types=None):
     """Nicolas's no-additions-at-cap rule. Cash deposits, no sale assumed.
 
     Compliance arithmetic only; security valuation and suitability are separate.
@@ -143,15 +148,17 @@ def contribution_check(weights, account_value, additions, cap=.30):
     if any(x < 0 for x in amounts.values()) or sum(amounts.values()) <= 0:
         raise ValueError('Deposit allocations must be nonnegative with a positive total.')
     total = sum(amounts.values())
+    def subject_to_cap(ticker):
+        return (asset_types or {}).get(ticker, 'stock') not in ('cash', 'bond')
     after = {t: (weights.get(t, 0)*value+amounts.get(t, 0))/(value+total) for t in set(weights)|set(amounts)}
     errors = []
     for ticker, amount in amounts.items():
-        if amount <= 0:
+        if amount <= 0 or not subject_to_cap(ticker):
             continue
         if weights.get(ticker, 0) >= cap-1e-10:
             errors.append(f'{ticker} already at/above {cap:.0%}; no new money permitted.')
         if after[ticker] > cap+1e-10:
             errors.append(f'{ticker} would exceed {cap:.0%} after this deposit.')
     return {'compliant': not errors, 'errors': errors, 'before': weights, 'after': after,
-            'total_deposit': total, 'no_additions_to': [t for t,w in weights.items() if w >= cap-1e-10],
+            'total_deposit': total, 'no_additions_to': [t for t,w in weights.items() if w >= cap-1e-10 and subject_to_cap(t)],
             'limitation': 'Contribution concentration check only. Does not approve a security, infer ETF look-through, or replace valuation/freshness checks.'}
