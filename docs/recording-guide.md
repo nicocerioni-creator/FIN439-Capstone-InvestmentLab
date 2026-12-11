@@ -23,3 +23,7 @@ I will start in the live Portfolio page and state my adopted financial action an
 I will upload three separate YouTube videos as Unlisted or Public with captions enabled. I will preserve each actual title, URL and duration. I will correct real caption-derived transcripts against my audio and save them as `docs/transcript-video-1.txt`, `docs/transcript-video-2.txt` and `docs/transcript-video-3.txt`. I will create actual timestamp indices after recording and verify logged-out playback/captions.
 
 I will attach matching Markdown documents, transcripts and video links in Brightspace and preserve the real receipt. These preparation notes do not claim I have recorded or submitted anything yet.
+
+## My completed experiment evidence to show
+
+I will show my original published prediction at commit `feb74f413d227f38b51e0dffcd7bc9667c96470b`, my actual `evidence/locked/nvda-combined-actual-run/comparison.md`, and my unchanged `my-reconciliation.txt`. I will explain that my record changes two inputs together, so it measures their joint effect. I will distinguish the NVDA check changing from fail to pass from the overall portfolio remaining REVIEW due to GOOGL. I will distinguish calculated DCF value from observed market price and identify my later AI-assisted correction addendum. I will only claim I adopted those corrections after actually reviewing them.

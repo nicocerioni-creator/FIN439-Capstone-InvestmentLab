@@ -1,3 +1,11 @@
+## My adopted final judgments and original-record integrity
+
+I maintain my NVDA buy recommendation and select REVISE before live system use. I acknowledge mistakes in my estimated figures but preserve the original figures and wording to maintain the integrity of the locked record. Later arithmetic corrections and my final disposition are separate files. My remaining personal evidence is my AI-output challenge, recordings, corrected transcripts and actual submission receipt.
+
+## My completed personal run — current status
+
+I completed the combined NVDA run and saved my original reconciliation. Publication and execution timestamps and original files are preserved. A separate AI-assisted arithmetic/decision-effect addendum is drafted for my review. My final financial/system judgment, substantive AI-output challenge, recordings/transcripts and Brightspace receipt remain outstanding. Earlier checklist entries below describe prior states.
+
 ## Authorship and scope confirmed by user
 
 I explicitly attest independent AI-off authorship and elect both changes as a combined scenario. Original prediction remains unchanged. Mechanical input file/launcher prepared; no designated run or human reconciliation completed. Two artificial runner-mechanics tests exercise only mocked models, not this personal scenario.

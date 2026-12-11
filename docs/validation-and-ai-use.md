@@ -66,3 +66,15 @@ This reused the same macOS 15.7.3 ARM64 host, preinstalled Python 3.11.7, networ
 ## User-selected margin rule revision
 
 After clarification, I explicitly selected a −50% minimum margin of safety, permitting prices up to 150% of DCF value. The UI, validation bounds, saved workspace, future experiment baseline and current example now use that rule. Additional tests cover passing and failing premiums, the exact ceiling, unchanged nonnegative bounds on other policy ratios and persistence of user edits. Earlier AI-comparison and clean-clone records remain evidence for their named pre-change input/source snapshots; their historical hashes are not overwritten. A policy change invalidates previous AI readiness.
+
+## My completed locked run and original reconciliation
+
+My original prediction was published at commit `feb74f413d227f38b51e0dffcd7bc9667c96470b` on December 10 at 19:47:10 Eastern. My preparation snapshot was `293d17c6824fafb87c70f0f146e5637699c06024`. My runner verified the unchanged published prediction before executing at December 11, 01:18:05 UTC (December 10, 20:18:05 Eastern). My original reconciliation was saved afterward. These actual times are preserved; this does not establish an on-time Brightspace submission.
+
+My [actual run files](../evidence/locked/nvda-combined-actual-run/) and unchanged original explanation are preserved. A [separate AI-assisted post-run addendum](locked-record-addendum.md) identifies arithmetic/terminology corrections for my review. NVDA DCF value rose from $117.6993 to $153.8604, its −50% margin check changed from fail to pass, and the portfolio screen remained REVIEW because GOOGL still fails. Both input changes are disclosed as a combined scenario. I distinguish calculation correctness, my own qualitative recommendation and the portfolio screen.
+
+I authorized later AI review only after completing and saving my initial reconciliation. The original prediction and reconciliation are not overwritten by that assistance. My user attestation and published bytes support the recorded sequence; they do not independently prove AI was off or establish full-credit eligibility for a combined scenario. My final judgment adoption, personal AI challenge and recording/submission evidence remain outstanding.
+
+## My adopted post-run disposition
+
+I acknowledged mistakes in my estimated figures and explicitly instructed that my original figures and wording remain unchanged to maintain the integrity of the locked record. My original prediction, reconciliation and run audit were hash-checked and preserved unchanged. I keep my NVDA buy recommendation and recommend REVISE before live system use: the app is useful for research and learning finance but is not ready for decision use. My exact later statement is in [my final disposition record](../evidence/locked/nvda-final-disposition-20261211.json). I distinguish my conditional judgment from the still-below-market DCF value and the overall portfolio's unchanged REVIEW label. My personal AI-output check and video/submission evidence remain outstanding.

@@ -1,13 +1,13 @@
 # FIN 43900 capstone submission manifest
 
-Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab). Current package: sourced ten-company, two-page app. My written recommendations are proposed; I still need to adopt or revise them. Personal AI challenge, locked experiment, recordings/transcripts and Brightspace receipt remain incomplete.
+Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab). Current package: sourced ten-company, two-page app. My final financial judgment is to retain NVDA as a conditional buy; my separate system judgment is REVISE before live use. My combined locked run and original reconciliation are preserved. My personal AI challenge, recordings/transcripts and Brightspace receipt remain incomplete.
 
 | Row | Artifact | GitHub location or actual status |
 |---|---|---|
 | 1 | Runnable repository | [README](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/README.md), [app](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/streamlit_app.py), [dependencies](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/requirements.lock.txt) |
 | 2 | Research evolution | Not required under the later capstone ruling; no submitted Edition A/B artifact claimed. |
-| 3 | Two-part decision memo | [decision-memo.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/decision-memo.md); draft awaiting my adoption |
-| 4 | Validation and AI use | [validation-and-ai-use.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/validation-and-ai-use.md); personal locked record and substantive AI challenge pending |
+| 3 | Two-part decision memo | [decision-memo.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/decision-memo.md); my final two-part judgment recorded; factual source/assumption limitations disclosed |
+| 4 | Validation and AI use | [validation-and-ai-use.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/validation-and-ai-use.md); actual locked run preserved; original figures preserved; separate error acknowledgment/addendum and final disposition recorded; substantive AI challenge pending |
 | 5 | Video 1: build with AI, ≤6:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
 | 6 | Video 2: technical overview, ≤10:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
 | 7 | Video 3: live committee presentation, ≤8:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
@@ -30,3 +30,7 @@ A final current-version clean-clone check is recorded separately when executed. 
 Attach the same decision-memo.md, validation-and-ai-use.md, launch-post.md and submission-manifest.md as the final repository revision, plus three separate corrected transcripts and three YouTube links. Videos must be Unlisted or Public with face visible and captions enabled. Verify actual titles, durations and per-video timestamp indices. Confirm logged-out access and retain the real Brightspace receipt. The manifest is not a claim that these outstanding steps have been completed.
 
 Current-version reproduction is now complete: [actual clean-clone record](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/cold-start.json) and [command log](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/cold-start-log.txt) identify source commit abf7f3d9dcf867a768ca9fa9718c5ea147bbe933, 89 passing tests, exact result replay and HTTP 200. This is same-host/new-environment evidence, not a fresh OS or completed submission.
+
+## My locked-record evidence
+
+[Original prediction](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/feb74f413d227f38b51e0dffcd7bc9667c96470b/evidence/locked/nvda-user-prediction-20261211T004646Z.txt), [actual run and original reconciliation](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/tree/main/evidence/locked/nvda-combined-actual-run), [execution audit](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/evidence/locked/nvda-combined-actual-run/audit.json), [separate post-run addendum for my review](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/locked-record-addendum.md). My combined scenario and later AI assistance are explicitly disclosed. Actual timestamps are retained; a Brightspace receipt is still required.

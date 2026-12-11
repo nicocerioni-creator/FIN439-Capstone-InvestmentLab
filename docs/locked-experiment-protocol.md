@@ -1,3 +1,7 @@
+# My completed-run status
+
+I completed the prepared combined NVDA run and saved my initial reconciliation. My actual outputs and original explanation are preserved in `evidence/locked/nvda-combined-actual-run/`. My designated output folder must not be overwritten or rerun to replace the original evidence. The instructions below describe the earlier preparation process; they are not a request to repeat the experiment. My post-run arithmetic addendum is in `docs/locked-record-addendum.md` and awaits my review.
+
 # My locked experiment — execution instructions
 
 **My status:** I independently chose the inputs and wrote my NVDA prediction with AI off. I confirmed this in chat and elected to retain both changes as a combined scenario. My original prediction is published unchanged. I have not yet run the designated comparison or written my reconciliation.
