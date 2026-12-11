@@ -78,3 +78,7 @@ I authorized later AI review only after completing and saving my initial reconci
 ## My adopted post-run disposition
 
 I acknowledged mistakes in my estimated figures and explicitly instructed that my original figures and wording remain unchanged to maintain the integrity of the locked record. My original prediction, reconciliation and run audit were hash-checked and preserved unchanged. I keep my NVDA buy recommendation and recommend REVISE before live system use: the app is useful for research and learning finance but is not ready for decision use. My exact later statement is in [my final disposition record](../evidence/locked/nvda-final-disposition-20261211.json). I distinguish my conditional judgment from the still-below-market DCF value and the overall portfolio's unchanged REVIEW label. My personal AI-output check and video/submission evidence remain outstanding.
+
+## My personal AI-output comparison
+
+I personally compared the actual Qwen Apple price claim ($399.81) with the packet's AAPL.price ($344.63) and identified the discrepancy. My exact observation is preserved in [my output-check record](my-ai-output-check.md). The later $55.18 arithmetic refinement and cross-company attribution checks are labeled as subsequent Codex assistance. My formal disposition and reasoning are still to be recorded; my initial observation is not replaced with an AI-authored personal judgment.
