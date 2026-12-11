@@ -1,6 +1,6 @@
 # Personal locked experiment — current app instructions
 
-**Status: original user NVDA prediction published before execution; AI-off authorship confirmation and two-input scope clarification pending. No designated run completed.** This protocol and baseline were prepared with AI; the prediction and chosen changed input must be Nicolas's own work with AI disabled. Existing locked files are untouched. Use a new filename/folder for this record rather than overwriting earlier material.
+**Status: original NVDA prediction published; Nicolas explicitly attests independent AI-off authorship and elects a two-input combined scenario. No designated run completed.** This protocol and baseline were prepared with AI; the prediction and chosen changed input must be Nicolas's own work with AI disabled. Existing locked files are untouched. Use a new filename/folder for this record rather than overwriting earlier material.
 
 ## What the baseline is
 
@@ -56,3 +56,13 @@ The runner checks publication and baseline/engine consistency, requires exactly 
 With AI still off, inspect `before-result.json`, `after-result.json` and `audit.json`. Record actual numerical direction, the screen/constraint changes and the portfolio-decision effect. Explain any difference from your prediction and any unchanged decision. Put your real explanation in a separate new text file. Commit and push the results and reconciliation while preserving the original prediction.
 
 After this is complete, return for help organizing the evidence into the validation record. Later AI assistance must be dated and distinguished from the unchanged AI-off work. A demonstration, automated test or retrospective October/December comparison cannot substitute for this personal experiment.
+
+## Nicolas's prepared combined scenario — next action
+
+Nicolas explicitly confirmed that he independently selected and wrote the original prediction with AI off and wants both changes retained. The exact statement is preserved in `evidence/locked/nvda-user-attestation-20261211.json`. This is a user attestation, not independent observation by the software. The original prediction remains unchanged at commit `feb74f413d227f38b51e0dffcd7bc9667c96470b`.
+
+Codex mechanically prepared `evidence/locked/nvda-prepared-after-case.json` using the user's specified revenue growth of 30% and operating margin of 55%. The original baseline retains exact stored margin precision; 58.97% is its rounded display. No designated changed-case valuation or portfolio calculation was performed. This is a combined scenario; it cannot isolate each assumption's contribution.
+
+For this specific prepared record, use **Run My Locked Experiment.command** in the project root instead of the generic single-input example above. After preparation is published, close AI chat and disable editor AI, then double-click that file in Finder. It verifies the original prediction publication, the preparation snapshot and exactly two numeric input changes, then runs the current engine. It refuses to rerun into an existing result folder.
+
+Open `evidence/locked/nvda-combined-actual-run/comparison.md` first for readable before/after tables. The exact outputs are also in `before-result.json`, `after-result.json` and `audit.json`. With AI still off, write your own comparison of expected and actual financial outputs and portfolio decision. Save it as a separate reconciliation file. Do not modify the published prediction. Only after that return for submission assembly.

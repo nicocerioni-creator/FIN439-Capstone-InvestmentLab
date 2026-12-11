@@ -1,0 +1,11 @@
+{
+  "statement_received_at_utc": "2026-12-11T01:01:11.092172+00:00",
+  "user_statement_verbatim": "I did this 100% independently without AI. Mark that as my no AI thin. Don't worry about it, 2 inputs is fine",
+  "authorship_status": "User attests independent AI-off selection and writing before pasting the prediction into chat; this is self-attestation, not independently observed proof.",
+  "scope_confirmation": "User explicitly elects both changes as a combined scenario.",
+  "prediction_file": "evidence/locked/nvda-user-prediction-20261211T004646Z.txt",
+  "original_prediction_commit": "feb74f413d227f38b51e0dffcd7bc9667c96470b",
+  "prediction_sha256": "b858573a2942d1e239c47a7e74bba9f7cad894a9262f1a4f3b7c6bb4375cbe76",
+  "ai_assistance_disclosure": "Codex mechanically saved/published the original, recorded this later user attestation, and prepared runner/input files. No designated scenario calculation or substantive prediction revision was performed.",
+  "run_status": "Not executed. Student must execute and reconcile with AI off."
+}

@@ -1,3 +1,7 @@
+## Authorship and scope confirmed by user
+
+Nicolas explicitly attests independent AI-off authorship and elects both changes as a combined scenario. Original prediction remains unchanged. Mechanical input file/launcher prepared; no designated run or human reconciliation completed. Two artificial runner-mechanics tests exercise only mocked models, not this personal scenario.
+
 ## User prediction publication
 
 Original NVDA prediction supplied by the user, preserved verbatim and published before execution at `feb74f413d227f38b51e0dffcd7bc9667c96470b`. AI-off authorship confirmation and two-input scope clarification pending. No designated run or reconciliation performed. Earlier locked files remain untouched.
