@@ -2,21 +2,15 @@
 
 **Target: about 7–8 minutes; maximum: 10 minutes.** This is AI-assisted preparation, not my actual transcript or timestamp index. I will keep my face visible. I will speak the quoted text and use the bold lines as screen directions.
 
-## Tabs in order
+## Five tabs in order
 
-When I say I am ready, Codex will open these Safari tabs in this order. Tab **#1 is my app**; the others will follow it:
+1. **App** — Portfolio and Company research.
+2. **README and repository** — setup, dependencies, and links to source files.
+3. **Forecast and DCF code** — `lab/proforma.py`; use its visible import/call to explain the DCF wrapper and Project 1 engine.
+4. **Portfolio and AI code** — `lab/library_analysis.py`; show `analyze` and `packet`, and explain that `lab/assistant.py` supplies the prompt, Purdue call and guard.
+5. **My validation evidence** — `docs/validation-and-ai-use.md`; find the shared-input failure, locked experiment, and clean-clone result on this one page.
 
-1. **App** — `http://localhost:8501`
-2. **README and setup** — `README.md`
-3. **Forecast code** — `lab/proforma.py`
-4. **DCF code** — `lab/valuation.py`
-5. **Portfolio integration code** — `lab/library_analysis.py`
-6. **Executed shared-input failure** — `outputs/library/cross-component-test.json`
-7. **Purdue AI and output guard** — `lab/assistant.py`
-8. **My locked experiment results** — `evidence/locked/nvda-combined-actual-run/comparison.md`
-9. **Clean-install evidence** — `outputs/library/cold-start.json`
-
-Before recording, I will keep the script in a separate window. I will share Safari in Zoom and keep my face visible. I will not display my API key, `.env`, unrelated accounts or unrelated browser tabs. Suggested times are rehearsal targets, not actual recorded timestamps.
+I will keep this script in a separate window and share Safari. I will keep my face visible and keys and unrelated tabs off-screen. Suggested times are rehearsal targets, not actual timestamps.
 
 ## 0:00–0:35 — Opening
 
@@ -54,7 +48,7 @@ Before recording, I will keep the script in a separate window. I will share Safa
 
 ## 2:15–3:15 — Forecast and DCF code
 
-**Open tab #3: Forecast code.** Find `def project` using Command+F and point to the projection function. Then open **tab #4: DCF code** and point to `def dcf` and the call to `discounted_fcff`.
+**Open tab #3: Forecast and DCF code.** Find `def project` using Command+F. Point to the forecast function and its call to `dcf`; the code imports that wrapper from `lab/valuation.py`.
 
 **Say:**
 
@@ -68,7 +62,7 @@ Before recording, I will keep the script in a separate window. I will share Safa
 
 ## 3:15–4:10 — Connection to the portfolio
 
-**Open tab #5: Portfolio integration code.** Find `def analyze`. Point to company results, the margin check, and the calls for weights, turnover and stress.
+**Open tab #4: Portfolio and AI code.** Find `def analyze`. Point to company results, the margin check, and the calls for weights, turnover and stress.
 
 **Say:**
 
@@ -80,7 +74,7 @@ Before recording, I will keep the script in a separate window. I will share Safa
 
 ## 4:10–4:50 — Show a real failure
 
-**Open tab #6: Executed shared-input failure.** Point to the trigger, `after_signal` and error.
+**Open tab #5: My validation evidence.** Find “Shared-input failure” with Command+F. Point to the NVDA terminal-growth-equals-WACC test and the blocked result.
 
 **Say:**
 
@@ -92,7 +86,7 @@ Before recording, I will keep the script in a separate window. I will share Safa
 
 ## 4:50–5:50 — Purdue AI and its guard
 
-**Open tab #7: Purdue AI and output guard.** Find `def build_prompt`, then `def validate_output`, then `def call_purdue` using Command+F.
+**Open tab #4: Portfolio and AI code.** Find `def packet` using Command+F. Point to the evidence packet; explain that `lab/assistant.py` contains `build_prompt`, `call_purdue` and `validate_output`.
 
 **Say:**
 
@@ -104,7 +98,7 @@ Before recording, I will keep the script in a separate window. I will share Safa
 
 ## 5:50–6:50 — My locked experiment
 
-**Open tab #8: My locked experiment results.** Point to fair value and the before/after portfolio screen.
+**Open tab #5: My validation evidence.** Find “My completed locked run” with Command+F. Point to the DCF values and the unchanged portfolio-screen result.
 
 **Say:**
 
@@ -118,7 +112,7 @@ Before recording, I will keep the script in a separate window. I will share Safa
 
 ## 6:50–7:35 — Reproducibility and limitations
 
-**Open tab #9: Clean-install evidence.** Point to the clone commit, test summary, exact result match and HTTP statuses.
+**Stay on tab #5: My validation evidence.** Find “Current-version clean-clone result” with Command+F. Point to the tested commit, passing tests, exact replay and HTTP statuses.
 
 **Say:**
 
