@@ -1,0 +1,11 @@
+{
+  "record_status": "Original user-provided prediction preserved before any designated run; authorship confirmation and scope clarification pending",
+  "prediction_file": "evidence/locked/nvda-user-prediction-20261211T004646Z.txt",
+  "sha256": "b858573a2942d1e239c47a7e74bba9f7cad894a9262f1a4f3b7c6bb4375cbe76",
+  "saved_at_utc": "2026-12-11T00:47:10.185407+00:00",
+  "baseline_source_commit": "8fd84aa95cb06ac6fac801f6667c36b1c9e27457",
+  "baseline_file": "cases/library-locked-baseline.json",
+  "authorship_boundary": "User supplied the text in chat. Codex mechanically copied it verbatim and prepared publication. The user has been asked whether selection and writing occurred independently with AI off. Saving time is not asserted to be original authorship time.",
+  "run_status": "Not executed. User proposed two changes; prepared runner permits one. Scope clarification requested.",
+  "financial_review_status": "No AI revision or evaluation of this prediction performed before publication."
+}
