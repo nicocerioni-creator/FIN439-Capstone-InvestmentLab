@@ -27,3 +27,7 @@ I will attach matching Markdown documents, transcripts and video links in Bright
 ## My completed experiment evidence to show
 
 I will show my original published prediction at commit `feb74f413d227f38b51e0dffcd7bc9667c96470b`, my actual `evidence/locked/nvda-combined-actual-run/comparison.md`, and my unchanged `my-reconciliation.txt`. I will explain that my record changes two inputs together, so it measures their joint effect. I will distinguish the NVDA check changing from fail to pass from the overall portfolio remaining REVIEW due to GOOGL. I will distinguish calculated DCF value from observed market price and identify my later AI-assisted correction addendum. I will only claim I adopted those corrections after actually reviewing them.
+
+## My Video 1 rehearsal script
+
+My detailed [Video 1 screen directions and spoken script](video-1-script.md) targets 4½–5 minutes. It contains approximately 624 spoken words and suggested timing markers. It is AI-assisted preparation, not my actual transcript or finished timestamp index.
