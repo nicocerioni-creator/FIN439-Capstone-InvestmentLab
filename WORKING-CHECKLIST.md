@@ -1,3 +1,7 @@
+## User prediction publication
+
+Original NVDA prediction supplied by the user, preserved verbatim and published before execution at `feb74f413d227f38b51e0dffcd7bc9667c96470b`. AI-off authorship confirmation and two-input scope clarification pending. No designated run or reconciliation performed. Earlier locked files remain untouched.
+
 ## Margin rule update
 
 User explicitly selected −50% minimum margin of safety after clarification. Current example and future experiment baseline match; published older model/clone evidence retains its own original snapshot. Personal locked evidence remains untouched.

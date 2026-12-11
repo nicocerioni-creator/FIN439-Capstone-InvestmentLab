@@ -1,6 +1,6 @@
 # Personal locked experiment — current app instructions
 
-**Status: not started, as confirmed by Nicolas.** This protocol and baseline were prepared with AI; the prediction and chosen changed input must be Nicolas's own work with AI disabled. Existing locked files are untouched. Use a new filename/folder for this record rather than overwriting earlier material.
+**Status: original user NVDA prediction published before execution; AI-off authorship confirmation and two-input scope clarification pending. No designated run completed.** This protocol and baseline were prepared with AI; the prediction and chosen changed input must be Nicolas's own work with AI disabled. Existing locked files are untouched. Use a new filename/folder for this record rather than overwriting earlier material.
 
 ## What the baseline is
 

@@ -1,0 +1,13 @@
+{
+  "prediction_commit": "feb74f413d227f38b51e0dffcd7bc9667c96470b",
+  "prediction_file": "evidence/locked/nvda-user-prediction-20261211T004646Z.txt",
+  "permanent_url": "https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/feb74f413d227f38b51e0dffcd7bc9667c96470b/evidence/locked/nvda-user-prediction-20261211T004646Z.txt",
+  "publication_verified_at_utc": "2026-12-11T00:47:56.263089+00:00",
+  "remote_http_status": 200,
+  "published_bytes_match_saved_original": true,
+  "designated_run_executed": false,
+  "pending": [
+    "User confirmation of independent AI-off selection and writing",
+    "Clarification of two-input scenario versus the one-input runner"
+  ]
+}
