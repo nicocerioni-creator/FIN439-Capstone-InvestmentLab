@@ -9,11 +9,11 @@ Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creat
 | 3 | Two-part decision memo | [decision-memo.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/decision-memo.md); my final two-part judgment recorded; factual source/assumption limitations disclosed |
 | 4 | Validation and AI use | [validation-and-ai-use.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/validation-and-ai-use.md); actual locked run preserved; original figures preserved; separate error acknowledgment/addendum and final disposition recorded; my substantive Qwen price check and rejection recorded |
 | 5 | Video 1: build with AI, ≤6:00 | [Video 1](https://youtu.be/D-ayth3tnYA); title and actual duration pending verification; captions reach 04:35.766. Logged-out playback and captions not yet verified. See preliminary caption-based index below. |
-| 6 | Video 2: technical overview, ≤10:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
-| 7 | Video 3: live committee presentation, ≤8:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
+| 6 | Video 2: technical overview, ≤10:00 | [Video 2](https://youtu.be/5ZPNhH45tcc); title, exact duration, logged-out playback and captions pending verification. Supplied captions end at 07:31.397. |
+| 7 | Video 3: live committee presentation, ≤8:00 | [Video 3](https://youtu.be/us1OcVcrD38); actual title, duration, logged-out playback and captions pending verification. Supplied captions end at 04:52.428. |
 | 8 | Video 1 transcript | [Caption-derived text](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/transcript-video-1.txt); **audio correction and verification still required**. Original VTT preserved locally. |
-| 9 | Video 2 corrected transcript | Absent until real recording/captions exist; intended path docs/transcript-video-2.txt |
-| 10 | Video 3 corrected transcript | Absent until real recording/captions exist; intended path docs/transcript-video-3.txt |
+| 9 | Video 2 transcript | Caption-derived draft at docs/transcript-video-2.txt; audio correction and verification required. Original VTT preserved locally. |
+| 10 | Video 3 transcript | Caption-derived draft at docs/transcript-video-3.txt; audio correction and verification required. Original VTT preserved locally. |
 | 11 | Visible executed output | [current report](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/report.md), [results](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/result.json), [configuration](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/cases/library-review.json), [source/input hashes](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/run.json) |
 | 12 | Optional hosted deployment | No public live hosting claimed; local app and visible report supplied |
 | 13 | About-800-word launch draft | [launch-post.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/launch-post.md); my voice/adoption review pending; publication optional |
@@ -23,7 +23,7 @@ Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creat
 
 [Reuse map](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/reuse-map.md), [data/source policy](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/data-and-sources.md), [executed cross-component failure](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/cross-component-test.json), [future locked-experiment protocol](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/locked-experiment-protocol.md), [recording preparation](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/recording-guide.md). These instructions are not completed personal evidence.
 
-A final current-version clean-clone check is recorded separately when executed. Earlier cold checks remain historical evidence for earlier commits. Video 1 was supplied; its anonymous playback and caption availability still need verification. Videos 2–3 and a Brightspace receipt remain outstanding.
+A final current-version clean-clone check is recorded separately when executed. Earlier cold checks remain historical evidence for earlier commits. Video 1 was supplied; its anonymous playback and caption availability still need verification. Video 2 and its captions were supplied; verification and transcript correction remain outstanding. Video 3 and its captions were supplied; verification and transcript correction remain outstanding. A Brightspace receipt remains outstanding.
 
 ## Final attachment boundary
 
@@ -47,3 +47,24 @@ My [personal AI-output check and disposition](https://github.com/nicocerioni-cre
 - **03:19** — NVDA locked experiment; **04:05** — financial and system-use judgments.
 
 The supplied VTT includes apparent transcription errors. I will correct the plain-text transcript against the actual recording before treating it as final, and verify logged-out playback, captions, exact duration and title.
+
+
+## Video 2 preliminary caption index
+
+[Video 2](https://youtu.be/5ZPNhH45tcc). Times are from supplied captions and need an audio/screen check.
+
+- **00:03** AI disclosure and ownership statement; **00:32** setup.
+- **01:11** filings and historical cutoff; **03:04** portfolio connection.
+- **03:57** shared-input failure; **04:43** AI packet and guard.
+- **05:32** locked experiment; **06:49** clean-clone evidence and model limits.
+
+## Video 3 preliminary caption index
+
+[Video 3](https://youtu.be/us1OcVcrD38). Times are from supplied captions and need an audio/screen check.
+
+- **00:03** AI disclosure and ownership statement; **00:19** committee recommendation.
+- **00:41** portfolio example; **01:42** NVIDIA assumptions and valuation.
+- **02:30** margin rule and Alphabet; **03:08** sources and retrospective boundary.
+- **03:24** portfolio risks; **04:19** reversal conditions and committee ask.
+
+The Video 3 captions say the October NVIDIA price was $250 at 02:03; the saved model uses $204.64. Check the audio and, if the spoken number is wrong, disclose the correction separately instead of changing the transcript to say something not spoken. Other caption errors also require review against the recordings.

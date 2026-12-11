@@ -1,0 +1,81 @@
+Video 2 caption-derived draft — requires correction against recorded audio.
+
+I used OpenAI Codex to help implement, test, and document my investment lab. I used Purdue hosted GPT-OSS and Qwen for research review and comparison records. This script was prepared with AI assistance. The analysis and decisions are mine. This is education, not investment advice.
+
+In this video, I will show how my app connects company financials, valuation, portfolio checks, and an AI review, and how I tested those connections.
+
+My README explains how someone can create a Python environment, install the dependencies, and start the Streamlit app.
+
+The project also includes a dependency lock file so the tested package versions are identifiable. The app has two pages and 10 preloaded operating companies. Their annual financial data and data price observations are bundled, so the financial models do not need an active SEC connection or an API key.
+
+Purdue AI is a separate connection for research review.
+
+Either way
+
+Each company has three annual financial periods and links to a legible SEC filings.
+
+The source table identifies reported values and mappings or calculations used to build the model.
+
+The historical cutoff is October 30th close. December 1st prices are displayed later for comparison and do not enter the historical valuation or AI evidence packet.
+
+The data was assembled retrospectively, so I do not present the results as an October forecast made before December. I can change revenue growth, operating margin, the discount rate.
+
+and other assumptions. Those forecasts.
+
+assumptions are modeling choices, not reported SEC facts.
+
+The project function takes the historical financials and editable assumptions and builds forecast income, balance sheet, and cash flow figures. It calculates free cash flow to the firm and checks whether project balance sheets reconcile and whether cash stays non-negative. The DCF function passes those cash flows to the signed cash flow engine I retain from Project 1.
+
+Signed means a negative cash flow stays negative. The model does not silently replace it with zero. The model discounts free cash flow using WACC. The weighted average cost of capital. It adds a terminal value and then adjusts enterprise value for model debt, cash, and other claims before divided by common shares.
+
+That gives the calculated value per share. Terminal growth must be below WACC. The model also relies on a sustainable positive terminal cash flow, so those assumptions require judgment.
+
+Apologize.
+
+There we go.
+
+Take a walk pretty bad.
+
+The analyze function is where the corporate and investment components connect. It receives each company's calculated value and whether the forecast passes its financial checks. Those results affect whether an added stock passes a portfolio's margin of safety rule. It also uses the portfolio arithmetic adapted from Project 2.
+
+Weights must add to 100% turnover measures how much changes and assumes stock estimate and an assumed shock estimates a scenario loss. My current minimum margin rule is negative 50%. That allows a price up to 50% above the calculated DCF value, so a pass does not mean the stock is selling below model value.
+
+ETF holdings can also create indirect exposure to the same stocks. My app does not include that overlap.
+
+And sometimes, like we've had ones that are like this particular one.
+
+Most of the time we're in my building.
+
+This is a saved engineering test of a connection. The trigger sets Nvidia's terminal growth equal to WACC. That makes the perpetuity invalid. The result is blocked. The NVIDIA valuation becomes unavailable and the portfolio cannot treat the proposed addition as a valid calculation.
+
+The scenario value also becomes unavailable. This is a software.
+
+It is separate from my personal and logged experiment.
+
+Okay.
+
+The app sends a bounded evidence packet to Purdue and asked for a supporting case, a counter case, and questions for research. The AI works with evidence from the model. It does not change the deterministic portfolio calculation. The output guard checks the response structure, evidence references.
+
+numeral values and units. The current input hash and whether the AI preserved the portfolio signal. It rejects the whole response if those checks fail. The guard has an important limitation. It cannot establish an interpretation as financially correct. I still have to challenge material claims.
+
+In my personal check, I rejected Qwen's Apple price claim because it did not match the evidence packet.
+
+I published my own prediction before running this experiment with AI off. I then ran the comparison and wrote my initial reconciliation. I changed two assumptions together. Nvidia revenue growth from 20 to 30% and operating margin from about 59% to 55%. The combined scenario raised calculated DCF value from about $118 to $154 per share.
+
+NVIDIA passed my valuation rule after the change, but the overall portfolio remained in review because Alphabet still failed its separate check. Changing two inputs together shows their combined effect does not isolate each one. I've made mistakes estimated some figures in my original explanation.
+
+I preserved that record and kept later AI assisted arithmetic corrections in a separate addendum.
+
+like that.
+
+This clean clone record
+
+There we go.
+
+This clean clone record shows an anonymous GitHub clone, a new virtual environment dependency installation, passing tests, an exact replay of the saved results, and successful app health checks. It uses the same Mac and download caches. It was not a new operating system or a Windows test.
+
+The financial model also has limits. It uses annual accounts with an interim corridor bridge, holds several financing balances fixed, and depends on assumptions about growth, reinvestment, and terminal value. December observations or later comparisons not proof of your prediction made in October.
+
+I use the system for research and learning. My recommendation is to revise it before live decision use with better supported assumptions and further validation.
+
+Thank you very much. I hope you enjoy checking out my app.

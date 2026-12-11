@@ -1,0 +1,41 @@
+Video 3 caption-derived draft — requires correction against recorded audio.
+
+I used OpenAI Codex to help build, test, and document my investment lab, and I used Purdue-hosted GPT-OSS and Qwen for research review and comparison. This script was prepared with AI assistance. The analysis and decisions are mine. This is education, not investment advice.
+
+My recommendation to the committee is to keep Nvidia as a conditional buy idea while revising the app before using it for live investment decisions. I think the app is useful for research and learning, but its assumptions need stronger support and further validation. I will show the portfolio example, my Nvidia analysis, the risks, and what would cause me to change my mind.
+
+The portfolio example starts with 50% in VOO, 30% in QQQ, and 20% in SCHD. The alternative value examined reduces VOO to 30% and adds 10% each in Nvidia and Alphabet, also known by its ticker Google. In a hypothetical $5,000 account, that means selling $1,000 of VOO and allocating $500 each to
+
+Uh, to each stock. This is an example for analysis, not an approved trade or my recommendation.
+
+What changes here?
+
+The overall portfolio says review because Alphabet fails.
+
+The valuation stream. My Nvidia's view does not override that result and I'm not complaining the entire proposal portfolio passes proposed portfolio, sorry.
+
+For NVIDIA, I examined two changes together. I raised annual revenue growth from 20% to 30% and reduced the operating margin for about 59% to 55%. My reason was that demand for AI chips and infrastructure could support growth while competition could put pressure on margins. Those are my assumptions about the future, not facts established by this model.
+
+They need stronger independent support.
+
+Under those combined assumptions, the calculated DCF value increased from about $118 to $154 per share. That is a changed model value, not a real increase in the stock price. The October 30th market price was about $250. Even my higher DCF value is below that price.
+
+still see Nvidia as a conditional buy idea because of its business position and growth potential, but the model itself does not show upside from that October price.
+
+My screen uses a negative 50% margin of safety setting that allows a price up to 50% above calculated DCF value. It is a permissive rule. Passing it does not mean I am buying below the model's estimated value, and does not provide a discount cushion.
+
+past that rule after my assumptions change. Alphabet did not. Its October price was about $280 compared with a calculated value of about $114, and a permitted maximum of about $172. That is why the overall portfolio remains in review.
+
+The app uses three annual financial periods and links to the relevant filings. I can change the assumptions and see how financial forecasts and valuations respond. Historical comparisons use the October 13th close. December 1st is a later pricing comparison that does not enter the historical value.
+
+valuation. The date was assembled retrospectively. I cannot claim that this was an actual prediction made on October 30th, or use a December price as proof that I predicted the outcome. There are also portfolio risks. This example has 20% one-way turnover, and the apps assumed stress and error shows a 32% loss.
+
+That stress is an assumption, not a prediction. The ETFs may already hold Nvidia in Alphabet, and the app does not measure that overlap, so actual exposure could be higher than the direct position suggest. The model also relies on annual accounts and simplified assumptions about financing, cash, and reinvestment.
+
+And forecasts can change substantially when growth mo- growth margins or discount rates change.
+
+earlier here.
+
+I would revisit my Nvidia buy review, uh, buy view if evidence for growth, demand, or its competitive advantages weakens. If margins fall more than expected, or if the valuation and the total exposure no longer make sense. An AI investment slowdown is a risk I want to investigate, not a proven outcome.
+
+My committee ask is to retain NVIDIA as a conditional research and buy idea, but revise the app before using it for live decisions. I want better supported assumptions and further validation before relying on its output. I would not approve the full example portfolio based on this screen alone. Thank you very much, I hope you enjoy my project.

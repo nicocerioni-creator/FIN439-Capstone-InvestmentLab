@@ -8,11 +8,14 @@ A two-page Streamlit app for researching **ten selected S&P 500 operating compan
 
 The bundled companies are Apple, NVIDIA, Microsoft, Alphabet, Amazon, Broadcom, Meta, Eli Lilly, Tesla and Micron. Each has three annual periods from eligible SEC 10-Ks, source links, editable aggregate three-statement forecasts, DCF and reverse DCF. Financial models work offline. Purdue AI provides a guarded research review when connected.
 
-## Start the app
+## Install and start
 
-On this computer, open **http://localhost:8501** while the server is running.
+1. Download this project: on GitHub, click **Code → Download ZIP**, then unzip it.
+2. Install [Python 3.11](https://www.python.org/downloads/). On Windows, select **Add Python to PATH** during installation.
+3. Open Terminal (Mac) or PowerShell (Windows), and go to the unzipped project folder. For example, type `cd ` (including the space), drag the folder into the terminal, and press Enter.
+4. Run the commands for your computer, one line at a time.
 
-For another installation, obtain this project folder and install Python 3.11 from [python.org](https://www.python.org/downloads/). In a terminal opened in the folder:
+**Mac:**
 
 ```sh
 python3.11 -m venv .venv
@@ -21,7 +24,28 @@ python -m pip install -r requirements.lock.txt
 python -m streamlit run streamlit_app.py
 ```
 
-On Windows, create the environment with `py -3.11 -m venv .venv` and activate with `.venv\Scripts\activate`. macOS ARM64 / Python 3.11 is tested; Windows is not yet verified. Initial installation requires internet. Bundled financial calculations and prices need no account, API key or live SEC access.
+**Windows PowerShell:**
+
+```powershell
+py -3.11 -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.lock.txt
+python -m streamlit run streamlit_app.py
+```
+
+5. Open **http://localhost:8501** if it does not open automatically. Leave the terminal running while using the app. Press Ctrl+C in the terminal to stop it.
+
+To restart later, open a terminal in the project folder, activate the environment using the appropriate activation command above, then run `python -m streamlit run streamlit_app.py`.
+
+The initial installation needs internet. The bundled financial models and prices do not need an account or API key. The optional AI feature requires Purdue access. macOS with Python 3.11 has been tested; Windows has not been verified.
+
+### Need help installing? Ask an AI assistant
+
+Copy this prompt into your preferred AI assistant and follow its instructions:
+
+```text
+Help me install and run the FIN439 Investment Lab from https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab. Ask whether I use Mac or Windows and what step I am on. Give me one simple step at a time using Python 3.11 and the README. Help me interpret any error I paste. Do not ask me to share passwords or API keys.
+```
 
 ## Use it
 
