@@ -8,9 +8,11 @@ I will open these items in advance:
 
 1. My running app at `http://localhost:8501`, showing Portfolio.
 2. `docs/reuse-map.md` in my editor, at the table and Active ten-company interface section.
-3. `evidence/ai/library-comparison/qwen3-8b-raw-response.txt`, near the first Apple figures.
-4. `evidence/ai/library-comparison/exact-evidence-packet.json`, with `AAPL.price` located using Command+F.
-5. `docs/ai-system-comparison.md`, at the two-model results table.
+3. Safari tab 1 of the three new tabs: **Qwen response**, with `AAPL.price` and `399.81` near the top.
+4. Safari tab 2: **evidence packet**, with `AAPL.price` and `344.6300048828125` near the top.
+5. Safari tab 3: **two-model comparison**, at the table showing Qwen rejected and GPT-OSS accepted.
+
+These are the three adjacent Safari tabs I opened, in that left-to-right order. My app tab is separate.
 6. `evidence/locked/nvda-combined-actual-run/comparison.md`, at the NVDA valuation and portfolio-screen tables.
 
 I will keep keys, `.env` and unrelated personal tabs off-screen. I will not rerun the locked experiment or edit my original prediction/reconciliation for this recording.
@@ -53,7 +55,7 @@ I will keep keys, `.env` and unrelated personal tabs off-screen. I will not reru
 
 ## 1:45–2:50 — My actual AI-output check
 
-**Show:** Qwen’s raw response with `AAPL.price` and $399.81 visible. Switch to the exact evidence packet and show `AAPL.price` with approximately $344.63. Keep both files ready for a quick switch.
+**Show:** Click the **first of the three new Safari tabs** (Qwen response). Point to `AAPL.price` and `399.81` near the top. Then click the **second tab** (evidence packet) and point to `AAPL.price` and `344.6300048828125` near the top.
 
 **Say:**
 
@@ -67,7 +69,7 @@ I will keep keys, `.env` and unrelated personal tabs off-screen. I will not reru
 
 ## 2:50–3:25 — My two-system comparison
 
-**Show:** `docs/ai-system-comparison.md`, focusing on the two model names and guard outcomes.
+**Show:** Click the **third new Safari tab** (two-model comparison). Point to the table: `qwen3:8b` — **Rejected**, then `gpt-oss:120b` — **Accepted**.
 
 **Say:**
 
