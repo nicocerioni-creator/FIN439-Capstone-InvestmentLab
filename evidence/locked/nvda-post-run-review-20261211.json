@@ -1,0 +1,325 @@
+{
+  "reviewed_at_utc": "2026-12-11T01:33:08.779429+00:00",
+  "review_classification": "Post-run Codex arithmetic and provenance check; separate from my original AI-off prediction and reconciliation",
+  "original_prediction_commit": "feb74f413d227f38b51e0dffcd7bc9667c96470b",
+  "preparation_commit": "293d17c6824fafb87c70f0f146e5637699c06024",
+  "run_started_utc": "2026-12-11T01:18:05.682472+00:00",
+  "run_completed_utc": "2026-12-11T01:18:05.832538+00:00",
+  "baseline_case_hash_verified": true,
+  "changed_case_hash_verified": true,
+  "original_prediction_published_bytes_verified": true,
+  "files_sha256": {
+    "before-case.json": "ae6c6762b7ca38b1973d22a14979343b4f6085e41606a626e0b9e9c1f832024b",
+    "after-case.json": "e1bcbc5b9ade1865bfdb8b745cb3aa1c6b35846e3769960aa8b7c1681b8c2c83",
+    "before-result.json": "75ed28826f9ba4468323368e3fa242120168b20eeed41e0c3a92b7d7f5dcb219",
+    "after-result.json": "7b0fc1beb9b37161acdac8f83f796c354b650d220d6354ae56c002066bce94f7",
+    "audit.json": "fe032a8c001fb3d0863003f521db9eb7eb3bd4a8a8384dd9964ee295f5e821dc",
+    "comparison.md": "92a5b94638f5a66b255b88528e2ba8f25e39bf380e5427cddc3064ed31fbdbc2",
+    "my-reconciliation.txt": "ee4c248b9ef49248b748c9120b17dc3a48cc54e2d8eacb8bf974ec26c6d1e271"
+  },
+  "nvda_fair_value_before": 117.69933533792414,
+  "nvda_fair_value_after": 153.86044116556315,
+  "october_price": 204.63999938964844,
+  "nvda_dcf_change": 36.161105827639005,
+  "nvda_dcf_gap_to_october_price": -0.24814092247624364,
+  "maximum_buy_price_after": 230.79066174834472,
+  "portfolio_screen_before": "REVIEW / SCREEN NOT MET",
+  "portfolio_screen_after": "REVIEW / SCREEN NOT MET",
+  "after_addition_checks": [
+    {
+      "check": "NVDA margin of safety",
+      "pass": true,
+      "actual": -0.33003647876872666,
+      "limit": -0.5
+    },
+    {
+      "check": "GOOGL margin of safety",
+      "pass": false,
+      "actual": -1.4461251016751326,
+      "limit": -0.5
+    }
+  ],
+  "statement_differences": [
+    {
+      "year": 1,
+      "field": "revenue",
+      "before": 259125.59999999998,
+      "after": 280719.4,
+      "change": 21593.800000000047,
+      "units": "USD million"
+    },
+    {
+      "year": 1,
+      "field": "operating_income",
+      "before": 152815.75896472935,
+      "after": 154395.67,
+      "change": 1579.911035270663,
+      "units": "USD million"
+    },
+    {
+      "year": 1,
+      "field": "pretax_income",
+      "before": 163878.75896472935,
+      "after": 165458.67,
+      "change": 1579.911035270663,
+      "units": "USD million"
+    },
+    {
+      "year": 1,
+      "field": "net_income",
+      "before": 139105.20291706015,
+      "after": 140446.27876203606,
+      "change": 1341.075844975916,
+      "units": "USD million"
+    },
+    {
+      "year": 1,
+      "field": "cash",
+      "before": 141767.89826905527,
+      "after": 139790.0320600308,
+      "change": -1977.8662090244761,
+      "units": "USD million"
+    },
+    {
+      "year": 1,
+      "field": "capex",
+      "before": 6074.317443721469,
+      "after": 6580.510564031593,
+      "change": 506.19312031012396,
+      "units": "USD million"
+    },
+    {
+      "year": 1,
+      "field": "fcff",
+      "before": 121772.2922527951,
+      "after": 119794.42604377063,
+      "change": -1977.8662090244761,
+      "units": "USD million"
+    },
+    {
+      "year": 2,
+      "field": "revenue",
+      "before": 310950.72,
+      "after": 364935.22000000003,
+      "change": 53984.50000000006,
+      "units": "USD million"
+    },
+    {
+      "year": 2,
+      "field": "operating_income",
+      "before": 183378.9107576752,
+      "after": 200714.37100000004,
+      "change": 17335.46024232483,
+      "units": "USD million"
+    },
+    {
+      "year": 2,
+      "field": "pretax_income",
+      "before": 194441.9107576752,
+      "after": 211777.37100000004,
+      "change": 17335.46024232483,
+      "units": "USD million"
+    },
+    {
+      "year": 2,
+      "field": "net_income",
+      "before": 165048.12229722014,
+      "after": 179762.98058576885,
+      "change": 14714.858288548712,
+      "units": "USD million"
+    },
+    {
+      "year": 2,
+      "field": "cash",
+      "before": 297285.25498866953,
+      "after": 304913.39193319273,
+      "change": 7628.136944523198,
+      "units": "USD million"
+    },
+    {
+      "year": 2,
+      "field": "capex",
+      "before": 7289.180932465763,
+      "after": 8554.663733241072,
+      "change": 1265.4828007753085,
+      "units": "USD million"
+    },
+    {
+      "year": 2,
+      "field": "fcff",
+      "before": 146126.7507033541,
+      "after": 155732.7538569018,
+      "change": 9606.003153547703,
+      "units": "USD million"
+    },
+    {
+      "year": 3,
+      "field": "revenue",
+      "before": 373140.86399999994,
+      "after": 474415.7860000001,
+      "change": 101274.92200000014,
+      "units": "USD million"
+    },
+    {
+      "year": 3,
+      "field": "operating_income",
+      "before": 220054.69290921025,
+      "after": 260928.68230000007,
+      "change": 40873.98939078982,
+      "units": "USD million"
+    },
+    {
+      "year": 3,
+      "field": "pretax_income",
+      "before": 231117.69290921025,
+      "after": 271991.6823000001,
+      "change": 40873.98939078985,
+      "units": "USD million"
+    },
+    {
+      "year": 3,
+      "field": "net_income",
+      "before": 196179.62555341213,
+      "after": 230874.6929566215,
+      "change": 34695.06740320937,
+      "units": "USD million"
+    },
+    {
+      "year": 3,
+      "field": "cash",
+      "before": 482027.9618489546,
+      "after": 516756.57796342525,
+      "change": 34728.61611447064,
+      "units": "USD million"
+    },
+    {
+      "year": 3,
+      "field": "capex",
+      "before": 8747.017118958916,
+      "after": 11121.062853213394,
+      "change": 2374.045734254478,
+      "units": "USD million"
+    },
+    {
+      "year": 3,
+      "field": "fcff",
+      "before": 175352.1008440249,
+      "after": 202452.58001397233,
+      "change": 27100.479169947415,
+      "units": "USD million"
+    },
+    {
+      "year": 4,
+      "field": "revenue",
+      "before": 447769.03679999994,
+      "after": 616740.5218000001,
+      "change": 168971.48500000016,
+      "units": "USD million"
+    },
+    {
+      "year": 4,
+      "field": "operating_income",
+      "before": 264065.63149105234,
+      "after": 339207.2869900001,
+      "change": 75141.65549894777,
+      "units": "USD million"
+    },
+    {
+      "year": 4,
+      "field": "pretax_income",
+      "before": 275128.63149105234,
+      "after": 350270.2869900001,
+      "change": 75141.65549894777,
+      "units": "USD million"
+    },
+    {
+      "year": 4,
+      "field": "net_income",
+      "before": 233537.42946084257,
+      "after": 297319.91903872986,
+      "change": 63782.48957788729,
+      "units": "USD million"
+    },
+    {
+      "year": 4,
+      "field": "cash",
+      "before": 701841.0888780447,
+      "after": 789335.5379978495,
+      "change": 87494.44911980478,
+      "units": "USD million"
+    },
+    {
+      "year": 4,
+      "field": "capex",
+      "before": 10496.420542750699,
+      "after": 14457.38170917741,
+      "change": 3960.961166426712,
+      "units": "USD million"
+    },
+    {
+      "year": 4,
+      "field": "fcff",
+      "before": 210422.5210128299,
+      "after": 263188.3540181641,
+      "change": 52765.83300533419,
+      "units": "USD million"
+    },
+    {
+      "year": 5,
+      "field": "revenue",
+      "before": 537322.8441599999,
+      "after": 801762.6783400002,
+      "change": 264439.83418000035,
+      "units": "USD million"
+    },
+    {
+      "year": 5,
+      "field": "operating_income",
+      "before": 316878.75778926275,
+      "after": 440969.47308700014,
+      "change": 124090.71529773739,
+      "units": "USD million"
+    },
+    {
+      "year": 5,
+      "field": "pretax_income",
+      "before": 327941.75778926275,
+      "after": 452032.47308700014,
+      "change": 124090.71529773739,
+      "units": "USD million"
+    },
+    {
+      "year": 5,
+      "field": "net_income",
+      "before": 278366.794149759,
+      "after": 383698.7129454708,
+      "change": 105331.91879571183,
+      "units": "USD million"
+    },
+    {
+      "year": 5,
+      "field": "cash",
+      "before": 963738.7201097008,
+      "after": 1140871.004237723,
+      "change": 177132.28412802226,
+      "units": "USD million"
+    },
+    {
+      "year": 5,
+      "field": "capex",
+      "before": 12595.704651300837,
+      "after": 18794.59622193064,
+      "change": 6198.891570629801,
+      "units": "USD million"
+    },
+    {
+      "year": 5,
+      "field": "fcff",
+      "before": 252507.0252153959,
+      "after": 342144.8602236132,
+      "change": 89637.83500821731,
+      "units": "USD million"
+    }
+  ],
+  "remaining_boundary": "I still need to adopt corrections/final system judgment and complete my own AI-output challenge, recordings and submission. Software does not independently prove AI-off authorship or execution."
+}
