@@ -1,14 +1,14 @@
 I used OpenAI Codex for implementation, source mapping, tests and this draft, and Purdue-hosted gpt-oss:120b for guarded research review. Same-task model comparison evidence is identified in the validation record.
 
-The analysis and decisions are mine. This is education, not investment advice. **Draft for Nicolas Cerioni's review; financial and system-use recommendations below are proposed, not yet adopted.**
+The analysis and decisions are mine. This is education, not investment advice. **Draft for my review; I have not yet adopted the proposed financial and system-use recommendations below.**
 
 # Committee decision memo
 
-**Analyst:** Nicolas Cerioni. **Historical analysis date:** October 30, 2026 close. **Prepared:** December 10, 2026. **Later comparison:** December 1 close. This is retrospective annual-only research, not an ex-ante price prediction.
+**Historical analysis date:** October 30, 2026 close. **Prepared:** December 10, 2026. **Later comparison:** December 1 close. This is retrospective annual-only research, not an ex-ante price prediction.
 
 ## Decision and evidence
 
-The decision is whether to sell 20 percentage points of VOO to fund 10% direct positions in NVIDIA and Alphabet. Starting holdings are VOO 50%, QQQ 30%, SCHD 20%; the proposed allocation is VOO 30%, QQQ 30%, SCHD 20%, NVDA 10%, GOOGL 10%. At the illustrative $5,000 portfolio value, this means selling $1,000 of VOO and allocating $500 to each stock. This is the allocation discussed in chat, not a broker-confirmed trade or an adopted recommendation. [Executed report](../outputs/library/report.md); [replay configuration](../cases/library-review.json).
+My decision is whether to sell 20 percentage points of VOO to fund 10% direct positions in NVIDIA and Alphabet. Starting holdings are VOO 50%, QQQ 30%, SCHD 20%; the proposed allocation is VOO 30%, QQQ 30%, SCHD 20%, NVDA 10%, GOOGL 10%. At the illustrative $5,000 portfolio value, this means selling $1,000 of VOO and allocating $500 to each stock. This is the allocation I discussed in chat, not a broker-confirmed trade or an adopted recommendation. [Executed report](../outputs/library/report.md); [replay configuration](../cases/library-review.json).
 
 **Proposed financial recommendation: defer these two stock additions under the current assumptions.** The weights are valid, but both additions fail the valuation rule:
 
@@ -17,7 +17,7 @@ The decision is whether to sell 20 percentage points of VOO to fund 10% direct p
 | NVDA | $204.64 | $117.70 | $176.55 |
 | GOOGL | $279.84 | $114.40 | $171.60 |
 
-The October prices exceed calculated values by $86.94 and $165.44 per share respectively. The app now shows these comparisons and the reason for review beside the allocation. Margin of safety is `1 − price / DCF value`; maximum buy price is `DCF value × (1 − required margin)`. The user selected a −50% requirement, which permits a price up to 150% of DCF value. Both prices still exceed their permitted ceilings. This rule tolerates a premium and provides no discount cushion. Passing that threshold would still require broader financial judgment.
+The October prices exceed calculated values by $86.94 and $165.44 per share respectively. The app now shows these comparisons and the reason for review beside the allocation. Margin of safety is `1 − price / DCF value`; maximum buy price is `DCF value × (1 − required margin)`. I selected a −50% requirement, which permits a price up to 150% of DCF value. Both prices still exceed their permitted ceilings. This rule tolerates a premium and provides no discount cushion. Passing that threshold would still require broader financial judgment.
 
 The rule is conditional on a simplified DCF. NVIDIA's seeded revenue growth is capped at 20% annually. Operating-margin, D&A and capex ratios start from averages of three annual observations; WACC starts at 10% and terminal growth at 2.5%. These are editable teaching assumptions, not SEC forecasts or consensus estimates. A low value under them does not independently prove a security is overpriced. Assumptions must be defended before changing them to obtain a desired result.
 
@@ -31,4 +31,4 @@ The ten-company library contains three eligible annual filings per company, sour
 
 Reconsider the stock additions only after source/mapping review and economically defensible assumptions support the required margin, with feasible forecast funding and acceptable exposure and portfolio limits. Reconsider the system-use restriction after personal AI challenge, the AI-off locked experiment, current-version clean-install evidence and the final signed-off judgment are documented. New contradictory financial facts, invalid WACC/terminal-growth pairing, financing shortfalls or failed portfolio limits trigger renewed review.
 
-**Committee ask:** review the proposed deferral of the two additions and the conditions for improving the research system. Nicolas's final disposition remains to be supplied. December prices are later observations only; agreement with a later price would not validate a retrospectively assembled forecast.
+**Committee ask:** review the proposed deferral of the two additions and the conditions for improving the research system. I still need to record my final disposition. December prices are later observations only; agreement with a later price would not validate a retrospectively assembled forecast.

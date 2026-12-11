@@ -1,21 +1,25 @@
-# Recording preparation — current ten-company app
+# My recording preparation
 
-These are suggested topics, not transcripts or actual timestamp indices. Record after your personal experiment, AI challenge and final judgments are complete. Keep your face visible and audio clear. Each video must open with an accurate statement naming the AI used and its purpose, then a statement that the analysis and decisions are yours and this is education, not investment advice. Video 3 opens with the app already running live. Keep keys and unrelated personal tabs off-screen.
+These are my preparation notes, not transcripts or actual timestamps. I will record after my personal experiment, AI challenge and final judgments are complete. I will keep my face visible and audio clear, and keep keys and unrelated personal tabs off-screen.
 
-## Video 1 — build with AI, maximum 6 minutes
+I will open each recording by accurately naming the AI I used and its purpose, followed by: “The analysis and decisions are mine. This is education, not investment advice.” I will begin Video 3 with my app already running live.
 
-Explain the investor decision, the simplification to ten sourced companies, and how the Project 1 corporate engine and Project 2 portfolio arithmetic were reused. Show a genuine AI response, the specific claim you personally challenged, the evidence you checked and your own disposition. Explain the current two-model comparison and shared Purdue hosting. Distinguish your own judgment from Codex's implementation and documentation assistance.
+## My Video 1 — build with AI, maximum 6 minutes
 
-## Video 2 — technical overview, maximum 10 minutes
+I will explain my investor decision and my choice to simplify the app to ten sourced companies. I will show how I reused the Project 1 corporate engine and Project 2 portfolio arithmetic. I will show a genuine AI response, a material claim I personally challenged, the evidence I checked and my own disposition. I will explain the actual two-model comparison and shared Purdue hosting. I will distinguish my own judgments from Codex's implementation and documentation assistance.
 
-Show the README, dependencies, source library and per-input sources. Trace `lab/proforma.py:project` → `lab/valuation.py:dcf` → inherited `discounted_fcff`; then trace `lab/library_analysis.py:analyze` to the portfolio checks. Explain FCFF/WACC, the enterprise-to-common-equity bridge and signed cash flows. Show the October price versus DCF/maximum-buy-price explanation, and the actual shared-input failure in `outputs/library/cross-component-test.json`.
+## My Video 2 — technical overview, maximum 10 minutes
 
-Show the Purdue evidence packet, prompt, API function, guard and human-review gate. Explain that reference checks cannot establish semantic truth. Show current clean-install/reproduction evidence when complete and the actual personal locked record without modifying its prediction. Do not present archived goal/monitoring screens or synthetic MSFT examples as features/data in the current app.
+I will show my README, dependencies, library and per-input sources. I will trace `lab/proforma.py:project` → `lab/valuation.py:dcf` → inherited `discounted_fcff`, then `lab/library_analysis.py:analyze` and the portfolio checks. I will explain FCFF/WACC, the enterprise-to-common-equity bridge and signed cash flows. I will show the October-price/DCF/maximum-buy-price comparison and the executed shared-input failure in `outputs/library/cross-component-test.json`.
 
-## Video 3 — committee presentation, maximum 8 minutes
+I will explain my Purdue evidence packet, prompt, API function, guard and human-review gate, including the guard's semantic limits. I will show my completed locked record and actual clean-install evidence without altering the original prediction. I will distinguish archived features and synthetic examples from my active two-page app.
 
-Begin in the live Portfolio page. State your adopted financial action with conditions and separately your system-use recommendation. Show the proposed holdings and funding, then explain any valuation failure through the explicit October/DCF comparison. Open Company research to defend the inputs and model assumptions, and show the linked SEC evidence. Describe portfolio limits, stress assumptions and unknown ETF look-through. Show December prices only as later comparison data and explain the retrospective boundary. End with the evidence or conditions that would reverse your judgment and your committee ask.
+## My Video 3 — committee presentation, maximum 8 minutes
 
-## After recording
+I will start in the live Portfolio page and state my adopted financial action and conditions, separately from my system-use recommendation. I will show holdings and funding, explain valuation checks using the explicit price comparison, and open Company research to defend assumptions and SEC evidence. I will discuss portfolio limits, assumed shocks and unknown ETF look-through. I will show December prices only as later comparisons and explain the retrospective boundary. I will finish with conditions that would reverse my judgment and my committee ask.
 
-Upload three separate videos to YouTube as Unlisted or Public with captions enabled. Preserve actual titles, URLs and durations. Correct each real caption-derived transcript against the audio and save as `docs/transcript-video-1.txt`, `docs/transcript-video-2.txt` and `docs/transcript-video-3.txt`. Create actual per-video timestamp indices after recording, then verify logged-out playback/captions. Attach matching Markdown documents/transcripts and video links in Brightspace and retain the real receipt. No recording or submission is claimed by this guide.
+## My submission after recording
+
+I will upload three separate YouTube videos as Unlisted or Public with captions enabled. I will preserve each actual title, URL and duration. I will correct real caption-derived transcripts against my audio and save them as `docs/transcript-video-1.txt`, `docs/transcript-video-2.txt` and `docs/transcript-video-3.txt`. I will create actual timestamp indices after recording and verify logged-out playback/captions.
+
+I will attach matching Markdown documents, transcripts and video links in Brightspace and preserve the real receipt. These preparation notes do not claim I have recorded or submitted anything yet.

@@ -62,7 +62,7 @@ def main():
         lines.append(f"| {ticker} | {company['history'][-1]['period_end']} | {links} |")
     lines+=['','## Executed shared-input failure','',failure['trigger']+'.',
         f"Result: **{failure['after_signal']}**; NVDA valuation unavailable; portfolio scenario unavailable. Errors: {'; '.join(failure['after_errors'])}",
-        '','This is an engineering test. It is not the student’s AI-off prediction or locked changed-input run.']
+        '','This is an engineering test. It is not my AI-off prediction or locked changed-input run.']
     (args.output_dir/'report.md').write_text('\n'.join(lines)+'\n')
     print(json.dumps({'case_hash':result['case_hash'],'signal':result['signal'],'cross_component_signal':failure['after_signal'],'output_dir':str(args.output_dir)},indent=2))
 

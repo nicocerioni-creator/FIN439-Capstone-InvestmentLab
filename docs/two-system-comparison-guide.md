@@ -1,6 +1,6 @@
 # Same-task comparison procedure — no invented results
 
-**Status:** actual gpt-oss and Qwen3 outputs now exist; see [comparison and records](ai-system-comparison.md). Nicolas’s own review remains pending. This guide describes the protocol; the linked genuine records establish what was actually run.
+**Status:** actual gpt-oss and Qwen3 outputs now exist; see [comparison and records](ai-system-comparison.md). My own review remains pending. This guide describes the protocol; the linked genuine records establish what was actually run.
 
 Use the exact bytes in [outputs/same-task-prompt.txt](../outputs/same-task-prompt.txt) for both systems. The supporting [evidence packet](../outputs/ai-evidence-packet.json) is embedded in that prompt; do not give one system newer data, extra instructions or the other's answer. Record each displayed provider/model, access route, date/time and whether tool/web access was disabled. Keep responses independent until both are saved.
 

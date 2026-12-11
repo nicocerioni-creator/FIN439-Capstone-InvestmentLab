@@ -55,4 +55,4 @@ All DCF values use editable teaching assumptions. Passing a screen does not appr
 NVDA terminal growth equals WACC while the target allocation adds NVDA.
 Result: **BLOCKED**; NVDA valuation unavailable; portfolio scenario unavailable. Errors: NVDA: added allocation has no positive, financially consistent valuation.
 
-This is an engineering test. It is not the student’s AI-off prediction or locked changed-input run.
+This is an engineering test. It is not my AI-off prediction or locked changed-input run.

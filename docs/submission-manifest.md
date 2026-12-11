@@ -1,12 +1,12 @@
 # FIN 43900 capstone submission manifest
 
-Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab). Current package: sourced ten-company, two-page app. Written recommendations are proposed and await Nicolas's adoption. Personal AI challenge, locked experiment, recordings/transcripts and Brightspace receipt remain incomplete.
+Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab). Current package: sourced ten-company, two-page app. My written recommendations are proposed; I still need to adopt or revise them. Personal AI challenge, locked experiment, recordings/transcripts and Brightspace receipt remain incomplete.
 
 | Row | Artifact | GitHub location or actual status |
 |---|---|---|
 | 1 | Runnable repository | [README](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/README.md), [app](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/streamlit_app.py), [dependencies](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/requirements.lock.txt) |
 | 2 | Research evolution | Not required under the later capstone ruling; no submitted Edition A/B artifact claimed. |
-| 3 | Two-part decision memo | [decision-memo.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/decision-memo.md); draft awaiting analyst adoption |
+| 3 | Two-part decision memo | [decision-memo.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/decision-memo.md); draft awaiting my adoption |
 | 4 | Validation and AI use | [validation-and-ai-use.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/validation-and-ai-use.md); personal locked record and substantive AI challenge pending |
 | 5 | Video 1: build with AI, ≤6:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
 | 6 | Video 2: technical overview, ≤10:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
@@ -16,7 +16,7 @@ Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creat
 | 10 | Video 3 corrected transcript | Absent until real recording/captions exist; intended path docs/transcript-video-3.txt |
 | 11 | Visible executed output | [current report](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/report.md), [results](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/result.json), [configuration](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/cases/library-review.json), [source/input hashes](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/run.json) |
 | 12 | Optional hosted deployment | No public live hosting claimed; local app and visible report supplied |
-| 13 | About-800-word launch draft | [launch-post.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/launch-post.md); user voice/adoption review pending; publication optional |
+| 13 | About-800-word launch draft | [launch-post.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/launch-post.md); my voice/adoption review pending; publication optional |
 | 14 | AI component pointer | [library_analysis.py:packet](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/lab/library_analysis.py), [assistant.py:build_prompt, call_purdue, validate_output](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/lab/assistant.py), [portfolio_ui.py:_ai_panel](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/lab/portfolio_ui.py), [actual model comparison](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/ai-system-comparison.md) |
 
 ## Other verification pointers

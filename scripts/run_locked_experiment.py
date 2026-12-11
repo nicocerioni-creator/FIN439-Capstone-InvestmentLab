@@ -33,7 +33,7 @@ def flatten(obj,prefix=''):
 def comparison_report(before, after, changes):
     """Display actual outputs only; supplies no prediction or human explanation."""
     lines=['# Machine-generated before/after results','',
-        'These are executed outputs, not the student’s reconciliation. Combined changes do not isolate individual contributions.','',
+        'These are my executed outputs, not my written reconciliation. My combined changes do not isolate individual contributions.','',
         '| Portfolio output | Before | After |','|---|---|---|',
         f"| Screen | {before['signal']} | {after['signal']} |",
         f"| Scenario value ($) | {before.get('scenario_value')} | {after.get('scenario_value')} |",'']
@@ -109,7 +109,7 @@ def run(args):
      'prediction_sha256':hashlib.sha256(original).hexdigest(),'published_bytes_verified_before_execution':True,
      'first_prediction_commit':first_commit,'first_prediction_url':first_url,
      'first_prediction_commit_time':subprocess.check_output(['git','show','-s','--format=%cI',first_commit],text=True).strip(),
-     'authorship_boundary':'Human must attest AI was disabled for selection, prediction and run. Software cannot prove this.',
+     'authorship_boundary':'My AI-off authorship is my attestation. Software cannot independently verify that AI was disabled for selection, prediction and the run.',
      'changed_input':changes[0] if len(changes)==1 else None,'changed_inputs':changes,
      'scenario_type':'combined input scenario' if len(changes)>1 else 'single input scenario',
      'attribution_limit':'Combined changes do not isolate each input’s individual contribution.' if len(changes)>1 else None,
@@ -117,7 +117,7 @@ def run(args):
      'engine':'ten-company library' if args.library else 'archived reference',
      'before_signal':before_result['signal'] if args.library else before_result['investment']['signal'],
      'after_signal':after_result['signal'] if args.library else after_result['investment']['signal'],
-     'human_reconciliation':'Not supplied by this runner; preserve your own actual decision-effect explanation after the run.'}
+     'human_reconciliation':'I still need to supply my own explanation of the actual decision effect after this run.'}
     (out/'audit.json').write_text(json.dumps(audit,indent=2)+'\n')
     if args.library:
         (out/'comparison.md').write_text(comparison_report(before_result,after_result,changes))

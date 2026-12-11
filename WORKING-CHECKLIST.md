@@ -1,18 +1,18 @@
 ## Authorship and scope confirmed by user
 
-Nicolas explicitly attests independent AI-off authorship and elects both changes as a combined scenario. Original prediction remains unchanged. Mechanical input file/launcher prepared; no designated run or human reconciliation completed. Two artificial runner-mechanics tests exercise only mocked models, not this personal scenario.
+I explicitly attest independent AI-off authorship and elect both changes as a combined scenario. Original prediction remains unchanged. Mechanical input file/launcher prepared; no designated run or human reconciliation completed. Two artificial runner-mechanics tests exercise only mocked models, not this personal scenario.
 
 ## User prediction publication
 
-Original NVDA prediction supplied by the user, preserved verbatim and published before execution at `feb74f413d227f38b51e0dffcd7bc9667c96470b`. AI-off authorship confirmation and two-input scope clarification pending. No designated run or reconciliation performed. Earlier locked files remain untouched.
+My original NVDA prediction, preserved verbatim and published before execution at `feb74f413d227f38b51e0dffcd7bc9667c96470b`. I subsequently confirmed independent AI-off authorship and elected both changes together. No designated run or reconciliation performed. Earlier locked files remain untouched.
 
 ## Margin rule update
 
-User explicitly selected −50% minimum margin of safety after clarification. Current example and future experiment baseline match; published older model/clone evidence retains its own original snapshot. Personal locked evidence remains untouched.
+I explicitly selected −50% minimum margin of safety after clarification. Current example and future experiment baseline match; published older model/clone evidence retains its own original snapshot. Personal locked evidence remains untouched.
 
 ## Current app — ten-company version (December 10)
 
-This status supersedes earlier interface/source-access entries below. The user chose **no optional company download/upload** and **Purdue AI**. Submission materials are deferred until the app is satisfactory.
+This status supersedes earlier interface/source-access entries below. I chose **no optional company download/upload** and **Purdue AI**. Submission materials are deferred until the app is satisfactory.
 
 - [x] Two pages: Portfolio and Company research; ten-company dropdown; no company upload control.
 - [x] Three eligible annual filing references and three annual financial periods for each of ten selected operating companies, with per-input sources and explicit derived mappings.
@@ -20,8 +20,8 @@ This status supersedes earlier interface/source-access entries below. The user c
 - [x] Editable aggregate pro formas, DCF, reverse DCF, funded allocation changes, scenario return illustrations and separate historical performance.
 - [x] All ten baseline models pass balance-sheet and cash-funding checks. 91 finance, AI, UI and regression tests pass; new interface also inspected in native Safari.
 - [x] Genuine Purdue gpt-oss:120b review of the new library packet passed the output guard. Live UI-check record is local/library-ai-ui-check.json, not an analyst-adopted decision or independent locked experiment.
-- [x] User approved the app appearance and workflow.
-- [ ] User adoption of source/model assumptions and financial/system judgments.
+- [x] I approved the app appearance and workflow.
+- [ ] My adoption of source/model assumptions and financial/system judgments.
 - [x] Updated current memo, validation, launch draft, recording guide, reuse map and manifest; personal adoption still pending.
 - [x] Current same-prompt Purdue comparison: gpt-oss accepted, Qwen rejected. Actual failures and Codex technical checks preserved; personal challenge remains pending.
 - [x] Prepared current-library baseline and neutral runner/protocol for a FUTURE AI-off experiment. No selected personal changed input or prediction generated.
@@ -30,7 +30,7 @@ This status supersedes earlier interface/source-access entries below. The user c
 
 # Working checklist — not a completed-submission claim
 
-Deadline supplied by Nicolas: December 10, 2026, 8:00 PM America/Indiana/Indianapolis. The app and drafts do not complete the personal evidence requirements.
+My stated deadline: December 10, 2026, 8:00 PM America/Indiana/Indianapolis. The app and drafts do not complete the personal evidence requirements.
 
 ## Scope and data upgrade — December 10
 
