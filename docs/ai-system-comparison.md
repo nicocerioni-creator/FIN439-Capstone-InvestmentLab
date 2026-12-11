@@ -1,6 +1,6 @@
 # Current-library same-task AI comparison
 
-**Status:** genuine responses from two model families obtained; Codex technical checks below are separate from my still-pending personal challenge and disposition. Neither output is a personal locked experiment.
+**Status:** genuine responses from two model families obtained; Codex technical checks below are separate from my completed personal Qwen price comparison and stated rejection, documented in my AI-output check. Neither output is a personal locked experiment.
 
 ## Shared task and actual results
 
@@ -25,7 +25,7 @@ The full prompt and October evidence packet were identical, with fresh requests 
 | gpt-oss refers to current market prices | Packet prices are specifically October 30 closes, retrieved later. | Qualify the wording: dated historical prices, not live quotes. |
 | Both preserve system deferral | Raw responses say defer; only gpt-oss preserves the complete required signal/schema. | System deferral is appropriate to the bounded research task; neither response authorizes a trade. |
 
-The comparison demonstrates why a genuine failed response is useful evidence. Mechanical acceptance verifies only the implemented contract, not economic truth, completeness or suitability. I still need to read an actual response, independently check a material claim and record my own disposition. I distinguish Codex’s technical review here from my own personal challenge.
+The comparison demonstrates why a genuine failed response is useful evidence. Mechanical acceptance verifies only the implemented contract, not economic truth, completeness or suitability. I personally compared Qwen’s Apple price with the exact packet and rejected the mismatched claim; [my own check and disposition](my-ai-output-check.md) preserve that evidence. I distinguish Codex’s technical review here from my own personal challenge.
 
 Earlier genuine two-model outputs for the synthetic reference remain in `evidence/ai/` for traceability. They concern a different packet and do not substitute for this current-library comparison.
 

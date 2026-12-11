@@ -1,13 +1,13 @@
 # FIN 43900 capstone submission manifest
 
-Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab). Current package: sourced ten-company, two-page app. My final financial judgment is to retain NVDA as a conditional buy; my separate system judgment is REVISE before live use. My combined locked run and original reconciliation are preserved. My personal AI challenge, recordings/transcripts and Brightspace receipt remain incomplete.
+Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab). Current package: sourced ten-company, two-page app. My final financial judgment is to retain NVDA as a conditional buy; my separate system judgment is REVISE before live use. My combined locked run and original reconciliation are preserved. My personal AI-output price check and rejection are recorded. Recordings/transcripts and Brightspace receipt remain incomplete.
 
 | Row | Artifact | GitHub location or actual status |
 |---|---|---|
 | 1 | Runnable repository | [README](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/README.md), [app](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/streamlit_app.py), [dependencies](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/requirements.lock.txt) |
 | 2 | Research evolution | Not required under the later capstone ruling; no submitted Edition A/B artifact claimed. |
 | 3 | Two-part decision memo | [decision-memo.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/decision-memo.md); my final two-part judgment recorded; factual source/assumption limitations disclosed |
-| 4 | Validation and AI use | [validation-and-ai-use.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/validation-and-ai-use.md); actual locked run preserved; original figures preserved; separate error acknowledgment/addendum and final disposition recorded; substantive AI challenge pending |
+| 4 | Validation and AI use | [validation-and-ai-use.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/validation-and-ai-use.md); actual locked run preserved; original figures preserved; separate error acknowledgment/addendum and final disposition recorded; my substantive Qwen price check and rejection recorded |
 | 5 | Video 1: build with AI, ≤6:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
 | 6 | Video 2: technical overview, ≤10:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
 | 7 | Video 3: live committee presentation, ≤8:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
@@ -34,3 +34,5 @@ Current-version reproduction is now complete: [actual clean-clone record](https:
 ## My locked-record evidence
 
 [Original prediction](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/feb74f413d227f38b51e0dffcd7bc9667c96470b/evidence/locked/nvda-user-prediction-20261211T004646Z.txt), [actual run and original reconciliation](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/tree/main/evidence/locked/nvda-combined-actual-run), [execution audit](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/evidence/locked/nvda-combined-actual-run/audit.json), [separate post-run addendum for my review](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/locked-record-addendum.md). My combined scenario and later AI assistance are explicitly disclosed. Actual timestamps are retained; a Brightspace receipt is still required.
+
+My [personal AI-output check and disposition](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/my-ai-output-check.md) identify the actual Qwen claim, the supplied evidence, my observed discrepancy, my rejection and the later AI-assisted clarification. This is separate from my qualitative belief about the conservatism of the Apple model.

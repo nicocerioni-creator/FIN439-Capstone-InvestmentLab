@@ -82,3 +82,7 @@ I acknowledged mistakes in my estimated figures and explicitly instructed that m
 ## My personal AI-output comparison
 
 I personally compared the actual Qwen Apple price claim ($399.81) with the packet's AAPL.price ($344.63) and identified the discrepancy. My exact observation is preserved in [my output-check record](my-ai-output-check.md). The later $55.18 arithmetic refinement and cross-company attribution checks are labeled as subsequent Codex assistance. My formal disposition and reasoning are still to be recorded; my initial observation is not replaced with an AI-authored personal judgment.
+
+## My final personal AI-output disposition
+
+I reject Qwen’s incorrect AAPL price claim because it conflicts with the evidence packet I personally checked. I separately believe the app’s Apple DCF estimate is too conservative. I confirmed that distinction after AI-assisted clarification of historical quote versus modeled value. My original comparison, later statements and assistance boundary are preserved in [my AI-output check](my-ai-output-check.md). This completes my recorded personal challenge of a genuine AI output; it does not independently validate a new Apple valuation or complete video/submission requirements.
