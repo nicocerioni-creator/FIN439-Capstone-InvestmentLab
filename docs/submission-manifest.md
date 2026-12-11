@@ -8,10 +8,10 @@ Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creat
 | 2 | Research evolution | Not required under the later capstone ruling; no submitted Edition A/B artifact claimed. |
 | 3 | Two-part decision memo | [decision-memo.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/decision-memo.md); my final two-part judgment recorded; factual source/assumption limitations disclosed |
 | 4 | Validation and AI use | [validation-and-ai-use.md](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/validation-and-ai-use.md); actual locked run preserved; original figures preserved; separate error acknowledgment/addendum and final disposition recorded; my substantive Qwen price check and rejection recorded |
-| 5 | Video 1: build with AI, ≤6:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
+| 5 | Video 1: build with AI, ≤6:00 | [Video 1](https://youtu.be/D-ayth3tnYA); title and actual duration pending verification; captions reach 04:35.766. Logged-out playback and captions not yet verified. See preliminary caption-based index below. |
 | 6 | Video 2: technical overview, ≤10:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
 | 7 | Video 3: live committee presentation, ≤8:00 | Not recorded/supplied; actual title, duration, timestamps and YouTube URL pending |
-| 8 | Video 1 corrected transcript | Absent until real recording/captions exist; intended path docs/transcript-video-1.txt |
+| 8 | Video 1 transcript | [Caption-derived text](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/transcript-video-1.txt); **audio correction and verification still required**. Original VTT preserved locally. |
 | 9 | Video 2 corrected transcript | Absent until real recording/captions exist; intended path docs/transcript-video-2.txt |
 | 10 | Video 3 corrected transcript | Absent until real recording/captions exist; intended path docs/transcript-video-3.txt |
 | 11 | Visible executed output | [current report](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/report.md), [results](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/result.json), [configuration](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/cases/library-review.json), [source/input hashes](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/run.json) |
@@ -23,7 +23,7 @@ Repository: [FIN439-Capstone-InvestmentLab](https://github.com/nicocerioni-creat
 
 [Reuse map](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/reuse-map.md), [data/source policy](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/data-and-sources.md), [executed cross-component failure](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/outputs/library/cross-component-test.json), [future locked-experiment protocol](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/locked-experiment-protocol.md), [recording preparation](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/recording-guide.md). These instructions are not completed personal evidence.
 
-A final current-version clean-clone check is recorded separately when executed. Earlier cold checks remain historical evidence for earlier commits. No anonymous video playback, captions or Brightspace receipt can be verified before the videos/submission exist.
+A final current-version clean-clone check is recorded separately when executed. Earlier cold checks remain historical evidence for earlier commits. Video 1 was supplied; its anonymous playback and caption availability still need verification. Videos 2–3 and a Brightspace receipt remain outstanding.
 
 ## Final attachment boundary
 
@@ -36,3 +36,14 @@ Current-version reproduction is now complete: [actual clean-clone record](https:
 [Original prediction](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/feb74f413d227f38b51e0dffcd7bc9667c96470b/evidence/locked/nvda-user-prediction-20261211T004646Z.txt), [actual run and original reconciliation](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/tree/main/evidence/locked/nvda-combined-actual-run), [execution audit](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/evidence/locked/nvda-combined-actual-run/audit.json), [separate post-run addendum for my review](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/locked-record-addendum.md). My combined scenario and later AI assistance are explicitly disclosed. Actual timestamps are retained; a Brightspace receipt is still required.
 
 My [personal AI-output check and disposition](https://github.com/nicocerioni-creator/FIN439-Capstone-InvestmentLab/blob/main/docs/my-ai-output-check.md) identify the actual Qwen claim, the supplied evidence, my observed discrepancy, my rejection and the later AI-assisted clarification. This is separate from my qualitative belief about the conservatism of the Apple model.
+
+## My Video 1 preliminary evidence index
+
+[Video 1](https://youtu.be/D-ayth3tnYA). These locations come from the supplied VTT captions; I have not yet checked the actual audio or screen display. The final cue ends at 04:35.766, which is not verified as the video's exact duration.
+
+- **00:03** — AI use disclosure; **00:13** — ownership and education statement.
+- **00:32** — investment problem and two-page design; **01:15** — Project 1 and Project 2 reuse.
+- **01:55** — Qwen Apple claim and personal price check; **02:46** — two-model comparison.
+- **03:19** — NVDA locked experiment; **04:05** — financial and system-use judgments.
+
+The supplied VTT includes apparent transcription errors. I will correct the plain-text transcript against the actual recording before treating it as final, and verify logged-out playback, captions, exact duration and title.

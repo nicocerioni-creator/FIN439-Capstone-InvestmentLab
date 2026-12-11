@@ -1,3 +1,7 @@
+## Video 1 supplied
+
+My YouTube link and VTT captions are recorded. A plain-text transcript and preliminary caption-based index are prepared. I still need audio correction, actual duration/title and logged-out playback/caption verification. Videos 2–3 remain outstanding.
+
 ## My personal AI-output challenge is recorded
 
 I compared Qwen’s Apple price claim with the exact evidence packet and reject the mismatch. I separately believe the Apple DCF is conservative and distinguish that opinion from historical price accuracy. My personal check and later AI-assisted clarification are documented. My remaining deliverables are the actual recordings, corrected transcripts, video access/timestamp evidence and the Brightspace submission/receipt.

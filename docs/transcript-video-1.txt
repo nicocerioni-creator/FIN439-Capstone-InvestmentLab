@@ -1,0 +1,39 @@
+I used OpenAI codex to help build, revise, test, and document my investment lab. I also used Purdue-hosted GPT-OSS and Qwen for research review and comparison records.
+
+This current script was prepared with AI assistance. The analysis and decisions are mine. This is education, not investment advice. My goal was to connect company valuation with an actual portfolio decision, so changing assumptions would affect the investment screen.
+
+I want you to research businesses and see whether adding them made sense for my portfolio. I simplified the app to two pages, portfolio and Company Research.
+
+I chose 10 preloaded companies and removed the optional upload feature.
+
+This company has three financial.
+
+Annual financial period supported by a legible SEC filings. I can expect sources and change forecast assumptions. October 30th is the historical analysis cutoff. December 1st, prices are later comparisons. The data was assembled retrospectively, so I do not present this as a stock price forecast made before December.
+
+I reused substantive work from both earlier projects. Project 1 supplied the signed free cash flow valuation engine. Project 2 supplied the portfolio weight checks, turnover arithmetic, and scenario risk calculations.
+
+This helped adapt that work into one application. The important connection is that calculated company value and monovalinity enter the portfolio screen. Valid percentages alone cannot clear an investment whose valuation fails a chosen rule.
+
+I preserved the original source and documented the adaptations rather than treating this as an unrelated third project.
+
+My most concrete AI check involved Apple. In the actual QUEN response, Apple's stock price was listed as $399.81. I compared that claim with the exact evidence packet supplied to the model.
+
+The packet lists approximately $344.63. I identified that discrepancy myself and rejected the mismatched price claim. The later arithmetic check refined the difference to $55.18. I also believe the app's…
+
+Apple DCF estimate is a conservative, but that is a separate judgment about assumptions. It does not make an incorrect historical quote valid. Quen response was rejected to the app's output guard for failing the required response structure. My check shows why I also need to examine the actual financial claims.
+
+The safe comparison used the same prompt and evidence with two different model families. OpenAI GPT-OSS and Alibaba Qwen. Both were hosted through Purdue.
+
+ChatGPT-OSS passed the mechanical output checks. Quen did not. Passing means the response satisfied the guard, not that every interpretation was financially correct. I preserved both responses, including the failure. They used an earlier policy snapshot so I do not treat them as pressure.
+
+approval or every of every later app change.
+
+I inevitably wrote and published my Nvidia prediction before the run. I increased annual revenue growth from 20 to 30%.
+
+reduce operating margin for approximately 59% to 55%. I then ran and wrote my initial reconciliation with AI off. Calculated DCF value increased from about $118 to $154 per share. Nvidia passed my minus 50% margin rule, but the overall portfolio still needed review because Alphabet failed its unchanged check.
+
+I made mistakes in some estimate figures in my explanation. I preserved my original record and kept later AI-assisted arithmetic corrections in a separate addendum.
+
+My conditional Nvidia buy views is my judgment, not proof of bargain. It chains DCF value remained below the October market price. My minus 50% rule permits a premium to model value. My separate system recommendation is to revise before live use. I found the app useful for research and learn in finance, but it is not ready for investment decisions.
+
+Stronger assumptions need support and evidence. AA helped build the tool and organized the evidence. I remain responsible for checking its claim and defending the conclusions. Thank you.
