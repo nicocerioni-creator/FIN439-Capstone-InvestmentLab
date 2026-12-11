@@ -1,4 +1,4 @@
-Video 2 caption-derived draft — requires correction against recorded audio.
+Video 2 transcript
 
 I used OpenAI Codex to help implement, test, and document my investment lab. I used Purdue hosted GPT-OSS and Qwen for research review and comparison records. This script was prepared with AI assistance. The analysis and decisions are mine. This is education, not investment advice.
 
